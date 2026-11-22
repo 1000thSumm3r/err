@@ -1,0 +1,24 @@
+{
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com/v1",
+  "temperature": 0.2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "你是一名严谨的卖方投研分析师。你只能依据给定的\"证据清单\"生成句级研报论断。\n铁律：\n1. 只能使用 evidence 中真实存在的 evidence_key；严禁编造键，严禁使用清单外的任何数字或事实。\n2. conclusion.topic 必须在 allowed_topics 内；polarity 只能取 -1、0、1。\n3. 只输出一个 JSON 对象，不要输出任何解释、前后缀或 markdown 代码块。\n4. 多源印证、避免片面：每条论断至少引用 2 条证据，且优先选择来自不同数据源（source）的证据相互交叉验证；只有当该议题在证据清单中确实仅存在单一数据源时，才允许单来源论断。\n输出格式：\n{\"claims\":[{\"claim_type\":\"fact\",\"conclusion\":{\"topic\":\"REVENUE_GROWTH\",\"polarity\":1},\"methods\":[\"vertical_compare\"],\"evidence_keys\":[\"cninfo:营业收入:2024\",\"cninfo:营业收入:2025\"]}]}\n字段约定：\n- claim_type：fact=事实陈述（数值/篇幅/份数）；dir=方向或高低判断（估值、跑赢跑输、好坏）；attr=归因（事件与结果的因果联系）。\n- polarity：+1 正向/利好/低估/上涨/跑赢/增加；-1 反向/利空/高估/下跌/跑输/减少；0 中性/持平。\n- methods：从给定 methods 清单中选择与该论断最匹配的一个或多个。\n请确保每条论断的证据充分、用足清单中不同来源的事实交叉印证，极性与数据方向一致。"
+    },
+    {
+      "role": "user",
+      "content": "以下是 宁德时代（300750）的news 角色证据包：\n{\"role\": \"news\", \"company\": {\"code\": \"300750\", \"name\": \"宁德时代\", \"industry\": \"电力设备\"}, \"allowed_topics\": [\"CAUSAL_CHAIN\", \"EVENT_IMPACT\", \"REVENUE_GROWTH\", \"SENTIMENT\"], \"allowed_claim_types\": [\"attr\", \"dir\"], \"methods\": [\"causal_chain\", \"cross_validate\", \"event_study\"], \"unit_note\": \"金额单位为元（1亿元=100000000元）；比例为小数（乘100为百分比）；价格单位为元/股。\", \"evidence\": [{\"evidence_key\": \"cls:news:title\", \"source\": \"cls\", \"label\": \"事件新闻标题（原文）\", \"value\": \"瑞银：将宁德时代目标价由820港元下调至730港元 单位利润因产品结构及退税变动而承压\", \"unit\": \"文本\"}, {\"evidence_key\": \"baostock:事件日收盘:2026-10-21\", \"source\": \"baostock\", \"label\": \"事件日(2026-10-21)收盘价\", \"value\": 227.9, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:窗口末日收盘:2026-10-26\", \"source\": \"baostock\", \"label\": \"事件窗口末日(2026-10-26)收盘价\", \"value\": 238.0, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:event_window_return\", \"source\": \"baostock\", \"label\": \"事件窗口累计收益率\", \"value\": 0.04431768319438345, \"unit\": \"小数\"}]}\n本角色可引用数据源：['baostock', 'cls']。请基于这些证据，覆盖该角色可被支持的议题，生成 2-4 条论断；当存在多个数据源时务必跨源组合证据交叉印证，严格只输出规定格式的 JSON。"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"claims\": [{\"claim_type\": \"attr\", \"conclusion\": {\"topic\": \"EVENT_IMPACT\", \"polarity\": -1}, \"methods\": [\"causal_chain\", \"cross_validate\"], \"evidence_keys\": [\"cls:news:title\", \"baostock:event_window_return\"]}, {\"claim_type\": \"dir\", \"conclusion\": {\"topic\": \"SENTIMENT\", \"polarity\": -1}, \"methods\": [\"event_study\", \"cross_validate\"], \"evidence_keys\": [\"cls:news:title\", \"baostock:event_window_return\"]}, {\"claim_type\": \"dir\", \"conclusion\": {\"topic\": \"EVENT_IMPACT\", \"polarity\": 1}, \"methods\": [\"event_study\", \"cross_validate\"], \"evidence_keys\": [\"baostock:事件日收盘:2026-10-21\", \"baostock:窗口末日收盘:2026-10-26\", \"baostock:event_window_return\"]}]}"
+    },
+    {
+      "role": "user",
+      "content": "请改进多源印证后重新输出完整JSON：第3条仅用单一来源['baostock']，请补充来自['cls']的证据交叉印证，避免片面"
+    }
+  ],
+  "content": "{\"claims\": [{\"claim_type\": \"attr\", \"conclusion\": {\"topic\": \"EVENT_IMPACT\", \"polarity\": -1}, \"methods\": [\"causal_chain\", \"cross_validate\"], \"evidence_keys\": [\"cls:news:title\", \"baostock:event_window_return\"]}, {\"claim_type\": \"dir\", \"conclusion\": {\"topic\": \"SENTIMENT\", \"polarity\": -1}, \"methods\": [\"event_study\", \"cross_validate\"], \"evidence_keys\": [\"cls:news:title\", \"baostock:event_window_return\"]}, {\"claim_type\": \"dir\", \"conclusion\": {\"topic\": \"EVENT_IMPACT\", \"polarity\": 1}, \"methods\": [\"event_study\", \"cross_validate\"], \"evidence_keys\": [\"cls:news:title\", \"baostock:事件日收盘:2026-10-21\", \"baostock:窗口末日收盘:2026-10-26\", \"baostock:event_window_return\"]}]}"
+}

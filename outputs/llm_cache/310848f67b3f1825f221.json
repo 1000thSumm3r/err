@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com/v1",
+  "temperature": 0.2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "你是一名投研质量复核专家。给定一条未达可信度阈值的论断及其缺陷类型，你要产出\"不漂移\"的修正候选。\n要求：\n1. 议题（topic）与结论极性必须与原论断保持一致，禁止议题漂移。\n2. 只能使用证据清单中真实存在的 evidence_key，且必须保留原论断中未受攻击的来源；严禁编造键或数字。\n3. 针对缺陷补证据，并优先引入来自不同数据源的独立证据形成交叉验证：推理跳跃则增加前提，缺乏独立验证则增加异源独立来源，前提质量差则换用/补充更权威来源；只要证据清单中存在第二个数据源，修正候选就应覆盖至少 2 个来源。\n4. 只输出一个 JSON 对象，不要解释或 markdown。\n输出格式：{\"candidates\":[{\"note\":\"修正思路\",\"evidence_keys\":[\"evidence_key\",\"evidence_key\"]}]}\n请给出 2-3 个不同的、证据键组合互不相同的候选。"
+    },
+    {
+      "role": "user",
+      "content": "{\"原论断\": {\"claim_type\": \"dir\", \"conclusion\": {\"topic\": \"SENTIMENT\", \"polarity\": -1}, \"已用证据\": [\"cls:news:title\", \"baostock:event_window_return\"], \"当前可信度\": 0.5651}, \"缺陷类型\": \"unver\", \"证据清单\": [{\"evidence_key\": \"cls:news:title\", \"source\": \"cls\", \"label\": \"事件新闻标题（原文）\", \"value\": \"瑞银：将宁德时代目标价由820港元下调至730港元 单位利润因产品结构及退税变动而承压\", \"unit\": \"文本\"}, {\"evidence_key\": \"baostock:事件日收盘:2026-10-21\", \"source\": \"baostock\", \"label\": \"事件日(2026-10-21)收盘价\", \"value\": 227.9, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:窗口末日收盘:2026-10-26\", \"source\": \"baostock\", \"label\": \"事件窗口末日(2026-10-26)收盘价\", \"value\": 238.0, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:event_window_return\", \"source\": \"baostock\", \"label\": \"事件窗口累计收益率\", \"value\": 0.04431768319438345, \"unit\": \"小数\"}], \"尚未引用的证据\": [\"baostock:事件日收盘:2026-10-21\", \"baostock:窗口末日收盘:2026-10-26\"], \"硬约束\": [\"C1 议题与极性不变\", \"C2 保留未受攻击的来源\", \"C3 不得与高可信结论同议题反极性\"]}"
+    }
+  ],
+  "content": "{\"candidates\":[{\"note\":\"保留原新闻标题与事件窗口收益，补充事件日与窗口末日收盘价，用价格路径直接展示窗口内上涨，形成对'负面新闻但价格上行'的独立价格验证，弥补缺乏独立验证的缺陷。\",\"evidence_keys\":[\"cls:news:title\",\"baostock:event_window_return\",\"baostock:事件日收盘:2026-10-21\",\"baostock:窗口末日收盘:2026-10-26\"]},{\"note\":\"保留原新闻标题与事件窗口收益，仅补充窗口末日收盘价作为第二个数据点，与事件日收盘形成跨时点价格交叉验证，说明负面情绪未在价格端兑现。\",\"evidence_keys\":[\"cls:news:title\",\"baostock:event_window_return\",\"baostock:窗口末日收盘:2026-10-26\"]},{\"note\":\"保留原新闻标题与事件窗口收益，补充事件日收盘价作为基准锚点，与窗口收益共同构成可复算的价格验证链，增强结论可验证性。\",\"evidence_keys\":[\"cls:news:title\",\"baostock:event_window_return\",\"baostock:事件日收盘:2026-10-21\"]}]}"
+}

@@ -1,0 +1,77 @@
+﻿company_code,company_name,claim_id,role,backend,claim_type,topic,polarity,n_premises,sources,methods,sentence
+600519,贵州茅台,1,fin,llm,dir,REVENUE_GROWTH,-1,2,cninfo,vertical_compare,2025年公司营业总收入为1720.54亿元，同比下降1.20%。
+600519,贵州茅台,2,fin,llm,dir,PROFIT_QUALITY,-1,2,cninfo,vertical_compare,2025年归母净利润为823.20亿元，同比下降4.53%。
+600519,贵州茅台,3,fin,llm,fact,CASHFLOW,0,2,cninfo,cashflow_analysis,2025年经营活动现金流量净额为615.22亿元，为正，现金回款稳健。
+600519,贵州茅台,4,fin,llm,fact,PROFIT_QUALITY,0,2,cninfo,dupont,【盈利质量】依据归母净利润·2025 823.20亿元；营业收入·2025 1720.54亿元，整体中性。
+600519,贵州茅台,9,mkt,llm,fact,PRICE_MOVE,1,4,baostock|sw_industry,event_study|peer_compare,近一年前复权股价由1370.42元变动至1392.05元，区间上涨1.58%。
+600519,贵州茅台,10,mkt,llm,dir,BENCHMARK,-1,3,baostock|sw_industry,event_study|peer_compare,近一年个股收益1.58%，同期沪深300收益17.66%，跑输大盘。
+600519,贵州茅台,11,mkt,llm,dir,VALUATION,1,3,baostock|sw_industry,valuation|peer_compare,当前PE(TTM)为21.4倍，近五年中位为27.8倍，估值相对历史偏低。
+600519,贵州茅台,12,mkt,llm,dir,PEER_COMPARE,-1,2,baostock|sw_industry,peer_compare|valuation,同行业可比公司PE中位数为16.8倍，公司估值相对同业偏高。
+600519,贵州茅台,16,news,llm,attr,CAUSAL_CHAIN,-1,2,baostock|cls,causal_chain|cross_validate,【因果链】依据news·title 独家|部分经销商代售精品茅台提价至2410元/瓶；event window return -4.23%，整体偏负面。
+600519,贵州茅台,17,news,llm,dir,EVENT_IMPACT,-1,4,baostock|cls,event_study|cross_validate,事件窗口内股价由1355.29元变动至1297.99元，累计下跌4.23%，市场反应消极。
+600519,贵州茅台,18,news,llm,dir,SENTIMENT,-1,2,baostock|cls,event_study|cross_validate,【SENTIMENT】依据news·title 独家|部分经销商代售精品茅台提价至2410元/瓶；event window return -4.23%，整体偏负面。
+600519,贵州茅台,21,mgmt,llm,fact,MDA_STRATEGY,-1,3,broker_report|cninfo,mda_compare,2025年MD&A篇幅17763字，较2024年18509字减少，管理层叙述有所收缩。
+600519,贵州茅台,22,mgmt,llm,fact,THIRD_PARTY_VIEW,1,2,broker_report|cninfo,mda_compare,期内共有4份券商研报覆盖，第三方机构关注度较高。
+600519,贵州茅台,26,risk,llm,fact,RISK_MATRIX,0,3,akshare|cls,risk_quantification,近一年年化波动率22.68%，近五年整体24.70%，波动水平持平。
+600519,贵州茅台,27,risk,llm,fact,RISK_EVENT,0,2,akshare|cls,risk_matrix,监测到1条负面/风险类新闻，存在明显事件性风险信号。
+600519,贵州茅台,28,risk,llm,dir,RISK_EVENT,1,2,akshare|cls,risk_matrix,监测到1条负面/风险类新闻，存在明显事件性风险信号。
+300750,宁德时代,1,fin,llm,dir,REVENUE_GROWTH,1,2,cninfo,vertical_compare,2025年公司营业总收入为4237.02亿元，同比增长17.04%。
+300750,宁德时代,2,fin,llm,dir,PROFIT_QUALITY,1,2,cninfo,vertical_compare,2025年归母净利润为722.01亿元，同比增长42.28%。
+300750,宁德时代,3,fin,llm,fact,CASHFLOW,1,2,cninfo,cashflow_analysis,2025年经营活动现金流量净额为1332.20亿元，为正，现金回款稳健。
+300750,宁德时代,4,fin,llm,fact,PROFIT_QUALITY,1,2,cninfo,vertical_compare,【盈利质量】依据营业收入·2025 4237.02亿元；归母净利润·2025 722.01亿元，整体偏正面。
+300750,宁德时代,9,mkt,llm,fact,PRICE_MOVE,-1,4,baostock|sw_industry,event_study,近一年前复权股价由390.73元变动至232.92元，区间下跌40.39%。
+300750,宁德时代,10,mkt,llm,dir,BENCHMARK,-1,3,baostock|sw_industry,event_study,近一年个股收益-40.39%，同期沪深300收益17.66%，跑输大盘。
+300750,宁德时代,11,mkt,llm,dir,VALUATION,1,3,baostock|sw_industry,valuation,当前PE(TTM)为12.3倍，近五年中位为24.3倍，估值相对历史偏低。
+300750,宁德时代,12,mkt,llm,dir,PEER_COMPARE,1,2,baostock|sw_industry,peer_compare|valuation,同行业可比公司PE中位数为16.8倍，公司估值相对同业偏低。
+300750,宁德时代,16,news,llm,attr,EVENT_IMPACT,-1,2,baostock|cls,causal_chain|cross_validate,【事件冲击】依据news·title 瑞银：将宁德时代目标价由820港元下调至730港元 单位利润因产品结构及退税变动而承压；event window return 4.43%，整体偏负面。
+300750,宁德时代,17,news,llm,dir,SENTIMENT,-1,2,baostock|cls,event_study|cross_validate,【SENTIMENT】依据news·title 瑞银：将宁德时代目标价由820港元下调至730港元 单位利润因产品结构及退税变动而承压；event window return 4.43%，整体偏负面。
+300750,宁德时代,18,news,llm,dir,EVENT_IMPACT,1,4,baostock|cls,event_study|cross_validate,事件窗口内股价由227.90元变动至238.00元，累计上涨4.43%，市场反应积极。
+300750,宁德时代,22,mgmt,llm,fact,MDA_STRATEGY,0,3,broker_report|cninfo,mda_compare,2025年MD&A篇幅32809字，较2024年33389字持平，管理层叙述持平。
+300750,宁德时代,23,mgmt,llm,fact,THIRD_PARTY_VIEW,1,2,broker_report|cninfo,mda_compare,期内共有4份券商研报覆盖，第三方机构关注度较高。
+300750,宁德时代,27,risk,llm,fact,RISK_MATRIX,0,3,akshare|cls,risk_quantification,近一年年化波动率38.08%，近五年整体41.26%，波动水平持平。
+300750,宁德时代,28,risk,llm,fact,RISK_EVENT,-1,2,akshare|cls,risk_matrix,监测到1条负面/风险类新闻，存在明显事件性风险信号。
+300750,宁德时代,29,risk,llm,attr,RISK_FORECAST,-1,2,akshare|cls,risk_matrix|risk_quantification,【风险预测】依据negative news count 1；annualized vol·5y 41.26%，整体偏负面。
+600036,招商银行,1,fin,llm,dir,REVENUE_GROWTH,0,2,cninfo,vertical_compare,2025年公司营业总收入为3375.32亿元，同比持平0.01%。
+600036,招商银行,2,fin,llm,dir,PROFIT_QUALITY,1,2,cninfo,vertical_compare,2025年归母净利润为1501.81亿元，同比增长1.21%。
+600036,招商银行,3,fin,llm,fact,CASHFLOW,1,2,cninfo,cashflow_analysis,2025年经营活动现金流量净额为4514.57亿元，为正，现金回款稳健。
+600036,招商银行,8,mkt,llm,dir,VALUATION,1,3,baostock|sw_industry,valuation,当前PE(TTM)为7.2倍，近五年中位为6.7倍，估值相对历史偏低。
+600036,招商银行,9,mkt,llm,dir,PEER_COMPARE,1,2,baostock|sw_industry,peer_compare|valuation,同行业可比公司PE中位数为16.8倍，公司估值相对同业偏低。
+600036,招商银行,10,news,llm,dir,EVENT_IMPACT,1,4,baostock|cls,event_study|cross_validate,事件窗口内股价由40.90元变动至41.35元，累计上涨1.10%，市场反应积极。
+600036,招商银行,11,news,llm,attr,CAUSAL_CHAIN,1,2,baostock|cls,causal_chain|cross_validate,【因果链】依据news·title 招商银行：独立董事张湧任职资格获批；event window return 1.10%，整体偏正面。
+600036,招商银行,12,news,llm,dir,SENTIMENT,1,2,baostock|cls,event_study|cross_validate,【SENTIMENT】依据news·title 招商银行：独立董事张湧任职资格获批；event window return 1.10%，整体偏正面。
+600036,招商银行,15,mgmt,llm,fact,MDA_STRATEGY,1,3,broker_report|cninfo,mda_compare,2025年MD&A篇幅73854字，较2024年70288字增加，管理层叙述更充分。
+600036,招商银行,16,mgmt,llm,fact,THIRD_PARTY_VIEW,0,2,broker_report|cninfo,mda_compare,期内共有4份券商研报覆盖，第三方机构关注度较高。
+600036,招商银行,20,risk,llm,fact,RISK_MATRIX,0,3,akshare|cls,risk_quantification,近一年年化波动率17.27%，近五年整体25.07%，波动水平持平。
+600036,招商银行,21,risk,llm,fact,RISK_EVENT,0,2,akshare|cls,risk_matrix,监测到1条负面/风险类新闻，存在明显事件性风险信号。
+600036,招商银行,22,risk,llm,dir,RISK_EVENT,1,2,akshare|cls,risk_matrix,监测到1条负面/风险类新闻，存在明显事件性风险信号。
+600309,万华化学,1,fin,llm,fact,REVENUE_GROWTH,1,2,cninfo,vertical_compare,2025年公司营业总收入为2032.35亿元，同比增长11.62%。
+600309,万华化学,2,fin,llm,dir,PROFIT_QUALITY,-1,3,cninfo,vertical_compare,2025年归母净利润为125.27亿元，同比下降3.88%。
+600309,万华化学,3,fin,llm,fact,CASHFLOW,1,2,cninfo,cashflow_analysis,2025年经营活动现金流量净额为331.05亿元，为正，现金回款稳健。
+600309,万华化学,8,mkt,llm,fact,PRICE_MOVE,1,4,baostock|sw_industry,event_study|peer_compare,近一年前复权股价由60.08元变动至70.20元，区间上涨16.85%。
+600309,万华化学,9,mkt,llm,dir,BENCHMARK,-1,3,baostock|sw_industry,event_study|peer_compare,近一年个股收益16.85%，同期沪深300收益17.66%，跑输大盘。
+600309,万华化学,10,mkt,llm,dir,VALUATION,1,3,baostock|sw_industry,valuation|peer_compare,当前PE(TTM)为11.5倍，近五年中位为15.5倍，估值相对历史偏低。
+600309,万华化学,11,mkt,llm,dir,PEER_COMPARE,1,2,baostock|sw_industry,peer_compare|valuation,同行业可比公司PE中位数为16.8倍，公司估值相对同业偏低。
+600309,万华化学,16,news,llm,dir,EVENT_IMPACT,1,4,baostock|cls,event_study|cross_validate,事件窗口内股价由67.65元变动至70.61元，累计上涨4.38%，市场反应积极。
+600309,万华化学,17,news,llm,attr,CAUSAL_CHAIN,1,2,baostock|cls,causal_chain|cross_validate,【因果链】依据news·title 万华化学：第三季度净利同比增长84.38% 环比下降11%；event window return 4.38%，整体偏正面。
+600309,万华化学,18,news,llm,dir,SENTIMENT,1,2,baostock|cls,event_study|cross_validate,【SENTIMENT】依据news·title 万华化学：第三季度净利同比增长84.38% 环比下降11%；event window return 4.38%，整体偏正面。
+600309,万华化学,19,news,llm,dir,REVENUE_GROWTH,0,2,baostock|cls,cross_validate,【营收增长】依据news·title 万华化学：第三季度净利同比增长84.38% 环比下降11%；event window return 4.38%，整体中性。
+600309,万华化学,22,mgmt,llm,fact,MDA_STRATEGY,1,3,broker_report|cninfo,mda_compare,2025年MD&A篇幅30782字，较2024年29679字增加，管理层叙述更充分。
+600309,万华化学,23,mgmt,llm,fact,THIRD_PARTY_VIEW,1,2,broker_report|cninfo,mda_compare,期内共有4份券商研报覆盖，第三方机构关注度较高。
+600309,万华化学,27,risk,llm,dir,RISK_MATRIX,-1,3,akshare|cls,risk_quantification|risk_matrix,近一年年化波动率36.03%，近五年整体29.92%，波动水平下降。
+600309,万华化学,28,risk,llm,fact,RISK_EVENT,0,2,akshare|cls,risk_matrix,监测到0条负面/风险类新闻，暂无明显事件性风险信号。
+600309,万华化学,29,risk,llm,attr,RISK_FORECAST,-1,3,akshare|cls,risk_quantification|risk_matrix,【风险预测】依据annualized vol·1y 36.03%；annualized vol·5y 29.92%；negative news count 0，整体偏负面。
+688981,中芯国际,1,fin,llm,dir,REVENUE_GROWTH,1,2,cninfo,vertical_compare,2025年公司营业总收入为673.23亿元，同比增长16.49%。
+688981,中芯国际,2,fin,llm,fact,PROFIT_QUALITY,1,2,cninfo,vertical_compare,2025年归母净利润为50.41亿元，同比增长36.29%。
+688981,中芯国际,3,fin,llm,fact,CASHFLOW,1,2,cninfo,cashflow_analysis,2025年经营活动现金流量净额为200.81亿元，为正，现金回款稳健。
+688981,中芯国际,8,mkt,llm,fact,PRICE_MOVE,-1,4,baostock|sw_industry,event_study|peer_compare,近一年前复权股价由128.55元变动至96.79元，区间下跌24.71%。
+688981,中芯国际,9,mkt,llm,dir,BENCHMARK,-1,3,baostock|sw_industry,event_study|peer_compare,近一年个股收益-24.71%，同期沪深300收益17.66%，跑输大盘。
+688981,中芯国际,10,mkt,llm,dir,VALUATION,-1,3,baostock|sw_industry,valuation|peer_compare,当前PE(TTM)为115.0倍，近五年中位为79.1倍，估值相对历史偏高。
+688981,中芯国际,11,mkt,llm,dir,PEER_COMPARE,-1,2,baostock|sw_industry,peer_compare|valuation,同行业可比公司PE中位数为16.8倍，公司估值相对同业偏高。
+688981,中芯国际,15,news,llm,attr,CAUSAL_CHAIN,1,2,baostock|cls,causal_chain|cross_validate,【因果链】依据news·title 中芯国际：上半年净利润同比增长94.2% 主要系晶圆销量增加、平均售价上升及产品组合变动所致；event window return -0.17%，整体偏正面。
+688981,中芯国际,16,news,llm,dir,EVENT_IMPACT,0,4,baostock|cls,event_study|cross_validate,事件窗口内股价由126.33元变动至126.11元，累计持平0.17%，市场反应持平。
+688981,中芯国际,17,news,llm,dir,SENTIMENT,0,2,baostock|cls,event_study|cross_validate,【SENTIMENT】依据news·title 中芯国际：上半年净利润同比增长94.2% 主要系晶圆销量增加、平均售价上升及产品组合变动所致；event window return -0.17%，整体中性。
+688981,中芯国际,20,mgmt,llm,fact,MDA_STRATEGY,-1,3,broker_report|cninfo,mda_compare,2025年MD&A篇幅24264字，较2024年27167字减少，管理层叙述有所收缩。
+688981,中芯国际,21,mgmt,llm,fact,THIRD_PARTY_VIEW,0,2,broker_report|cninfo,mda_compare,期内共有4份券商研报覆盖，第三方机构关注度较高。
+688981,中芯国际,25,risk,llm,dir,RISK_MATRIX,-1,3,akshare|cls,risk_quantification|risk_matrix,近一年年化波动率53.07%，近五年整体45.09%，波动水平下降。
+688981,中芯国际,26,risk,llm,fact,RISK_EVENT,0,2,akshare|cls,risk_matrix,监测到0条负面/风险类新闻，暂无明显事件性风险信号。
+688981,中芯国际,27,risk,llm,attr,RISK_FORECAST,-1,3,akshare|cls,risk_quantification|risk_matrix,【风险预测】依据annualized vol·1y 53.07%；annualized vol·5y 45.09%；negative news count 0，整体偏负面。

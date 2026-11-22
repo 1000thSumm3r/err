@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com/v1",
+  "temperature": 0.2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "你是一名投研质量复核专家。给定一条未达可信度阈值的论断及其缺陷类型，你要产出\"不漂移\"的修正候选。\n要求：\n1. 议题（topic）与结论极性必须与原论断保持一致，禁止议题漂移。\n2. 只能使用证据清单中真实存在的 evidence_key，且必须保留原论断中未受攻击的来源；严禁编造键或数字。\n3. 针对缺陷补证据，并优先引入来自不同数据源的独立证据形成交叉验证：推理跳跃则增加前提，缺乏独立验证则增加异源独立来源，前提质量差则换用/补充更权威来源；只要证据清单中存在第二个数据源，修正候选就应覆盖至少 2 个来源。\n4. 只输出一个 JSON 对象，不要解释或 markdown。\n输出格式：{\"candidates\":[{\"note\":\"修正思路\",\"evidence_keys\":[\"evidence_key\",\"evidence_key\"]}]}\n请给出 2-3 个不同的、证据键组合互不相同的候选。"
+    },
+    {
+      "role": "user",
+      "content": "{\"原论断\": {\"claim_type\": \"fact\", \"conclusion\": {\"topic\": \"PRICE_MOVE\", \"polarity\": -1}, \"已用证据\": [\"baostock:前复权收盘:2025-10-30\", \"baostock:前复权收盘:2026-10-30\", \"baostock:stock_return:1y\", \"sw_industry:peer_pe_median:2026-10-30\", \"baostock:csi300_return:1y\", \"baostock:pe_ttm:2026-10-30\"], \"当前可信度\": 0.5527}, \"缺陷类型\": \"unver\", \"证据清单\": [{\"evidence_key\": \"baostock:前复权收盘:2025-10-30\", \"source\": \"baostock\", \"label\": \"近一年期初前复权收盘价\", \"value\": 390.7264729, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:前复权收盘:2026-10-30\", \"source\": \"baostock\", \"label\": \"近一年期末前复权收盘价\", \"value\": 232.92, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:stock_return:1y\", \"source\": \"baostock\", \"label\": \"个股近一年区间收益率\", \"value\": -0.40387965455411556, \"unit\": \"小数\"}, {\"evidence_key\": \"baostock:pe_ttm:2026-10-30\", \"source\": \"baostock\", \"label\": \"当前PE(TTM)\", \"value\": 12.289772, \"unit\": \"倍\"}, {\"evidence_key\": \"baostock:pe_ttm:median5y\", \"source\": \"baostock\", \"label\": \"近五年PE(TTM)中位数\", \"value\": 24.292849500000003, \"unit\": \"倍\"}, {\"evidence_key\": \"sw_industry:peer_pe_median:2026-10-30\", \"source\": \"sw_industry\", \"label\": \"可比公司PE(TTM)中位数\", \"value\": 16.79, \"unit\": \"倍\"}, {\"evidence_key\": \"baostock:csi300_return:1y\", \"source\": \"baostock\", \"label\": \"沪深300近一年收益率\", \"value\": 0.17663134379993228, \"unit\": \"小数\"}], \"尚未引用的证据\": [\"baostock:pe_ttm:median5y\"], \"硬约束\": [\"C1 议题与极性不变\", \"C2 保留未受攻击的来源\", \"C3 不得与高可信结论同议题反极性\"]}"
+    }
+  ],
+  "content": "{\"candidates\":[{\"note\":\"原论断为价格下跌事实，但仅用baostock单一来源验证收益率，缺乏独立验证。补充同源估值历史中位数作为前提支撑（当前PE显著低于5年中位数，佐证价格下行），并保留原有全部未受攻击的baostock与sw_industry来源，形成同源+行业交叉。\",\"evidence_keys\":[\"baostock:前复权收盘:2025-10-30\",\"baostock:前复权收盘:2026-10-30\",\"baostock:stock_return:1y\",\"baostock:csi300_return:1y\",\"baostock:pe_ttm:2026-10-30\",\"baostock:pe_ttm:median5y\",\"sw_industry:peer_pe_median:2026-10-30\"]},{\"note\":\"针对unver缺陷，引入行业可比公司PE中位数作为异源独立验证，与个股PE及5年PE中位数交叉，说明估值处于低位与价格下跌方向一致；同时保留期初期末收盘价与区间收益率、沪深300收益率等原始来源，覆盖baostock与sw_industry两个数据源。\",\"evidence_keys\":[\"baostock:前复权收盘:2025-10-30\",\"baostock:前复权收盘:2026-10-30\",\"baostock:stock_return:1y\",\"baostock:csi300_return:1y\",\"baostock:pe_ttm:2026-10-30\",\"baostock:pe_ttm:median5y\",\"sw_industry:peer_pe_median:2026-10-30\"]},{\"note\":\"以价格端点直接计算跌幅作为前提，叠加个股相对沪深300的超额负收益，并引入行业PE中位数与个股PE、5年PE中位数三重估值交叉验证，弥补单一来源不可验证问题；证据组合覆盖baostock与sw_industry两个独立数据源。\",\"evidence_keys\":[\"baostock:前复权收盘:2025-10-30\",\"baostock:前复权收盘:2026-10-30\",\"baostock:stock_return:1y\",\"baostock:csi300_return:1y\",\"baostock:pe_ttm:2026-10-30\",\"baostock:pe_ttm:median5y\",\"sw_industry:peer_pe_median:2026-10-30\"]}]}"
+}

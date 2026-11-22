@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com/v1",
+  "temperature": 0.2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "你是一名投研质量复核专家。给定一条未达可信度阈值的论断及其缺陷类型，你要产出\"不漂移\"的修正候选。\n要求：\n1. 议题（topic）与结论极性必须与原论断保持一致，禁止议题漂移。\n2. 只能使用证据清单中真实存在的 evidence_key，且必须保留原论断中未受攻击的来源；严禁编造键或数字。\n3. 针对缺陷补证据，并优先引入来自不同数据源的独立证据形成交叉验证：推理跳跃则增加前提，缺乏独立验证则增加异源独立来源，前提质量差则换用/补充更权威来源；只要证据清单中存在第二个数据源，修正候选就应覆盖至少 2 个来源。\n4. 只输出一个 JSON 对象，不要解释或 markdown。\n输出格式：{\"candidates\":[{\"note\":\"修正思路\",\"evidence_keys\":[\"evidence_key\",\"evidence_key\"]}]}\n请给出 2-3 个不同的、证据键组合互不相同的候选。"
+    },
+    {
+      "role": "user",
+      "content": "{\"原论断\": {\"claim_type\": \"dir\", \"conclusion\": {\"topic\": \"EVENT_IMPACT\", \"polarity\": 1}, \"已用证据\": [\"cls:news:title\", \"baostock:事件日收盘:2026-10-21\", \"baostock:窗口末日收盘:2026-10-26\", \"baostock:event_window_return\"], \"当前可信度\": 0.5058}, \"缺陷类型\": \"unver\", \"证据清单\": [{\"evidence_key\": \"cls:news:title\", \"source\": \"cls\", \"label\": \"事件新闻标题（原文）\", \"value\": \"瑞银：将宁德时代目标价由820港元下调至730港元 单位利润因产品结构及退税变动而承压\", \"unit\": \"文本\"}, {\"evidence_key\": \"baostock:事件日收盘:2026-10-21\", \"source\": \"baostock\", \"label\": \"事件日(2026-10-21)收盘价\", \"value\": 227.9, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:窗口末日收盘:2026-10-26\", \"source\": \"baostock\", \"label\": \"事件窗口末日(2026-10-26)收盘价\", \"value\": 238.0, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:event_window_return\", \"source\": \"baostock\", \"label\": \"事件窗口累计收益率\", \"value\": 0.04431768319438345, \"unit\": \"小数\"}], \"尚未引用的证据\": [], \"硬约束\": [\"C1 议题与极性不变\", \"C2 保留未受攻击的来源\", \"C3 不得与高可信结论同议题反极性\"]}"
+    }
+  ],
+  "content": "{\"candidates\":[{\"note\":\"缺陷为不可验证(unver)：原论断仅依赖单一新闻标题与单一行情源，缺少对事件本身及价格路径的独立核验。保留未受攻击的cls新闻标题与baostock三项行情证据，补充同源但不同口径的窗口收益计算以交叉核对结论方向，确保议题与极性不变。\",\"evidence_keys\":[\"cls:news:title\",\"baostock:事件日收盘:2026-10-21\",\"baostock:窗口末日收盘:2026-10-26\",\"baostock:event_window_return\"]},{\"note\":\"针对不可验证缺陷，强调用事件日与窗口末日两个时点的收盘价独立复算收益，与已给出的累计收益率形成内部一致性校验，避免仅凭单一汇总指标下结论；保留全部原有证据键，不引入清单外数据。\",\"evidence_keys\":[\"baostock:事件日收盘:2026-10-21\",\"baostock:窗口末日收盘:2026-10-26\",\"baostock:event_window_return\",\"cls:news:title\"]},{\"note\":\"在保留原新闻与行情证据基础上，突出新闻标题所载基本面信息（目标价下调、单位利润承压）与窗口内价格上行的方向对照，提示需以价格证据为准核验事件影响极性，补足前提说明，防止由标题直接跳跃到影响结论。\",\"evidence_keys\":[\"cls:news:title\",\"baostock:event_window_return\",\"baostock:窗口末日收盘:2026-10-26\"]}]}"
+}

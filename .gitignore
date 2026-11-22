@@ -1,0 +1,28 @@
+# 原始财报 / 公告 PDF（体积大，可从交易所官网重新下载）
+*.pdf
+
+# Python 字节码 / 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 环境变量 / 密钥（防止误传 API key）
+.env
+.env.*
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+
+# 操作系统
+.DS_Store
+Thumbs.db

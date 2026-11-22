@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com/v1",
+  "temperature": 0.2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "你是一名投研质量复核专家。给定一条未达可信度阈值的论断及其缺陷类型，你要产出\"不漂移\"的修正候选。\n要求：\n1. 议题（topic）与结论极性必须与原论断保持一致，禁止议题漂移。\n2. 只能使用证据清单中真实存在的 evidence_key，且必须保留原论断中未受攻击的来源；严禁编造键或数字。\n3. 针对缺陷补证据，并优先引入来自不同数据源的独立证据形成交叉验证：推理跳跃则增加前提，缺乏独立验证则增加异源独立来源，前提质量差则换用/补充更权威来源；只要证据清单中存在第二个数据源，修正候选就应覆盖至少 2 个来源。\n4. 只输出一个 JSON 对象，不要解释或 markdown。\n输出格式：{\"candidates\":[{\"note\":\"修正思路\",\"evidence_keys\":[\"evidence_key\",\"evidence_key\"]}]}\n请给出 2-3 个不同的、证据键组合互不相同的候选。"
+    },
+    {
+      "role": "user",
+      "content": "{\"原论断\": {\"claim_type\": \"dir\", \"conclusion\": {\"topic\": \"SENTIMENT\", \"polarity\": 0}, \"已用证据\": [\"cls:news:title\", \"baostock:event_window_return\"], \"当前可信度\": 0.5506}, \"缺陷类型\": \"rebut_missed\", \"证据清单\": [{\"evidence_key\": \"cls:news:title\", \"source\": \"cls\", \"label\": \"事件新闻标题（原文）\", \"value\": \"中芯国际：上半年净利润同比增长94.2% 主要系晶圆销量增加、平均售价上升及产品组合变动所致\", \"unit\": \"文本\"}, {\"evidence_key\": \"baostock:事件日收盘:2026-08-27\", \"source\": \"baostock\", \"label\": \"事件日(2026-08-27)收盘价\", \"value\": 126.33, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:窗口末日收盘:2026-09-01\", \"source\": \"baostock\", \"label\": \"事件窗口末日(2026-09-01)收盘价\", \"value\": 126.11, \"unit\": \"元/股\"}, {\"evidence_key\": \"baostock:event_window_return\", \"source\": \"baostock\", \"label\": \"事件窗口累计收益率\", \"value\": -0.0017414707512071192, \"unit\": \"小数\"}], \"尚未引用的证据\": [\"baostock:事件日收盘:2026-08-27\", \"baostock:窗口末日收盘:2026-09-01\"], \"硬约束\": [\"C1 议题与极性不变\", \"C2 保留未受攻击的来源\", \"C3 不得与高可信结论同议题反极性\"]}"
+    }
+  ],
+  "content": "{\"candidates\":[{\"note\":\"补入事件日与窗口末日收盘价，用价格路径直接验证窗口收益为负，弥补原论断仅凭单一收益指标、缺乏价格层面佐证的推理跳跃；保留原新闻标题与窗口收益两个来源。\",\"evidence_keys\":[\"cls:news:title\",\"baostock:event_window_return\",\"baostock:事件日收盘:2026-08-27\",\"baostock:窗口末日收盘:2026-09-01\"]},{\"note\":\"以事件日收盘价与窗口末日收盘价构成同源价格序列，与窗口累计收益率交叉核对，确认利好新闻后价格未上行、情绪未转正，补足原论断缺失的价格证据链。\",\"evidence_keys\":[\"cls:news:title\",\"baostock:事件日收盘:2026-08-27\",\"baostock:窗口末日收盘:2026-09-01\"]},{\"note\":\"保留新闻标题与窗口收益作为核心，仅补充窗口末日收盘价作为终点锚定，形成新闻—收益—价格三要素的最小交叉验证组合，避免单一指标支撑结论。\",\"evidence_keys\":[\"cls:news:title\",\"baostock:event_window_return\",\"baostock:窗口末日收盘:2026-09-01\"]}]}"
+}

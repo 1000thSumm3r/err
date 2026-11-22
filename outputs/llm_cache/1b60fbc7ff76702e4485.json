@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com/v1",
+  "temperature": 0.2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "你是一名投研质量复核专家。给定一条未达可信度阈值的论断及其缺陷类型，你要产出\"不漂移\"的修正候选。\n要求：\n1. 议题（topic）与结论极性必须与原论断保持一致，禁止议题漂移。\n2. 只能使用证据清单中真实存在的 evidence_key，且必须保留原论断中未受攻击的来源；严禁编造键或数字。\n3. 针对缺陷补证据，并优先引入来自不同数据源的独立证据形成交叉验证：推理跳跃则增加前提，缺乏独立验证则增加异源独立来源，前提质量差则换用/补充更权威来源；只要证据清单中存在第二个数据源，修正候选就应覆盖至少 2 个来源。\n4. 只输出一个 JSON 对象，不要解释或 markdown。\n输出格式：{\"candidates\":[{\"note\":\"修正思路\",\"evidence_keys\":[\"evidence_key\",\"evidence_key\"]}]}\n请给出 2-3 个不同的、证据键组合互不相同的候选。"
+    },
+    {
+      "role": "user",
+      "content": "{\"原论断\": {\"claim_type\": \"fact\", \"conclusion\": {\"topic\": \"RISK_MATRIX\", \"polarity\": 0}, \"已用证据\": [\"akshare:annualized_vol:1y\", \"akshare:annualized_vol:5y\", \"cls:negative_news_count\"], \"当前可信度\": 0.5929}, \"缺陷类型\": \"unver\", \"证据清单\": [{\"evidence_key\": \"akshare:annualized_vol:1y\", \"source\": \"akshare\", \"label\": \"近一年年化波动率\", \"value\": 0.22682056299947725, \"unit\": \"小数\"}, {\"evidence_key\": \"akshare:annualized_vol:5y\", \"source\": \"akshare\", \"label\": \"近五年年化波动率\", \"value\": 0.24698274992218777, \"unit\": \"小数\"}, {\"evidence_key\": \"cls:negative_news_count\", \"source\": \"cls\", \"label\": \"负面/风险类新闻条数\", \"value\": 1.0, \"unit\": \"条\"}], \"尚未引用的证据\": [], \"硬约束\": [\"C1 议题与极性不变\", \"C2 保留未受攻击的来源\", \"C3 不得与高可信结论同议题反极性\"]}"
+    }
+  ],
+  "content": "{\"candidates\":[{\"note\":\"缺陷为不可验证(unver)：原论断仅依赖单一数据源akshare的波动率指标与cls负面新闻计数，缺乏独立异源交叉验证。保留全部未受攻击的原始来源，补充cls负面新闻计数作为独立风险信号与akshare波动率形成跨源验证，强化RISK_MATRIX风险极性的可验证性。\",\"evidence_keys\":[\"akshare:annualized_vol:1y\",\"akshare:annualized_vol:5y\",\"cls:negative_news_count\"]},{\"note\":\"针对unver缺陷，优先引入不同数据源的独立证据：以cls负面新闻计数作为舆情侧独立验证，与akshare近一年年化波动率形成双源交叉；同时保留近五年波动率作为长期基准，避免仅凭单期指标推断风险水平。\",\"evidence_keys\":[\"akshare:annualized_vol:1y\",\"cls:negative_news_count\"]},{\"note\":\"以近五年年化波动率作为长期基准前提，叠加cls负面新闻计数的异源独立信号，构建'长期波动基准+舆情风险'的双源验证结构，弥补原论断缺乏独立验证的缺陷，议题与风险极性保持不变。\",\"evidence_keys\":[\"akshare:annualized_vol:5y\",\"cls:negative_news_count\"]}]}"
+}

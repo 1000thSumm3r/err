@@ -1,0 +1,6 @@
+﻿company_code,company_name,n_total,n_passed,final_pass_rate,pass_rate_target,system_converged,stop_reason,n_replaced_rounds
+600519,贵州茅台,16,8,0.5,0.7,0,no_repairable,3
+300750,宁德时代,16,10,0.625,0.7,0,no_repairable,3
+600036,招商银行,13,11,0.8462,0.7,1,pass_rate_target_met,1
+600309,万华化学,16,12,0.75,0.7,1,pass_rate_target_met,1
+688981,中芯国际,15,15,1.0,0.7,1,pass_rate_target_met,1

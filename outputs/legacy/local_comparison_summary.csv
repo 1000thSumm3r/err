@@ -1,0 +1,4 @@
+﻿method,Fact,Cons,Cov,objective,traceability,objective_gain_vs_FULL
+FULL,0.8339,1.0,0.7692,0.8759,1.0,
+B1_one_shot,0.0,1.0,0.7692,0.5423,0.0,0.3336
+B2_no_revision,0.75,1.0,0.0769,0.6692,1.0,0.2067
