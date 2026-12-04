@@ -1,0 +1,7796 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-04T19:53:48+08:00",
+  "document": {
+    "doc_id": "1225002238",
+    "company_code": "300750",
+    "company_name": "宁德时代",
+    "doc_type": "announcement",
+    "source_file": "原始公告/1225002238.pdf",
+    "source_path": "D:\\微信\\xwechat_files\\wxid_qaahc80cehbz22_dbc5\\msg\\file\\2026-11\\data\\data\\300750_宁德时代\\原始公告\\1225002238.pdf",
+    "sha256": "c5bbdde6f392db5d36f568f70afa368ef51b792d648483407d1d97ac0769b585",
+    "announcement_id": "1225002238",
+    "announce_date": "2026-03-10",
+    "title": "2025年度内部控制审计报告",
+    "gist": "宁德时代2025年度内部控制审计报告。",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002238.PDF",
+    "page_count": 8,
+    "detected_as": "image_only"
+  },
+  "ocr": {
+    "engine": "RapidOCR",
+    "flavor": "rapidocr_1x",
+    "package": "rapidocr-onnxruntime",
+    "package_version": "1.2.3",
+    "runtime": "onnxruntime",
+    "runtime_version": "1.32.0",
+    "language": "chinese+english（PP-OCR 默认中英混合模型）",
+    "offline": true,
+    "providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "status": "ocr_parsed",
+    "elapsed_seconds": 248.752,
+    "group_elapsed_seconds": [
+      248.752
+    ],
+    "render_dpi": 200,
+    "max_pages_applied": 8,
+    "confidence_mean": 0.8007,
+    "confidence_min": 0.5003,
+    "confidence_max": 0.9525,
+    "block_count": 187,
+    "text_char_count": 2424,
+    "table_count": 27,
+    "amount_count": 1,
+    "numeric_count": 61,
+    "warnings": []
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 24.051,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.766,
+      "block_count": 10,
+      "text_char_count": 115,
+      "blocks": [
+        {
+          "block_id": "p1-b000",
+          "page_no": 1,
+          "bbox": [
+            275.0,
+            130.0,
+            579.0,
+            172.0
+          ],
+          "confidence": 0.8852,
+          "text": "GrantThornton",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b001",
+          "page_no": 1,
+          "bbox": [
+            276.0,
+            182.0,
+            367.0,
+            229.0
+          ],
+          "confidence": 0.518,
+          "text": "致同",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b002",
+          "page_no": 1,
+          "bbox": [
+            359.0,
+            582.0,
+            1321.0,
+            647.0
+          ],
+          "confidence": 0.8909,
+          "text": "宁德时代新能源科技股份有限公司",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b003",
+          "page_no": 1,
+          "bbox": [
+            650.0,
+            710.0,
+            1032.0,
+            773.0
+          ],
+          "confidence": 0.7198,
+          "text": "二〇二五年度",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b004",
+          "page_no": 1,
+          "bbox": [
+            1447.0,
+            809.0,
+            1633.0,
+            862.0
+          ],
+          "confidence": 0.5781,
+          "text": "致同会计师事",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b005",
+          "page_no": 1,
+          "bbox": [
+            584.0,
+            834.0,
+            1095.0,
+            896.0
+          ],
+          "confidence": 0.8226,
+          "text": "内部控制审计报告",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b006",
+          "page_no": 1,
+          "bbox": [
+            1518.0,
+            869.0,
+            1637.0,
+            925.0
+          ],
+          "confidence": 0.5374,
+          "text": "骑缝专",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b007",
+          "page_no": 1,
+          "bbox": [
+            371.0,
+            1906.0,
+            1284.0,
+            1966.0
+          ],
+          "confidence": 0.912,
+          "text": "致同会计师事务所（特殊普通合伙）",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b008",
+          "page_no": 1,
+          "bbox": [
+            840.0,
+            2212.0,
+            1420.0,
+            2239.0
+          ],
+          "confidence": 0.9075,
+          "text": "此码用于证明该审计报告是查由具有执业许可的会计师事务所出具，",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b009",
+          "page_no": 1,
+          "bbox": [
+            1192.0,
+            2253.0,
+            1407.0,
+            2279.0
+          ],
+          "confidence": 0.8886,
+          "text": "报告编码：京26SHXBL2L1",
+          "reading_order": 9,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p1-n000",
+          "page_no": 1,
+          "block_id": "p1-b009",
+          "raw": "26",
+          "number": 26.0,
+          "kind": "number",
+          "context": "报告编码：京26SHXBL2L1",
+          "bbox": [
+            1192.0,
+            2253.0,
+            1407.0,
+            2279.0
+          ],
+          "confidence": 0.8886
+        },
+        {
+          "number_id": "p1-n001",
+          "page_no": 1,
+          "block_id": "p1-b009",
+          "raw": "2",
+          "number": 2.0,
+          "kind": "number",
+          "context": "码：京26SHXBL2L1",
+          "bbox": [
+            1192.0,
+            2253.0,
+            1407.0,
+            2279.0
+          ],
+          "confidence": 0.8886
+        },
+        {
+          "number_id": "p1-n002",
+          "page_no": 1,
+          "block_id": "p1-b009",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "京26SHXBL2L1",
+          "bbox": [
+            1192.0,
+            2253.0,
+            1407.0,
+            2279.0
+          ],
+          "confidence": 0.8886
+        }
+      ],
+      "page_text": "GrantThornton\n致同\n宁德时代新能源科技股份有限公司\n二〇二五年度\n致同会计师事\n内部控制审计报告\n骑缝专\n致同会计师事务所（特殊普通合伙）\n此码用于证明该审计报告是查由具有执业许可的会计师事务所出具，\n报告编码：京26SHXBL2L1"
+    },
+    {
+      "page_no": 2,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 48.582,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8989,
+      "block_count": 25,
+      "text_char_count": 526,
+      "blocks": [
+        {
+          "block_id": "p2-b000",
+          "page_no": 2,
+          "bbox": [
+            275.0,
+            131.0,
+            577.0,
+            173.0
+          ],
+          "confidence": 0.9064,
+          "text": "GrantThornton",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b001",
+          "page_no": 2,
+          "bbox": [
+            1113.0,
+            175.0,
+            1414.0,
+            197.0
+          ],
+          "confidence": 0.8948,
+          "text": "致同会计师事务所（特殊普通合伙）",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b002",
+          "page_no": 2,
+          "bbox": [
+            276.0,
+            183.0,
+            367.0,
+            230.0
+          ],
+          "confidence": 0.6341,
+          "text": "致同",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b003",
+          "page_no": 2,
+          "bbox": [
+            1116.0,
+            202.0,
+            1415.0,
+            222.0
+          ],
+          "confidence": 0.842,
+          "text": "中国北京朝阳区建国门外大街22号",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b004",
+          "page_no": 2,
+          "bbox": [
+            1114.0,
+            227.0,
+            1328.0,
+            247.0
+          ],
+          "confidence": 0.9056,
+          "text": "赛特广场5层邮编100004",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b005",
+          "page_no": 2,
+          "bbox": [
+            1112.0,
+            250.0,
+            1286.0,
+            276.0
+          ],
+          "confidence": 0.8805,
+          "text": "电话+861085665588",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b006",
+          "page_no": 2,
+          "bbox": [
+            1111.0,
+            275.0,
+            1286.0,
+            301.0
+          ],
+          "confidence": 0.8844,
+          "text": "传真+861085665120",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b007",
+          "page_no": 2,
+          "bbox": [
+            1111.0,
+            303.0,
+            1270.0,
+            326.0
+          ],
+          "confidence": 0.8782,
+          "text": "www.grantthornton.cn",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b008",
+          "page_no": 2,
+          "bbox": [
+            669.0,
+            488.0,
+            1015.0,
+            531.0
+          ],
+          "confidence": 0.8875,
+          "text": "内部控制审计报告",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b009",
+          "page_no": 2,
+          "bbox": [
+            910.0,
+            597.0,
+            1401.0,
+            628.0
+          ],
+          "confidence": 0.9378,
+          "text": "致同审字（2026）第351A001325号",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b010",
+          "page_no": 2,
+          "bbox": [
+            278.0,
+            749.0,
+            932.0,
+            781.0
+          ],
+          "confidence": 0.9233,
+          "text": "宁德时代新能源科技股份有限公司全体股东：",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b011",
+          "page_no": 2,
+          "bbox": [
+            341.0,
+            818.0,
+            1408.0,
+            856.0
+          ],
+          "confidence": 0.9241,
+          "text": "按照《企业内部控制审计指引》及中国注册会计师执业准则的相关要求，",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b012",
+          "page_no": 2,
+          "bbox": [
+            274.0,
+            872.0,
+            1412.0,
+            909.0
+          ],
+          "confidence": 0.9256,
+          "text": "我们审计了宁德时代新能源科技股份有限公司（以下简称“宁德时代公司”）",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b013",
+          "page_no": 2,
+          "bbox": [
+            273.0,
+            926.0,
+            990.0,
+            962.0
+          ],
+          "confidence": 0.9048,
+          "text": "2025年12月31日的财务报告内部控制的有效性。",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b014",
+          "page_no": 2,
+          "bbox": [
+            347.0,
+            998.0,
+            748.0,
+            1030.0
+          ],
+          "confidence": 0.9099,
+          "text": "一、企业对内部控制的责任",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b015",
+          "page_no": 2,
+          "bbox": [
+            339.0,
+            1068.0,
+            1398.0,
+            1104.0
+          ],
+          "confidence": 0.9312,
+          "text": "按照《企业内部控制基本规范》、《企业内部控制应用指引》、《企业",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b016",
+          "page_no": 2,
+          "bbox": [
+            272.0,
+            1124.0,
+            1396.0,
+            1157.0
+          ],
+          "confidence": 0.9378,
+          "text": "内部控制评价指引》的规定，建立健全和有效实施内部控制，并评价其有效",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b017",
+          "page_no": 2,
+          "bbox": [
+            271.0,
+            1178.0,
+            755.0,
+            1208.0
+          ],
+          "confidence": 0.9259,
+          "text": "性是宁德时代公司董事会的责任。",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b018",
+          "page_no": 2,
+          "bbox": [
+            344.0,
+            1249.0,
+            677.0,
+            1279.0
+          ],
+          "confidence": 0.8953,
+          "text": "二、注册会计师的责任",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b019",
+          "page_no": 2,
+          "bbox": [
+            340.0,
+            1318.0,
+            1394.0,
+            1352.0
+          ],
+          "confidence": 0.9484,
+          "text": "我们的责任是在实施审计工作的基础上，对财务报告内部控制的有效性",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b020",
+          "page_no": 2,
+          "bbox": [
+            270.0,
+            1371.0,
+            1334.0,
+            1408.0
+          ],
+          "confidence": 0.9275,
+          "text": "发表审计意见，并对注意到的非财务报告内部控制的重大缺陷进行披露。",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b021",
+          "page_no": 2,
+          "bbox": [
+            340.0,
+            1440.0,
+            745.0,
+            1477.0
+          ],
+          "confidence": 0.8718,
+          "text": "三、内部控制的固有局限性",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b022",
+          "page_no": 2,
+          "bbox": [
+            340.0,
+            1515.0,
+            1374.0,
+            1549.0
+          ],
+          "confidence": 0.9429,
+          "text": "内部控制具有固有局限性，存在不能防止和发现错报的可能性。此外，",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b023",
+          "page_no": 2,
+          "bbox": [
+            271.0,
+            1570.0,
+            1393.0,
+            1603.0
+          ],
+          "confidence": 0.9525,
+          "text": "由于情况的变化可能导致内部控制变得不恰当，或对控制政策和程序遵循的",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b024",
+          "page_no": 2,
+          "bbox": [
+            267.0,
+            1624.0,
+            1396.0,
+            1657.0
+          ],
+          "confidence": 0.9008,
+          "text": "程度降低，根据内部控制审计结果推测未来内部控制的有效性具有一定风险。",
+          "reading_order": 24,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p2-n000",
+          "page_no": 2,
+          "block_id": "p2-b003",
+          "raw": "22",
+          "number": 22.0,
+          "kind": "number",
+          "context": "京朝阳区建国门外大街22号",
+          "bbox": [
+            1116.0,
+            202.0,
+            1415.0,
+            222.0
+          ],
+          "confidence": 0.842
+        },
+        {
+          "number_id": "p2-n001",
+          "page_no": 2,
+          "block_id": "p2-b004",
+          "raw": "5",
+          "number": 5.0,
+          "kind": "number",
+          "context": "赛特广场5层邮编100004",
+          "bbox": [
+            1114.0,
+            227.0,
+            1328.0,
+            247.0
+          ],
+          "confidence": 0.9056
+        },
+        {
+          "number_id": "p2-n002",
+          "page_no": 2,
+          "block_id": "p2-b004",
+          "raw": "100004",
+          "number": 100004.0,
+          "kind": "number",
+          "context": "赛特广场5层邮编100004",
+          "bbox": [
+            1114.0,
+            227.0,
+            1328.0,
+            247.0
+          ],
+          "confidence": 0.9056
+        },
+        {
+          "number_id": "p2-n003",
+          "page_no": 2,
+          "block_id": "p2-b005",
+          "raw": "861085665588",
+          "number": 861085665588.0,
+          "kind": "number",
+          "context": "电话+861085665588",
+          "bbox": [
+            1112.0,
+            250.0,
+            1286.0,
+            276.0
+          ],
+          "confidence": 0.8805
+        },
+        {
+          "number_id": "p2-n004",
+          "page_no": 2,
+          "block_id": "p2-b006",
+          "raw": "861085665120",
+          "number": 861085665120.0,
+          "kind": "number",
+          "context": "传真+861085665120",
+          "bbox": [
+            1111.0,
+            275.0,
+            1286.0,
+            301.0
+          ],
+          "confidence": 0.8844
+        },
+        {
+          "number_id": "p2-n005",
+          "page_no": 2,
+          "block_id": "p2-b009",
+          "raw": "2026",
+          "number": 2026.0,
+          "kind": "number",
+          "context": "致同审字（2026）第351A0013",
+          "bbox": [
+            910.0,
+            597.0,
+            1401.0,
+            628.0
+          ],
+          "confidence": 0.9378
+        },
+        {
+          "number_id": "p2-n006",
+          "page_no": 2,
+          "block_id": "p2-b009",
+          "raw": "351",
+          "number": 351.0,
+          "kind": "number",
+          "context": "同审字（2026）第351A001325号",
+          "bbox": [
+            910.0,
+            597.0,
+            1401.0,
+            628.0
+          ],
+          "confidence": 0.9378
+        },
+        {
+          "number_id": "p2-n007",
+          "page_no": 2,
+          "block_id": "p2-b009",
+          "raw": "001325",
+          "number": 1325.0,
+          "kind": "number",
+          "context": "2026）第351A001325号",
+          "bbox": [
+            910.0,
+            597.0,
+            1401.0,
+            628.0
+          ],
+          "confidence": 0.9378
+        },
+        {
+          "number_id": "p2-n008",
+          "page_no": 2,
+          "block_id": "p2-b013",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "2025年12月31日的财务报告内",
+          "bbox": [
+            273.0,
+            926.0,
+            990.0,
+            962.0
+          ],
+          "confidence": 0.9048
+        },
+        {
+          "number_id": "p2-n009",
+          "page_no": 2,
+          "block_id": "p2-b013",
+          "raw": "31",
+          "number": 31.0,
+          "kind": "number",
+          "context": "2025年12月31日的财务报告内部控制",
+          "bbox": [
+            273.0,
+            926.0,
+            990.0,
+            962.0
+          ],
+          "confidence": 0.9048
+        }
+      ],
+      "page_text": "GrantThornton\n致同会计师事务所（特殊普通合伙）\n致同\n中国北京朝阳区建国门外大街22号\n赛特广场5层邮编100004\n电话+861085665588\n传真+861085665120\nwww.grantthornton.cn\n内部控制审计报告\n致同审字（2026）第351A001325号\n宁德时代新能源科技股份有限公司全体股东：\n按照《企业内部控制审计指引》及中国注册会计师执业准则的相关要求，\n我们审计了宁德时代新能源科技股份有限公司（以下简称“宁德时代公司”）\n2025年12月31日的财务报告内部控制的有效性。\n一、企业对内部控制的责任\n按照《企业内部控制基本规范》、《企业内部控制应用指引》、《企业\n内部控制评价指引》的规定，建立健全和有效实施内部控制，并评价其有效\n性是宁德时代公司董事会的责任。\n二、注册会计师的责任\n我们的责任是在实施审计工作的基础上，对财务报告内部控制的有效性\n发表审计意见，并对注意到的非财务报告内部控制的重大缺陷进行披露。\n三、内部控制的固有局限性\n内部控制具有固有局限性，存在不能防止和发现错报的可能性。此外，\n由于情况的变化可能导致内部控制变得不恰当，或对控制政策和程序遵循的\n程度降低，根据内部控制审计结果推测未来内部控制的有效性具有一定风险。"
+    },
+    {
+      "page_no": 3,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 23.312,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.7832,
+      "block_count": 19,
+      "text_char_count": 174,
+      "blocks": [
+        {
+          "block_id": "p3-b000",
+          "page_no": 3,
+          "bbox": [
+            375.0,
+            199.0,
+            731.0,
+            254.0
+          ],
+          "confidence": 0.919,
+          "text": "Grant Thornton",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b001",
+          "page_no": 3,
+          "bbox": [
+            377.0,
+            263.0,
+            483.0,
+            318.0
+          ],
+          "confidence": 0.6638,
+          "text": "致同",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b002",
+          "page_no": 3,
+          "bbox": [
+            380.0,
+            454.0,
+            831.0,
+            489.0
+          ],
+          "confidence": 0.8372,
+          "text": "四、财务报告内部控制审计意见",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b003",
+          "page_no": 3,
+          "bbox": [
+            379.0,
+            522.0,
+            1390.0,
+            560.0
+          ],
+          "confidence": 0.9083,
+          "text": "我们认为，宁德时代公司于2025年12月31日按照《企业内部控制基本",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b004",
+          "page_no": 3,
+          "bbox": [
+            312.0,
+            573.0,
+            1264.0,
+            611.0
+          ],
+          "confidence": 0.8835,
+          "text": "规范》和相关规定在所有重大方面保持了有效的财务报告内部控制。",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b005",
+          "page_no": 3,
+          "bbox": [
+            244.0,
+            853.0,
+            426.0,
+            1000.0
+          ],
+          "confidence": 0.6387,
+          "text": "师事务所",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b006",
+          "page_no": 3,
+          "bbox": [
+            394.0,
+            862.0,
+            549.0,
+            1006.0
+          ],
+          "confidence": 0.7292,
+          "text": "（特殊普",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b007",
+          "page_no": 3,
+          "bbox": [
+            1422.0,
+            930.0,
+            1526.0,
+            974.0
+          ],
+          "confidence": 0.6656,
+          "text": "中国",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b008",
+          "page_no": 3,
+          "bbox": [
+            1386.0,
+            964.0,
+            1527.0,
+            1007.0
+          ],
+          "confidence": 0.7501,
+          "text": "注册会计师",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b009",
+          "page_no": 3,
+          "bbox": [
+            861.0,
+            986.0,
+            1079.0,
+            1021.0
+          ],
+          "confidence": 0.8537,
+          "text": "中国注册会计师",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b010",
+          "page_no": 3,
+          "bbox": [
+            1397.0,
+            998.0,
+            1521.0,
+            1046.0
+          ],
+          "confidence": 0.7137,
+          "text": "殷雪芳",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b011",
+          "page_no": 3,
+          "bbox": [
+            1378.0,
+            1036.0,
+            1529.0,
+            1082.0
+          ],
+          "confidence": 0.865,
+          "text": "350100010023",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b012",
+          "page_no": 3,
+          "bbox": [
+            1416.0,
+            1128.0,
+            1501.0,
+            1173.0
+          ],
+          "confidence": 0.6666,
+          "text": "中国",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b013",
+          "page_no": 3,
+          "bbox": [
+            860.0,
+            1168.0,
+            1080.0,
+            1201.0
+          ],
+          "confidence": 0.8075,
+          "text": "中国注册会计师",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b014",
+          "page_no": 3,
+          "bbox": [
+            1382.0,
+            1165.0,
+            1527.0,
+            1210.0
+          ],
+          "confidence": 0.792,
+          "text": "注册会计师",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b015",
+          "page_no": 3,
+          "bbox": [
+            1389.0,
+            1202.0,
+            1517.0,
+            1249.0
+          ],
+          "confidence": 0.7461,
+          "text": "郑海霞",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b016",
+          "page_no": 3,
+          "bbox": [
+            1379.0,
+            1238.0,
+            1525.0,
+            1277.0
+          ],
+          "confidence": 0.8979,
+          "text": "110101560021",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b017",
+          "page_no": 3,
+          "bbox": [
+            297.0,
+            1345.0,
+            456.0,
+            1379.0
+          ],
+          "confidence": 0.7245,
+          "text": "中国·北京",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b018",
+          "page_no": 3,
+          "bbox": [
+            857.0,
+            1349.0,
+            1133.0,
+            1382.0
+          ],
+          "confidence": 0.8175,
+          "text": "二〇二六年三月九日",
+          "reading_order": 18,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p3-t00",
+          "page_no": 3,
+          "bbox": [
+            244.0,
+            853.0,
+            549.0,
+            1006.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p3-b005",
+                "col_index": 0,
+                "text": "师事务所",
+                "confidence": 0.6387,
+                "bbox": [
+                  244.0,
+                  853.0,
+                  426.0,
+                  1000.0
+                ]
+              },
+              {
+                "block_id": "p3-b006",
+                "col_index": 1,
+                "text": "（特殊普",
+                "confidence": 0.7292,
+                "bbox": [
+                  394.0,
+                  862.0,
+                  549.0,
+                  1006.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p3-t01",
+          "page_no": 3,
+          "bbox": [
+            860.0,
+            1165.0,
+            1527.0,
+            1210.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p3-b013",
+                "col_index": 0,
+                "text": "中国注册会计师",
+                "confidence": 0.8075,
+                "bbox": [
+                  860.0,
+                  1168.0,
+                  1080.0,
+                  1201.0
+                ]
+              },
+              {
+                "block_id": "p3-b014",
+                "col_index": 1,
+                "text": "注册会计师",
+                "confidence": 0.792,
+                "bbox": [
+                  1382.0,
+                  1165.0,
+                  1527.0,
+                  1210.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p3-t02",
+          "page_no": 3,
+          "bbox": [
+            297.0,
+            1345.0,
+            1133.0,
+            1382.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p3-b017",
+                "col_index": 0,
+                "text": "中国·北京",
+                "confidence": 0.7245,
+                "bbox": [
+                  297.0,
+                  1345.0,
+                  456.0,
+                  1379.0
+                ]
+              },
+              {
+                "block_id": "p3-b018",
+                "col_index": 1,
+                "text": "二〇二六年三月九日",
+                "confidence": 0.8175,
+                "bbox": [
+                  857.0,
+                  1349.0,
+                  1133.0,
+                  1382.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p3-n000",
+          "page_no": 3,
+          "block_id": "p3-b003",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "时代公司于2025年12月31日按照《企业内",
+          "bbox": [
+            379.0,
+            522.0,
+            1390.0,
+            560.0
+          ],
+          "confidence": 0.9083
+        },
+        {
+          "number_id": "p3-n001",
+          "page_no": 3,
+          "block_id": "p3-b003",
+          "raw": "31",
+          "number": 31.0,
+          "kind": "number",
+          "context": "司于2025年12月31日按照《企业内部控制",
+          "bbox": [
+            379.0,
+            522.0,
+            1390.0,
+            560.0
+          ],
+          "confidence": 0.9083
+        },
+        {
+          "number_id": "p3-n002",
+          "page_no": 3,
+          "block_id": "p3-b011",
+          "raw": "350100010023",
+          "number": 350100010023.0,
+          "kind": "number",
+          "context": "350100010023",
+          "bbox": [
+            1378.0,
+            1036.0,
+            1529.0,
+            1082.0
+          ],
+          "confidence": 0.865
+        },
+        {
+          "number_id": "p3-n003",
+          "page_no": 3,
+          "block_id": "p3-b016",
+          "raw": "110101560021",
+          "number": 110101560021.0,
+          "kind": "number",
+          "context": "110101560021",
+          "bbox": [
+            1379.0,
+            1238.0,
+            1525.0,
+            1277.0
+          ],
+          "confidence": 0.8979
+        }
+      ],
+      "page_text": "Grant Thornton\n致同\n四、财务报告内部控制审计意见\n我们认为，宁德时代公司于2025年12月31日按照《企业内部控制基本\n规范》和相关规定在所有重大方面保持了有效的财务报告内部控制。\n师事务所\n（特殊普\n中国\n注册会计师\n中国注册会计师\n殷雪芳\n350100010023\n中国\n中国注册会计师\n注册会计师\n郑海霞\n110101560021\n中国·北京\n二〇二六年三月九日"
+    },
+    {
+      "page_no": 4,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 34.947,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8107,
+      "block_count": 42,
+      "text_char_count": 455,
+      "blocks": [
+        {
+          "block_id": "p4-b000",
+          "page_no": 4,
+          "bbox": [
+            262.0,
+            208.0,
+            314.0,
+            411.0
+          ],
+          "confidence": 0.7896,
+          "text": "复印无效",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b001",
+          "page_no": 4,
+          "bbox": [
+            434.0,
+            249.0,
+            466.0,
+            462.0
+          ],
+          "confidence": 0.8607,
+          "text": "扫描市场主体身份码",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b002",
+          "page_no": 4,
+          "bbox": [
+            473.0,
+            254.0,
+            507.0,
+            454.0
+          ],
+          "confidence": 0.8298,
+          "text": "了解史多登记、备案、",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b003",
+          "page_no": 4,
+          "bbox": [
+            516.0,
+            250.0,
+            546.0,
+            464.0
+          ],
+          "confidence": 0.8942,
+          "text": "许可、监管信息，体",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b004",
+          "page_no": 4,
+          "bbox": [
+            557.0,
+            292.0,
+            583.0,
+            464.0
+          ],
+          "confidence": 0.8384,
+          "text": "验更多应用服务。",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b005",
+          "page_no": 4,
+          "bbox": [
+            1161.0,
+            265.0,
+            1277.0,
+            363.0
+          ],
+          "confidence": 0.6655,
+          "text": "理局",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b006",
+          "page_no": 4,
+          "bbox": [
+            1429.0,
+            183.0,
+            1462.0,
+            477.0
+          ],
+          "confidence": 0.9057,
+          "text": "国家市场监督管理总局监制",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b007",
+          "page_no": 4,
+          "bbox": [
+            824.0,
+            263.0,
+            854.0,
+            733.0
+          ],
+          "confidence": 0.875,
+          "text": "北京市朝阳区建国门外大街22号赛特广",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b008",
+          "page_no": 4,
+          "bbox": [
+            1171.0,
+            464.0,
+            1266.0,
+            537.0
+          ],
+          "confidence": 0.6662,
+          "text": "北京",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b009",
+          "page_no": 4,
+          "bbox": [
+            1260.0,
+            537.0,
+            1300.0,
+            622.0
+          ],
+          "confidence": 0.6223,
+          "text": "2025",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b010",
+          "page_no": 4,
+          "bbox": [
+            258.0,
+            392.0,
+            314.0,
+            956.0
+          ],
+          "confidence": 0.9131,
+          "text": "此件仅供业务报告使用，",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b011",
+          "page_no": 4,
+          "bbox": [
+            655.0,
+            610.0,
+            698.0,
+            798.0
+          ],
+          "confidence": 0.874,
+          "text": "额5235万元",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b012",
+          "page_no": 4,
+          "bbox": [
+            738.0,
+            572.0,
+            778.0,
+            768.0
+          ],
+          "confidence": 0.8348,
+          "text": "月2011年12月",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b013",
+          "page_no": 4,
+          "bbox": [
+            856.0,
+            647.0,
+            891.0,
+            735.0
+          ],
+          "confidence": 0.7492,
+          "text": "场五层",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b014",
+          "page_no": 4,
+          "bbox": [
+            1152.0,
+            655.0,
+            1200.0,
+            847.0
+          ],
+          "confidence": 0.6595,
+          "text": "登记机关",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b015",
+          "page_no": 4,
+          "bbox": [
+            732.0,
+            745.0,
+            778.0,
+            979.0
+          ],
+          "confidence": 0.6685,
+          "text": "成立日期",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b016",
+          "page_no": 4,
+          "bbox": [
+            815.0,
+            755.0,
+            854.0,
+            974.0
+          ],
+          "confidence": 0.8562,
+          "text": "主要经营场所",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b017",
+          "page_no": 4,
+          "bbox": [
+            345.0,
+            831.0,
+            501.0,
+            1291.0
+          ],
+          "confidence": 0.748,
+          "text": "业执照",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b018",
+          "page_no": 4,
+          "bbox": [
+            509.0,
+            927.0,
+            579.0,
+            1113.0
+          ],
+          "confidence": 0.8739,
+          "text": "本)(20-1)",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b019",
+          "page_no": 4,
+          "bbox": [
+            932.0,
+            980.0,
+            973.0,
+            1378.0
+          ],
+          "confidence": 0.8809,
+          "text": "、清算事宜中的审计业务，出具有",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b020",
+          "page_no": 4,
+          "bbox": [
+            1404.0,
+            949.0,
+            1429.0,
+            1407.0
+          ],
+          "confidence": 0.827,
+          "text": "市场主体应当于每年1月1日至6月30日通过",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b021",
+          "page_no": 4,
+          "bbox": [
+            1438.0,
+            991.0,
+            1470.0,
+            1410.0
+          ],
+          "confidence": 0.9435,
+          "text": "国家企业信息公示系统报送公示年度报告。",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b022",
+          "page_no": 4,
+          "bbox": [
+            624.0,
+            1348.0,
+            716.0,
+            1421.0
+          ],
+          "confidence": 0.589,
+          "text": "合秋",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b023",
+          "page_no": 4,
+          "bbox": [
+            899.0,
+            979.0,
+            937.0,
+            1707.0
+          ],
+          "confidence": 0.9139,
+          "text": "审计企业会计报表，出具审计报告；验证企业资本，出具验资",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b024",
+          "page_no": 4,
+          "bbox": [
+            966.0,
+            994.0,
+            1005.0,
+            1618.0
+          ],
+          "confidence": 0.922,
+          "text": "：基本建设年度财务决算审计；代理记账；会计咨询、",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b025",
+          "page_no": 4,
+          "bbox": [
+            999.0,
+            985.0,
+            1039.0,
+            1706.0
+          ],
+          "confidence": 0.9384,
+          "text": "税务咨询、管理咨询、会计培训；法律、法规规定的其他业务。",
+          "reading_order": 25,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b026",
+          "page_no": 4,
+          "bbox": [
+            1034.0,
+            981.0,
+            1073.0,
+            1698.0
+          ],
+          "confidence": 0.9353,
+          "text": "（市场主体依法自主选择经营项目，开展经营活动；依法须经",
+          "reading_order": 26,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b027",
+          "page_no": 4,
+          "bbox": [
+            1068.0,
+            996.0,
+            1106.0,
+            1704.0
+          ],
+          "confidence": 0.9138,
+          "text": "批准的项目，经相关部门批准后依批准的内容开展经营活动；",
+          "reading_order": 27,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b028",
+          "page_no": 4,
+          "bbox": [
+            1102.0,
+            1000.0,
+            1140.0,
+            1705.0
+          ],
+          "confidence": 0.9369,
+          "text": "不得从事国家和本市产业政策禁止和限制类项目的经营活动。",
+          "reading_order": 28,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b029",
+          "page_no": 4,
+          "bbox": [
+            656.0,
+            1407.0,
+            690.0,
+            1474.0
+          ],
+          "confidence": 0.6224,
+          "text": "特殊",
+          "reading_order": 29,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b030",
+          "page_no": 4,
+          "bbox": [
+            656.0,
+            1542.0,
+            688.0,
+            1607.0
+          ],
+          "confidence": 0.5528,
+          "text": "师事",
+          "reading_order": 30,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b031",
+          "page_no": 4,
+          "bbox": [
+            735.0,
+            1487.0,
+            772.0,
+            1607.0
+          ],
+          "confidence": 0.7625,
+          "text": "合伙企业",
+          "reading_order": 31,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b032",
+          "page_no": 4,
+          "bbox": [
+            934.0,
+            1364.0,
+            967.0,
+            1705.0
+          ],
+          "confidence": 0.8989,
+          "text": "报告：办理企业合并、分立、",
+          "reading_order": 32,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b033",
+          "page_no": 4,
+          "bbox": [
+            733.0,
+            1624.0,
+            769.0,
+            1712.0
+          ],
+          "confidence": 0.7069,
+          "text": "特殊普",
+          "reading_order": 33,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b034",
+          "page_no": 4,
+          "bbox": [
+            820.0,
+            1625.0,
+            851.0,
+            1712.0
+          ],
+          "confidence": 0.7076,
+          "text": "李惠琦",
+          "reading_order": 34,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b035",
+          "page_no": 4,
+          "bbox": [
+            967.0,
+            1599.0,
+            1000.0,
+            1703.0
+          ],
+          "confidence": 0.7752,
+          "text": "关报告；",
+          "reading_order": 35,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b036",
+          "page_no": 4,
+          "bbox": [
+            1415.0,
+            1513.0,
+            1447.0,
+            1742.0
+          ],
+          "confidence": 0.9266,
+          "text": "http://www.gsxt.gov.cn",
+          "reading_order": 36,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b037",
+          "page_no": 4,
+          "bbox": [
+            405.0,
+            1648.0,
+            437.0,
+            1891.0
+          ],
+          "confidence": 0.8204,
+          "text": "统一社会信用代码",
+          "reading_order": 37,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b038",
+          "page_no": 4,
+          "bbox": [
+            484.0,
+            1651.0,
+            513.0,
+            1895.0
+          ],
+          "confidence": 0.8491,
+          "text": "91110105592343655N",
+          "reading_order": 38,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b039",
+          "page_no": 4,
+          "bbox": [
+            808.0,
+            1728.0,
+            850.0,
+            1955.0
+          ],
+          "confidence": 0.8178,
+          "text": "执行事务合伙人",
+          "reading_order": 39,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b040",
+          "page_no": 4,
+          "bbox": [
+            885.0,
+            1729.0,
+            934.0,
+            1961.0
+          ],
+          "confidence": 0.7996,
+          "text": "经营范围",
+          "reading_order": 40,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b041",
+          "page_no": 4,
+          "bbox": [
+            1424.0,
+            1743.0,
+            1455.0,
+            2082.0
+          ],
+          "confidence": 0.8863,
+          "text": "国家企业信用信息公示系统网址：",
+          "reading_order": 41,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p4-t00",
+          "page_no": 4,
+          "bbox": [
+            262.0,
+            183.0,
+            1462.0,
+            477.0
+          ],
+          "n_rows": 1,
+          "n_cols": 7,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b000",
+                "col_index": 0,
+                "text": "复印无效",
+                "confidence": 0.7896,
+                "bbox": [
+                  262.0,
+                  208.0,
+                  314.0,
+                  411.0
+                ]
+              },
+              {
+                "block_id": "p4-b001",
+                "col_index": 1,
+                "text": "扫描市场主体身份码",
+                "confidence": 0.8607,
+                "bbox": [
+                  434.0,
+                  249.0,
+                  466.0,
+                  462.0
+                ]
+              },
+              {
+                "block_id": "p4-b002",
+                "col_index": 2,
+                "text": "了解史多登记、备案、",
+                "confidence": 0.8298,
+                "bbox": [
+                  473.0,
+                  254.0,
+                  507.0,
+                  454.0
+                ]
+              },
+              {
+                "block_id": "p4-b003",
+                "col_index": 3,
+                "text": "许可、监管信息，体",
+                "confidence": 0.8942,
+                "bbox": [
+                  516.0,
+                  250.0,
+                  546.0,
+                  464.0
+                ]
+              },
+              {
+                "block_id": "p4-b004",
+                "col_index": 4,
+                "text": "验更多应用服务。",
+                "confidence": 0.8384,
+                "bbox": [
+                  557.0,
+                  292.0,
+                  583.0,
+                  464.0
+                ]
+              },
+              {
+                "block_id": "p4-b005",
+                "col_index": 5,
+                "text": "理局",
+                "confidence": 0.6655,
+                "bbox": [
+                  1161.0,
+                  265.0,
+                  1277.0,
+                  363.0
+                ]
+              },
+              {
+                "block_id": "p4-b006",
+                "col_index": 6,
+                "text": "国家市场监督管理总局监制",
+                "confidence": 0.9057,
+                "bbox": [
+                  1429.0,
+                  183.0,
+                  1462.0,
+                  477.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t01",
+          "page_no": 4,
+          "bbox": [
+            824.0,
+            263.0,
+            1266.0,
+            733.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b007",
+                "col_index": 0,
+                "text": "北京市朝阳区建国门外大街22号赛特广",
+                "confidence": 0.875,
+                "bbox": [
+                  824.0,
+                  263.0,
+                  854.0,
+                  733.0
+                ]
+              },
+              {
+                "block_id": "p4-b008",
+                "col_index": 1,
+                "text": "北京",
+                "confidence": 0.6662,
+                "bbox": [
+                  1171.0,
+                  464.0,
+                  1266.0,
+                  537.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t02",
+          "page_no": 4,
+          "bbox": [
+            258.0,
+            392.0,
+            891.0,
+            956.0
+          ],
+          "n_rows": 1,
+          "n_cols": 4,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b010",
+                "col_index": 0,
+                "text": "此件仅供业务报告使用，",
+                "confidence": 0.9131,
+                "bbox": [
+                  258.0,
+                  392.0,
+                  314.0,
+                  956.0
+                ]
+              },
+              {
+                "block_id": "p4-b011",
+                "col_index": 1,
+                "text": "额5235万元",
+                "confidence": 0.874,
+                "bbox": [
+                  655.0,
+                  610.0,
+                  698.0,
+                  798.0
+                ]
+              },
+              {
+                "block_id": "p4-b012",
+                "col_index": 2,
+                "text": "月2011年12月",
+                "confidence": 0.8348,
+                "bbox": [
+                  738.0,
+                  572.0,
+                  778.0,
+                  768.0
+                ]
+              },
+              {
+                "block_id": "p4-b013",
+                "col_index": 3,
+                "text": "场五层",
+                "confidence": 0.7492,
+                "bbox": [
+                  856.0,
+                  647.0,
+                  891.0,
+                  735.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t03",
+          "page_no": 4,
+          "bbox": [
+            732.0,
+            745.0,
+            854.0,
+            979.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b015",
+                "col_index": 0,
+                "text": "成立日期",
+                "confidence": 0.6685,
+                "bbox": [
+                  732.0,
+                  745.0,
+                  778.0,
+                  979.0
+                ]
+              },
+              {
+                "block_id": "p4-b016",
+                "col_index": 1,
+                "text": "主要经营场所",
+                "confidence": 0.8562,
+                "bbox": [
+                  815.0,
+                  755.0,
+                  854.0,
+                  974.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t04",
+          "page_no": 4,
+          "bbox": [
+            345.0,
+            831.0,
+            579.0,
+            1291.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b017",
+                "col_index": 0,
+                "text": "业执照",
+                "confidence": 0.748,
+                "bbox": [
+                  345.0,
+                  831.0,
+                  501.0,
+                  1291.0
+                ]
+              },
+              {
+                "block_id": "p4-b018",
+                "col_index": 1,
+                "text": "本)(20-1)",
+                "confidence": 0.8739,
+                "bbox": [
+                  509.0,
+                  927.0,
+                  579.0,
+                  1113.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t05",
+          "page_no": 4,
+          "bbox": [
+            932.0,
+            949.0,
+            1470.0,
+            1410.0
+          ],
+          "n_rows": 1,
+          "n_cols": 3,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b019",
+                "col_index": 0,
+                "text": "、清算事宜中的审计业务，出具有",
+                "confidence": 0.8809,
+                "bbox": [
+                  932.0,
+                  980.0,
+                  973.0,
+                  1378.0
+                ]
+              },
+              {
+                "block_id": "p4-b020",
+                "col_index": 1,
+                "text": "市场主体应当于每年1月1日至6月30日通过",
+                "confidence": 0.827,
+                "bbox": [
+                  1404.0,
+                  949.0,
+                  1429.0,
+                  1407.0
+                ]
+              },
+              {
+                "block_id": "p4-b021",
+                "col_index": 2,
+                "text": "国家企业信息公示系统报送公示年度报告。",
+                "confidence": 0.9435,
+                "bbox": [
+                  1438.0,
+                  991.0,
+                  1470.0,
+                  1410.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t06",
+          "page_no": 4,
+          "bbox": [
+            624.0,
+            979.0,
+            1140.0,
+            1707.0
+          ],
+          "n_rows": 1,
+          "n_cols": 7,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b022",
+                "col_index": 0,
+                "text": "合秋",
+                "confidence": 0.589,
+                "bbox": [
+                  624.0,
+                  1348.0,
+                  716.0,
+                  1421.0
+                ]
+              },
+              {
+                "block_id": "p4-b023",
+                "col_index": 1,
+                "text": "审计企业会计报表，出具审计报告；验证企业资本，出具验资",
+                "confidence": 0.9139,
+                "bbox": [
+                  899.0,
+                  979.0,
+                  937.0,
+                  1707.0
+                ]
+              },
+              {
+                "block_id": "p4-b024",
+                "col_index": 2,
+                "text": "：基本建设年度财务决算审计；代理记账；会计咨询、",
+                "confidence": 0.922,
+                "bbox": [
+                  966.0,
+                  994.0,
+                  1005.0,
+                  1618.0
+                ]
+              },
+              {
+                "block_id": "p4-b025",
+                "col_index": 3,
+                "text": "税务咨询、管理咨询、会计培训；法律、法规规定的其他业务。",
+                "confidence": 0.9384,
+                "bbox": [
+                  999.0,
+                  985.0,
+                  1039.0,
+                  1706.0
+                ]
+              },
+              {
+                "block_id": "p4-b026",
+                "col_index": 4,
+                "text": "（市场主体依法自主选择经营项目，开展经营活动；依法须经",
+                "confidence": 0.9353,
+                "bbox": [
+                  1034.0,
+                  981.0,
+                  1073.0,
+                  1698.0
+                ]
+              },
+              {
+                "block_id": "p4-b027",
+                "col_index": 5,
+                "text": "批准的项目，经相关部门批准后依批准的内容开展经营活动；",
+                "confidence": 0.9138,
+                "bbox": [
+                  1068.0,
+                  996.0,
+                  1106.0,
+                  1704.0
+                ]
+              },
+              {
+                "block_id": "p4-b028",
+                "col_index": 6,
+                "text": "不得从事国家和本市产业政策禁止和限制类项目的经营活动。",
+                "confidence": 0.9369,
+                "bbox": [
+                  1102.0,
+                  1000.0,
+                  1140.0,
+                  1705.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t07",
+          "page_no": 4,
+          "bbox": [
+            656.0,
+            1364.0,
+            967.0,
+            1705.0
+          ],
+          "n_rows": 1,
+          "n_cols": 3,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b030",
+                "col_index": 0,
+                "text": "师事",
+                "confidence": 0.5528,
+                "bbox": [
+                  656.0,
+                  1542.0,
+                  688.0,
+                  1607.0
+                ]
+              },
+              {
+                "block_id": "p4-b031",
+                "col_index": 1,
+                "text": "合伙企业",
+                "confidence": 0.7625,
+                "bbox": [
+                  735.0,
+                  1487.0,
+                  772.0,
+                  1607.0
+                ]
+              },
+              {
+                "block_id": "p4-b032",
+                "col_index": 2,
+                "text": "报告：办理企业合并、分立、",
+                "confidence": 0.8989,
+                "bbox": [
+                  934.0,
+                  1364.0,
+                  967.0,
+                  1705.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t08",
+          "page_no": 4,
+          "bbox": [
+            733.0,
+            1513.0,
+            1447.0,
+            1742.0
+          ],
+          "n_rows": 1,
+          "n_cols": 4,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b033",
+                "col_index": 0,
+                "text": "特殊普",
+                "confidence": 0.7069,
+                "bbox": [
+                  733.0,
+                  1624.0,
+                  769.0,
+                  1712.0
+                ]
+              },
+              {
+                "block_id": "p4-b034",
+                "col_index": 1,
+                "text": "李惠琦",
+                "confidence": 0.7076,
+                "bbox": [
+                  820.0,
+                  1625.0,
+                  851.0,
+                  1712.0
+                ]
+              },
+              {
+                "block_id": "p4-b035",
+                "col_index": 2,
+                "text": "关报告；",
+                "confidence": 0.7752,
+                "bbox": [
+                  967.0,
+                  1599.0,
+                  1000.0,
+                  1703.0
+                ]
+              },
+              {
+                "block_id": "p4-b036",
+                "col_index": 3,
+                "text": "http://www.gsxt.gov.cn",
+                "confidence": 0.9266,
+                "bbox": [
+                  1415.0,
+                  1513.0,
+                  1447.0,
+                  1742.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t09",
+          "page_no": 4,
+          "bbox": [
+            405.0,
+            1648.0,
+            513.0,
+            1895.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b037",
+                "col_index": 0,
+                "text": "统一社会信用代码",
+                "confidence": 0.8204,
+                "bbox": [
+                  405.0,
+                  1648.0,
+                  437.0,
+                  1891.0
+                ]
+              },
+              {
+                "block_id": "p4-b038",
+                "col_index": 1,
+                "text": "91110105592343655N",
+                "confidence": 0.8491,
+                "bbox": [
+                  484.0,
+                  1651.0,
+                  513.0,
+                  1895.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t10",
+          "page_no": 4,
+          "bbox": [
+            808.0,
+            1728.0,
+            934.0,
+            1961.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b039",
+                "col_index": 0,
+                "text": "执行事务合伙人",
+                "confidence": 0.8178,
+                "bbox": [
+                  808.0,
+                  1728.0,
+                  850.0,
+                  1955.0
+                ]
+              },
+              {
+                "block_id": "p4-b040",
+                "col_index": 1,
+                "text": "经营范围",
+                "confidence": 0.7996,
+                "bbox": [
+                  885.0,
+                  1729.0,
+                  934.0,
+                  1961.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [
+        {
+          "amount_id": "p4-a000",
+          "page_no": 4,
+          "block_id": "p4-b011",
+          "raw": "5235万元",
+          "number": 5235.0,
+          "currency": null,
+          "unit": "万元",
+          "normalized_amount": 52350000.0,
+          "context": "额5235万元",
+          "bbox": [
+            655.0,
+            610.0,
+            698.0,
+            798.0
+          ],
+          "confidence": 0.874
+        }
+      ],
+      "numeric_tokens": [
+        {
+          "number_id": "p4-n000",
+          "page_no": 4,
+          "block_id": "p4-b007",
+          "raw": "22",
+          "number": 22.0,
+          "kind": "number",
+          "context": "市朝阳区建国门外大街22号赛特广",
+          "bbox": [
+            824.0,
+            263.0,
+            854.0,
+            733.0
+          ],
+          "confidence": 0.875
+        },
+        {
+          "number_id": "p4-n001",
+          "page_no": 4,
+          "block_id": "p4-b009",
+          "raw": "2025",
+          "number": 2025.0,
+          "kind": "number",
+          "context": "2025",
+          "bbox": [
+            1260.0,
+            537.0,
+            1300.0,
+            622.0
+          ],
+          "confidence": 0.6223
+        },
+        {
+          "number_id": "p4-n002",
+          "page_no": 4,
+          "block_id": "p4-b011",
+          "raw": "5235",
+          "number": 5235.0,
+          "kind": "number",
+          "context": "额5235万元",
+          "bbox": [
+            655.0,
+            610.0,
+            698.0,
+            798.0
+          ],
+          "confidence": 0.874
+        },
+        {
+          "number_id": "p4-n003",
+          "page_no": 4,
+          "block_id": "p4-b012",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "月2011年12月",
+          "bbox": [
+            738.0,
+            572.0,
+            778.0,
+            768.0
+          ],
+          "confidence": 0.8348
+        },
+        {
+          "number_id": "p4-n004",
+          "page_no": 4,
+          "block_id": "p4-b018",
+          "raw": "20",
+          "number": 20.0,
+          "kind": "number",
+          "context": "本)(20-1)",
+          "bbox": [
+            509.0,
+            927.0,
+            579.0,
+            1113.0
+          ],
+          "confidence": 0.8739
+        },
+        {
+          "number_id": "p4-n005",
+          "page_no": 4,
+          "block_id": "p4-b018",
+          "raw": "-1",
+          "number": -1.0,
+          "kind": "number",
+          "context": "本)(20-1)",
+          "bbox": [
+            509.0,
+            927.0,
+            579.0,
+            1113.0
+          ],
+          "confidence": 0.8739
+        },
+        {
+          "number_id": "p4-n006",
+          "page_no": 4,
+          "block_id": "p4-b020",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "市场主体应当于每年1月1日至6月30日通",
+          "bbox": [
+            1404.0,
+            949.0,
+            1429.0,
+            1407.0
+          ],
+          "confidence": 0.827
+        },
+        {
+          "number_id": "p4-n007",
+          "page_no": 4,
+          "block_id": "p4-b020",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "场主体应当于每年1月1日至6月30日通过",
+          "bbox": [
+            1404.0,
+            949.0,
+            1429.0,
+            1407.0
+          ],
+          "confidence": 0.827
+        },
+        {
+          "number_id": "p4-n008",
+          "page_no": 4,
+          "block_id": "p4-b020",
+          "raw": "6",
+          "number": 6.0,
+          "kind": "number",
+          "context": "应当于每年1月1日至6月30日通过",
+          "bbox": [
+            1404.0,
+            949.0,
+            1429.0,
+            1407.0
+          ],
+          "confidence": 0.827
+        },
+        {
+          "number_id": "p4-n009",
+          "page_no": 4,
+          "block_id": "p4-b020",
+          "raw": "30",
+          "number": 30.0,
+          "kind": "number",
+          "context": "于每年1月1日至6月30日通过",
+          "bbox": [
+            1404.0,
+            949.0,
+            1429.0,
+            1407.0
+          ],
+          "confidence": 0.827
+        },
+        {
+          "number_id": "p4-n010",
+          "page_no": 4,
+          "block_id": "p4-b038",
+          "raw": "91110105592343655",
+          "number": 9.111010559234365e+16,
+          "kind": "number",
+          "context": "91110105592343655N",
+          "bbox": [
+            484.0,
+            1651.0,
+            513.0,
+            1895.0
+          ],
+          "confidence": 0.8491
+        }
+      ],
+      "page_text": "复印无效\n扫描市场主体身份码\n了解史多登记、备案、\n许可、监管信息，体\n验更多应用服务。\n理局\n国家市场监督管理总局监制\n北京市朝阳区建国门外大街22号赛特广\n北京\n2025\n此件仅供业务报告使用，\n额5235万元\n月2011年12月\n场五层\n登记机关\n成立日期\n主要经营场所\n业执照\n本)(20-1)\n、清算事宜中的审计业务，出具有\n市场主体应当于每年1月1日至6月30日通过\n国家企业信息公示系统报送公示年度报告。\n合秋\n审计企业会计报表，出具审计报告；验证企业资本，出具验资\n：基本建设年度财务决算审计；代理记账；会计咨询、\n税务咨询、管理咨询、会计培训；法律、法规规定的其他业务。\n（市场主体依法自主选择经营项目，开展经营活动；依法须经\n批准的项目，经相关部门批准后依批准的内容开展经营活动；\n不得从事国家和本市产业政策禁止和限制类项目的经营活动。\n特殊\n师事\n合伙企业\n报告：办理企业合并、分立、\n特殊普\n李惠琦\n关报告；\nhttp://www.gsxt.gov.cn\n统一社会信用代码\n91110105592343655N\n执行事务合伙人\n经营范围\n国家企业信用信息公示系统网址："
+    },
+    {
+      "page_no": 5,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 34.521,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8204,
+      "block_count": 33,
+      "text_char_count": 319,
+      "blocks": [
+        {
+          "block_id": "p5-b000",
+          "page_no": 5,
+          "bbox": [
+            124.0,
+            200.0,
+            167.0,
+            568.0
+          ],
+          "confidence": 0.9139,
+          "text": "证书序号：0014469",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b001",
+          "page_no": 5,
+          "bbox": [
+            758.0,
+            208.0,
+            796.0,
+            349.0
+          ],
+          "confidence": 0.7898,
+          "text": "涂改、出",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b002",
+          "page_no": 5,
+          "bbox": [
+            1185.0,
+            224.0,
+            1249.0,
+            490.0
+          ],
+          "confidence": 0.7786,
+          "text": "北京市财政局会",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b003",
+          "page_no": 5,
+          "bbox": [
+            1331.0,
+            248.0,
+            1385.0,
+            428.0
+          ],
+          "confidence": 0.696,
+          "text": "十一月十一",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b004",
+          "page_no": 5,
+          "bbox": [
+            1472.0,
+            196.0,
+            1514.0,
+            625.0
+          ],
+          "confidence": 0.8312,
+          "text": "中华人民共和国财政部制",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b005",
+          "page_no": 5,
+          "bbox": [
+            434.0,
+            190.0,
+            470.0,
+            891.0
+          ],
+          "confidence": 0.9305,
+          "text": "《会计师事务所执业证书》是证明持有人经财政",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b006",
+          "page_no": 5,
+          "bbox": [
+            498.0,
+            192.0,
+            534.0,
+            892.0
+          ],
+          "confidence": 0.9167,
+          "text": "部门依法审批，准予执行注册会计师法定业务的",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b007",
+          "page_no": 5,
+          "bbox": [
+            627.0,
+            222.0,
+            668.0,
+            894.0
+          ],
+          "confidence": 0.9365,
+          "text": "《会计师事务所执业证书》记载事项发生变动的",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b008",
+          "page_no": 5,
+          "bbox": [
+            886.0,
+            190.0,
+            926.0,
+            895.0
+          ],
+          "confidence": 0.9154,
+          "text": "会计师事务所终止或执业许可注销的，应当向财",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b009",
+          "page_no": 5,
+          "bbox": [
+            757.0,
+            332.0,
+            797.0,
+            894.0
+          ],
+          "confidence": 0.8887,
+          "text": "《会计师事务所执业证书》不得伪造、",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b010",
+          "page_no": 5,
+          "bbox": [
+            951.0,
+            325.0,
+            993.0,
+            895.0
+          ],
+          "confidence": 0.8606,
+          "text": "政部门交回《会计师事务所执业证书》",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b011",
+          "page_no": 5,
+          "bbox": [
+            1197.0,
+            557.0,
+            1240.0,
+            736.0
+          ],
+          "confidence": 0.7339,
+          "text": "发证机关",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b012",
+          "page_no": 5,
+          "bbox": [
+            695.0,
+            521.0,
+            731.0,
+            893.0
+          ],
+          "confidence": 0.897,
+          "text": "应当向财政部门申请换发",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b013",
+          "page_no": 5,
+          "bbox": [
+            824.0,
+            647.0,
+            861.0,
+            896.0
+          ],
+          "confidence": 0.876,
+          "text": "租、出借、转让。",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b014",
+          "page_no": 5,
+          "bbox": [
+            558.0,
+            807.0,
+            602.0,
+            894.0
+          ],
+          "confidence": 0.7492,
+          "text": "凭证。",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b015",
+          "page_no": 5,
+          "bbox": [
+            186.0,
+            681.0,
+            252.0,
+            1569.0
+          ],
+          "confidence": 0.9132,
+          "text": "此件仅用于业务报告使用，复印无效",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b016",
+          "page_no": 5,
+          "bbox": [
+            764.0,
+            1297.0,
+            805.0,
+            1462.0
+          ],
+          "confidence": 0.7861,
+          "text": "普通合伙",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b017",
+          "page_no": 5,
+          "bbox": [
+            1022.0,
+            1173.0,
+            1068.0,
+            1874.0
+          ],
+          "confidence": 0.8793,
+          "text": "北京市朝阳区建国门外大街22号赛特广场5",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b018",
+          "page_no": 5,
+          "bbox": [
+            1420.0,
+            1459.0,
+            1460.0,
+            1872.0
+          ],
+          "confidence": 0.8477,
+          "text": "京财会许可[2011]0130号",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b019",
+          "page_no": 5,
+          "bbox": [
+            493.0,
+            1525.0,
+            552.0,
+            1977.0
+          ],
+          "confidence": 0.8028,
+          "text": "会计师事务所",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b020",
+          "page_no": 5,
+          "bbox": [
+            879.0,
+            1758.0,
+            920.0,
+            1877.0
+          ],
+          "confidence": 0.7433,
+          "text": "李惠琦",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b021",
+          "page_no": 5,
+          "bbox": [
+            1243.0,
+            1646.0,
+            1285.0,
+            1875.0
+          ],
+          "confidence": 0.7533,
+          "text": "特殊普通合伙",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b022",
+          "page_no": 5,
+          "bbox": [
+            1330.0,
+            1717.0,
+            1367.0,
+            1878.0
+          ],
+          "confidence": 0.8406,
+          "text": "11010156",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b023",
+          "page_no": 5,
+          "bbox": [
+            1493.0,
+            1609.0,
+            1531.0,
+            1875.0
+          ],
+          "confidence": 0.8329,
+          "text": "2011年12月13日",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b024",
+          "page_no": 5,
+          "bbox": [
+            579.0,
+            1758.0,
+            679.0,
+            1978.0
+          ],
+          "confidence": 0.6507,
+          "text": "执业",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b025",
+          "page_no": 5,
+          "bbox": [
+            763.0,
+            1797.0,
+            806.0,
+            1878.0
+          ],
+          "confidence": 0.6443,
+          "text": "致同",
+          "reading_order": 25,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b026",
+          "page_no": 5,
+          "bbox": [
+            880.0,
+            1905.0,
+            926.0,
+            2165.0
+          ],
+          "confidence": 0.8493,
+          "text": "首席合伙人：",
+          "reading_order": 26,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b027",
+          "page_no": 5,
+          "bbox": [
+            954.0,
+            1926.0,
+            997.0,
+            2165.0
+          ],
+          "confidence": 0.8,
+          "text": "主任会计师",
+          "reading_order": 27,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b028",
+          "page_no": 5,
+          "bbox": [
+            1022.0,
+            1893.0,
+            1074.0,
+            2170.0
+          ],
+          "confidence": 0.7599,
+          "text": "经营场所：",
+          "reading_order": 28,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b029",
+          "page_no": 5,
+          "bbox": [
+            1245.0,
+            1886.0,
+            1291.0,
+            2170.0
+          ],
+          "confidence": 0.8025,
+          "text": "组织形式：",
+          "reading_order": 29,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b030",
+          "page_no": 5,
+          "bbox": [
+            1329.0,
+            1886.0,
+            1369.0,
+            2164.0
+          ],
+          "confidence": 0.8253,
+          "text": "执业证书编号：",
+          "reading_order": 30,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b031",
+          "page_no": 5,
+          "bbox": [
+            1406.0,
+            1906.0,
+            1452.0,
+            2167.0
+          ],
+          "confidence": 0.7938,
+          "text": "批准执业文号：",
+          "reading_order": 31,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b032",
+          "page_no": 5,
+          "bbox": [
+            1490.0,
+            1906.0,
+            1530.0,
+            2165.0
+          ],
+          "confidence": 0.8351,
+          "text": "批准执业日期：",
+          "reading_order": 32,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p5-t00",
+          "page_no": 5,
+          "bbox": [
+            124.0,
+            196.0,
+            1514.0,
+            625.0
+          ],
+          "n_rows": 1,
+          "n_cols": 5,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p5-b000",
+                "col_index": 0,
+                "text": "证书序号：0014469",
+                "confidence": 0.9139,
+                "bbox": [
+                  124.0,
+                  200.0,
+                  167.0,
+                  568.0
+                ]
+              },
+              {
+                "block_id": "p5-b001",
+                "col_index": 1,
+                "text": "涂改、出",
+                "confidence": 0.7898,
+                "bbox": [
+                  758.0,
+                  208.0,
+                  796.0,
+                  349.0
+                ]
+              },
+              {
+                "block_id": "p5-b002",
+                "col_index": 2,
+                "text": "北京市财政局会",
+                "confidence": 0.7786,
+                "bbox": [
+                  1185.0,
+                  224.0,
+                  1249.0,
+                  490.0
+                ]
+              },
+              {
+                "block_id": "p5-b003",
+                "col_index": 3,
+                "text": "十一月十一",
+                "confidence": 0.696,
+                "bbox": [
+                  1331.0,
+                  248.0,
+                  1385.0,
+                  428.0
+                ]
+              },
+              {
+                "block_id": "p5-b004",
+                "col_index": 4,
+                "text": "中华人民共和国财政部制",
+                "confidence": 0.8312,
+                "bbox": [
+                  1472.0,
+                  196.0,
+                  1514.0,
+                  625.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p5-t01",
+          "page_no": 5,
+          "bbox": [
+            434.0,
+            190.0,
+            926.0,
+            895.0
+          ],
+          "n_rows": 1,
+          "n_cols": 4,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p5-b005",
+                "col_index": 0,
+                "text": "《会计师事务所执业证书》是证明持有人经财政",
+                "confidence": 0.9305,
+                "bbox": [
+                  434.0,
+                  190.0,
+                  470.0,
+                  891.0
+                ]
+              },
+              {
+                "block_id": "p5-b006",
+                "col_index": 1,
+                "text": "部门依法审批，准予执行注册会计师法定业务的",
+                "confidence": 0.9167,
+                "bbox": [
+                  498.0,
+                  192.0,
+                  534.0,
+                  892.0
+                ]
+              },
+              {
+                "block_id": "p5-b007",
+                "col_index": 2,
+                "text": "《会计师事务所执业证书》记载事项发生变动的",
+                "confidence": 0.9365,
+                "bbox": [
+                  627.0,
+                  222.0,
+                  668.0,
+                  894.0
+                ]
+              },
+              {
+                "block_id": "p5-b008",
+                "col_index": 3,
+                "text": "会计师事务所终止或执业许可注销的，应当向财",
+                "confidence": 0.9154,
+                "bbox": [
+                  886.0,
+                  190.0,
+                  926.0,
+                  895.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p5-t02",
+          "page_no": 5,
+          "bbox": [
+            757.0,
+            325.0,
+            1240.0,
+            895.0
+          ],
+          "n_rows": 1,
+          "n_cols": 3,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p5-b009",
+                "col_index": 0,
+                "text": "《会计师事务所执业证书》不得伪造、",
+                "confidence": 0.8887,
+                "bbox": [
+                  757.0,
+                  332.0,
+                  797.0,
+                  894.0
+                ]
+              },
+              {
+                "block_id": "p5-b010",
+                "col_index": 1,
+                "text": "政部门交回《会计师事务所执业证书》",
+                "confidence": 0.8606,
+                "bbox": [
+                  951.0,
+                  325.0,
+                  993.0,
+                  895.0
+                ]
+              },
+              {
+                "block_id": "p5-b011",
+                "col_index": 2,
+                "text": "发证机关",
+                "confidence": 0.7339,
+                "bbox": [
+                  1197.0,
+                  557.0,
+                  1240.0,
+                  736.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p5-t03",
+          "page_no": 5,
+          "bbox": [
+            695.0,
+            521.0,
+            861.0,
+            896.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p5-b012",
+                "col_index": 0,
+                "text": "应当向财政部门申请换发",
+                "confidence": 0.897,
+                "bbox": [
+                  695.0,
+                  521.0,
+                  731.0,
+                  893.0
+                ]
+              },
+              {
+                "block_id": "p5-b013",
+                "col_index": 1,
+                "text": "租、出借、转让。",
+                "confidence": 0.876,
+                "bbox": [
+                  824.0,
+                  647.0,
+                  861.0,
+                  896.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p5-t04",
+          "page_no": 5,
+          "bbox": [
+            493.0,
+            1525.0,
+            1531.0,
+            1977.0
+          ],
+          "n_rows": 1,
+          "n_cols": 5,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p5-b019",
+                "col_index": 0,
+                "text": "会计师事务所",
+                "confidence": 0.8028,
+                "bbox": [
+                  493.0,
+                  1525.0,
+                  552.0,
+                  1977.0
+                ]
+              },
+              {
+                "block_id": "p5-b020",
+                "col_index": 1,
+                "text": "李惠琦",
+                "confidence": 0.7433,
+                "bbox": [
+                  879.0,
+                  1758.0,
+                  920.0,
+                  1877.0
+                ]
+              },
+              {
+                "block_id": "p5-b021",
+                "col_index": 2,
+                "text": "特殊普通合伙",
+                "confidence": 0.7533,
+                "bbox": [
+                  1243.0,
+                  1646.0,
+                  1285.0,
+                  1875.0
+                ]
+              },
+              {
+                "block_id": "p5-b022",
+                "col_index": 3,
+                "text": "11010156",
+                "confidence": 0.8406,
+                "bbox": [
+                  1330.0,
+                  1717.0,
+                  1367.0,
+                  1878.0
+                ]
+              },
+              {
+                "block_id": "p5-b023",
+                "col_index": 4,
+                "text": "2011年12月13日",
+                "confidence": 0.8329,
+                "bbox": [
+                  1493.0,
+                  1609.0,
+                  1531.0,
+                  1875.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p5-t05",
+          "page_no": 5,
+          "bbox": [
+            579.0,
+            1758.0,
+            806.0,
+            1978.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p5-b024",
+                "col_index": 0,
+                "text": "执业",
+                "confidence": 0.6507,
+                "bbox": [
+                  579.0,
+                  1758.0,
+                  679.0,
+                  1978.0
+                ]
+              },
+              {
+                "block_id": "p5-b025",
+                "col_index": 1,
+                "text": "致同",
+                "confidence": 0.6443,
+                "bbox": [
+                  763.0,
+                  1797.0,
+                  806.0,
+                  1878.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p5-t06",
+          "page_no": 5,
+          "bbox": [
+            880.0,
+            1886.0,
+            1530.0,
+            2170.0
+          ],
+          "n_rows": 1,
+          "n_cols": 7,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p5-b026",
+                "col_index": 0,
+                "text": "首席合伙人：",
+                "confidence": 0.8493,
+                "bbox": [
+                  880.0,
+                  1905.0,
+                  926.0,
+                  2165.0
+                ]
+              },
+              {
+                "block_id": "p5-b027",
+                "col_index": 1,
+                "text": "主任会计师",
+                "confidence": 0.8,
+                "bbox": [
+                  954.0,
+                  1926.0,
+                  997.0,
+                  2165.0
+                ]
+              },
+              {
+                "block_id": "p5-b028",
+                "col_index": 2,
+                "text": "经营场所：",
+                "confidence": 0.7599,
+                "bbox": [
+                  1022.0,
+                  1893.0,
+                  1074.0,
+                  2170.0
+                ]
+              },
+              {
+                "block_id": "p5-b029",
+                "col_index": 3,
+                "text": "组织形式：",
+                "confidence": 0.8025,
+                "bbox": [
+                  1245.0,
+                  1886.0,
+                  1291.0,
+                  2170.0
+                ]
+              },
+              {
+                "block_id": "p5-b030",
+                "col_index": 4,
+                "text": "执业证书编号：",
+                "confidence": 0.8253,
+                "bbox": [
+                  1329.0,
+                  1886.0,
+                  1369.0,
+                  2164.0
+                ]
+              },
+              {
+                "block_id": "p5-b031",
+                "col_index": 5,
+                "text": "批准执业文号：",
+                "confidence": 0.7938,
+                "bbox": [
+                  1406.0,
+                  1906.0,
+                  1452.0,
+                  2167.0
+                ]
+              },
+              {
+                "block_id": "p5-b032",
+                "col_index": 6,
+                "text": "批准执业日期：",
+                "confidence": 0.8351,
+                "bbox": [
+                  1490.0,
+                  1906.0,
+                  1530.0,
+                  2165.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p5-n000",
+          "page_no": 5,
+          "block_id": "p5-b000",
+          "raw": "0014469",
+          "number": 14469.0,
+          "kind": "number",
+          "context": "证书序号：0014469",
+          "bbox": [
+            124.0,
+            200.0,
+            167.0,
+            568.0
+          ],
+          "confidence": 0.9139
+        },
+        {
+          "number_id": "p5-n001",
+          "page_no": 5,
+          "block_id": "p5-b017",
+          "raw": "22",
+          "number": 22.0,
+          "kind": "number",
+          "context": "市朝阳区建国门外大街22号赛特广场5",
+          "bbox": [
+            1022.0,
+            1173.0,
+            1068.0,
+            1874.0
+          ],
+          "confidence": 0.8793
+        },
+        {
+          "number_id": "p5-n002",
+          "page_no": 5,
+          "block_id": "p5-b017",
+          "raw": "5",
+          "number": 5.0,
+          "kind": "number",
+          "context": "外大街22号赛特广场5",
+          "bbox": [
+            1022.0,
+            1173.0,
+            1068.0,
+            1874.0
+          ],
+          "confidence": 0.8793
+        },
+        {
+          "number_id": "p5-n003",
+          "page_no": 5,
+          "block_id": "p5-b018",
+          "raw": "2011",
+          "number": 2011.0,
+          "kind": "number",
+          "context": "京财会许可[2011]0130号",
+          "bbox": [
+            1420.0,
+            1459.0,
+            1460.0,
+            1872.0
+          ],
+          "confidence": 0.8477
+        },
+        {
+          "number_id": "p5-n004",
+          "page_no": 5,
+          "block_id": "p5-b018",
+          "raw": "0130",
+          "number": 130.0,
+          "kind": "number",
+          "context": "财会许可[2011]0130号",
+          "bbox": [
+            1420.0,
+            1459.0,
+            1460.0,
+            1872.0
+          ],
+          "confidence": 0.8477
+        },
+        {
+          "number_id": "p5-n005",
+          "page_no": 5,
+          "block_id": "p5-b022",
+          "raw": "11010156",
+          "number": 11010156.0,
+          "kind": "number",
+          "context": "11010156",
+          "bbox": [
+            1330.0,
+            1717.0,
+            1367.0,
+            1878.0
+          ],
+          "confidence": 0.8406
+        },
+        {
+          "number_id": "p5-n006",
+          "page_no": 5,
+          "block_id": "p5-b023",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "2011年12月13日",
+          "bbox": [
+            1493.0,
+            1609.0,
+            1531.0,
+            1875.0
+          ],
+          "confidence": 0.8329
+        },
+        {
+          "number_id": "p5-n007",
+          "page_no": 5,
+          "block_id": "p5-b023",
+          "raw": "13",
+          "number": 13.0,
+          "kind": "number",
+          "context": "2011年12月13日",
+          "bbox": [
+            1493.0,
+            1609.0,
+            1531.0,
+            1875.0
+          ],
+          "confidence": 0.8329
+        }
+      ],
+      "page_text": "证书序号：0014469\n涂改、出\n北京市财政局会\n十一月十一\n中华人民共和国财政部制\n《会计师事务所执业证书》是证明持有人经财政\n部门依法审批，准予执行注册会计师法定业务的\n《会计师事务所执业证书》记载事项发生变动的\n会计师事务所终止或执业许可注销的，应当向财\n《会计师事务所执业证书》不得伪造、\n政部门交回《会计师事务所执业证书》\n发证机关\n应当向财政部门申请换发\n租、出借、转让。\n凭证。\n此件仅用于业务报告使用，复印无效\n普通合伙\n北京市朝阳区建国门外大街22号赛特广场5\n京财会许可[2011]0130号\n会计师事务所\n李惠琦\n特殊普通合伙\n11010156\n2011年12月13日\n执业\n致同\n首席合伙人：\n主任会计师\n经营场所：\n组织形式：\n执业证书编号：\n批准执业文号：\n批准执业日期："
+    },
+    {
+      "page_no": 6,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 34.036,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8375,
+      "block_count": 16,
+      "text_char_count": 279,
+      "blocks": [
+        {
+          "block_id": "p6-b000",
+          "page_no": 6,
+          "bbox": [
+            337.0,
+            169.0,
+            728.0,
+            226.0
+          ],
+          "confidence": 0.8204,
+          "text": "Grant Thornton",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b001",
+          "page_no": 6,
+          "bbox": [
+            342.0,
+            239.0,
+            456.0,
+            295.0
+          ],
+          "confidence": 0.6476,
+          "text": "致同",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b002",
+          "page_no": 6,
+          "bbox": [
+            737.0,
+            333.0,
+            945.0,
+            391.0
+          ],
+          "confidence": 0.7492,
+          "text": "授权书",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b003",
+          "page_no": 6,
+          "bbox": [
+            266.0,
+            481.0,
+            1451.0,
+            524.0
+          ],
+          "confidence": 0.913,
+          "text": "根据《财政部关于注册会计师在审计报告上签名盖章有关问题的通知》",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b004",
+          "page_no": 6,
+          "bbox": [
+            217.0,
+            564.0,
+            1462.0,
+            613.0
+          ],
+          "confidence": 0.9024,
+          "text": "（财会[2001]1035号），现授权致同会计师事务所（特殊普通合伙）福州",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b005",
+          "page_no": 6,
+          "bbox": [
+            194.0,
+            654.0,
+            1443.0,
+            696.0
+          ],
+          "confidence": 0.9247,
+          "text": "分所合伙人蔡志良、陈连锋、陈裕成、，林庆瑜、余丽娜、施旭锋、殷雪芳、",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b006",
+          "page_no": 6,
+          "bbox": [
+            193.0,
+            741.0,
+            1468.0,
+            783.0
+          ],
+          "confidence": 0.9299,
+          "text": "郑海霞等八人签署本所出具的审计报告、验资报告、专项审核报告等法定业",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b007",
+          "page_no": 6,
+          "bbox": [
+            197.0,
+            830.0,
+            562.0,
+            863.0
+          ],
+          "confidence": 0.8746,
+          "text": "务报告及业务约定书。",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b008",
+          "page_no": 6,
+          "bbox": [
+            269.0,
+            948.0,
+            1309.0,
+            989.0
+          ],
+          "confidence": 0.8901,
+          "text": "此授权有效期为：2026年1月1日至2026年12月31日。",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b009",
+          "page_no": 6,
+          "bbox": [
+            268.0,
+            1069.0,
+            1467.0,
+            1109.0
+          ],
+          "confidence": 0.9457,
+          "text": "在授权终止日前，被授权人如果违反事务所的规定，事务所有权暂停或",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b010",
+          "page_no": 6,
+          "bbox": [
+            193.0,
+            1155.0,
+            440.0,
+            1191.0
+          ],
+          "confidence": 0.8106,
+          "text": "提前终止授权。",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b011",
+          "page_no": 6,
+          "bbox": [
+            1061.0,
+            1450.0,
+            1204.0,
+            1513.0
+          ],
+          "confidence": 0.6095,
+          "text": "所（特殊）",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b012",
+          "page_no": 6,
+          "bbox": [
+            835.0,
+            1500.0,
+            1429.0,
+            1544.0
+          ],
+          "confidence": 0.8829,
+          "text": "致同会计师事务所（特殊普通合伙）",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b013",
+          "page_no": 6,
+          "bbox": [
+            640.0,
+            1635.0,
+            1160.0,
+            1679.0
+          ],
+          "confidence": 0.8817,
+          "text": "首席合伙人、执行事务答伙人：",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b014",
+          "page_no": 6,
+          "bbox": [
+            1231.0,
+            1725.0,
+            1348.0,
+            1766.0
+          ],
+          "confidence": 0.7446,
+          "text": "李惠琦",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b015",
+          "page_no": 6,
+          "bbox": [
+            997.0,
+            1812.0,
+            1298.0,
+            1849.0
+          ],
+          "confidence": 0.8732,
+          "text": "2026年1月1日",
+          "reading_order": 15,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p6-n000",
+          "page_no": 6,
+          "block_id": "p6-b004",
+          "raw": "2001",
+          "number": 2001.0,
+          "kind": "number",
+          "context": "（财会[2001]1035号），现授",
+          "bbox": [
+            217.0,
+            564.0,
+            1462.0,
+            613.0
+          ],
+          "confidence": 0.9024
+        },
+        {
+          "number_id": "p6-n001",
+          "page_no": 6,
+          "block_id": "p6-b004",
+          "raw": "1035",
+          "number": 1035.0,
+          "kind": "number",
+          "context": "（财会[2001]1035号），现授权致同会计",
+          "bbox": [
+            217.0,
+            564.0,
+            1462.0,
+            613.0
+          ],
+          "confidence": 0.9024
+        },
+        {
+          "number_id": "p6-n002",
+          "page_no": 6,
+          "block_id": "p6-b008",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "有效期为：2026年1月1日至2026年1",
+          "bbox": [
+            269.0,
+            948.0,
+            1309.0,
+            989.0
+          ],
+          "confidence": 0.8901
+        },
+        {
+          "number_id": "p6-n003",
+          "page_no": 6,
+          "block_id": "p6-b008",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "期为：2026年1月1日至2026年12月",
+          "bbox": [
+            269.0,
+            948.0,
+            1309.0,
+            989.0
+          ],
+          "confidence": 0.8901
+        },
+        {
+          "number_id": "p6-n004",
+          "page_no": 6,
+          "block_id": "p6-b008",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "1月1日至2026年12月31日。",
+          "bbox": [
+            269.0,
+            948.0,
+            1309.0,
+            989.0
+          ],
+          "confidence": 0.8901
+        },
+        {
+          "number_id": "p6-n005",
+          "page_no": 6,
+          "block_id": "p6-b008",
+          "raw": "31",
+          "number": 31.0,
+          "kind": "number",
+          "context": "日至2026年12月31日。",
+          "bbox": [
+            269.0,
+            948.0,
+            1309.0,
+            989.0
+          ],
+          "confidence": 0.8901
+        },
+        {
+          "number_id": "p6-n006",
+          "page_no": 6,
+          "block_id": "p6-b015",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "2026年1月1日",
+          "bbox": [
+            997.0,
+            1812.0,
+            1298.0,
+            1849.0
+          ],
+          "confidence": 0.8732
+        },
+        {
+          "number_id": "p6-n007",
+          "page_no": 6,
+          "block_id": "p6-b015",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "2026年1月1日",
+          "bbox": [
+            997.0,
+            1812.0,
+            1298.0,
+            1849.0
+          ],
+          "confidence": 0.8732
+        }
+      ],
+      "page_text": "Grant Thornton\n致同\n授权书\n根据《财政部关于注册会计师在审计报告上签名盖章有关问题的通知》\n（财会[2001]1035号），现授权致同会计师事务所（特殊普通合伙）福州\n分所合伙人蔡志良、陈连锋、陈裕成、，林庆瑜、余丽娜、施旭锋、殷雪芳、\n郑海霞等八人签署本所出具的审计报告、验资报告、专项审核报告等法定业\n务报告及业务约定书。\n此授权有效期为：2026年1月1日至2026年12月31日。\n在授权终止日前，被授权人如果违反事务所的规定，事务所有权暂停或\n提前终止授权。\n所（特殊）\n致同会计师事务所（特殊普通合伙）\n首席合伙人、执行事务答伙人：\n李惠琦\n2026年1月1日"
+    },
+    {
+      "page_no": 7,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 24.391,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.7038,
+      "block_count": 22,
+      "text_char_count": 286,
+      "blocks": [
+        {
+          "block_id": "p7-b000",
+          "page_no": 7,
+          "bbox": [
+            1189.0,
+            328.0,
+            1248.0,
+            649.0
+          ],
+          "confidence": 0.8071,
+          "text": "致同会计师事务所（转殊警",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b001",
+          "page_no": 7,
+          "bbox": [
+            1221.0,
+            446.0,
+            1268.0,
+            648.0
+          ],
+          "confidence": 0.6473,
+          "text": "通合伙，福州分所",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b002",
+          "page_no": 7,
+          "bbox": [
+            1148.0,
+            504.0,
+            1188.0,
+            645.0
+          ],
+          "confidence": 0.828,
+          "text": "1973-01-23",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b003",
+          "page_no": 7,
+          "bbox": [
+            1023.0,
+            551.0,
+            1069.0,
+            642.0
+          ],
+          "confidence": 0.7185,
+          "text": "殿雪芳",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b004",
+          "page_no": 7,
+          "bbox": [
+            1156.0,
+            651.0,
+            1192.0,
+            792.0
+          ],
+          "confidence": 0.6784,
+          "text": "Dalc or birth",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b005",
+          "page_no": 7,
+          "bbox": [
+            1242.0,
+            652.0,
+            1281.0,
+            780.0
+          ],
+          "confidence": 0.5003,
+          "text": "中份证号码",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b006",
+          "page_no": 7,
+          "bbox": [
+            1274.0,
+            651.0,
+            1308.0,
+            794.0
+          ],
+          "confidence": 0.7879,
+          "text": "Ideniny cad No.",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b007",
+          "page_no": 7,
+          "bbox": [
+            973.0,
+            1223.0,
+            1225.0,
+            1256.0
+          ],
+          "confidence": 0.847,
+          "text": "年度检验登记",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b008",
+          "page_no": 7,
+          "bbox": [
+            973.0,
+            1263.0,
+            1249.0,
+            1288.0
+          ],
+          "confidence": 0.7699,
+          "text": "AnmualRenewal Regustrrtion",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b009",
+          "page_no": 7,
+          "bbox": [
+            972.0,
+            1343.0,
+            1423.0,
+            1372.0
+          ],
+          "confidence": 0.5306,
+          "text": "本证书装检验合格经续有效年",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b010",
+          "page_no": 7,
+          "bbox": [
+            978.0,
+            1376.0,
+            1419.0,
+            1405.0
+          ],
+          "confidence": 0.8095,
+          "text": "Tais certificate is valid for nnother ycar atier",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b011",
+          "page_no": 7,
+          "bbox": [
+            977.0,
+            1406.0,
+            1077.0,
+            1430.0
+          ],
+          "confidence": 0.687,
+          "text": "this renew",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b012",
+          "page_no": 7,
+          "bbox": [
+            335.0,
+            1617.0,
+            466.0,
+            1644.0
+          ],
+          "confidence": 0.5918,
+          "text": "证书热号：",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b013",
+          "page_no": 7,
+          "bbox": [
+            529.0,
+            1607.0,
+            686.0,
+            1637.0
+          ],
+          "confidence": 0.855,
+          "text": "350100010023",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b014",
+          "page_no": 7,
+          "bbox": [
+            333.0,
+            1642.0,
+            474.0,
+            1665.0
+          ],
+          "confidence": 0.5834,
+          "text": "Ng.orCenificatd",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b015",
+          "page_no": 7,
+          "bbox": [
+            555.0,
+            1691.0,
+            813.0,
+            1722.0
+          ],
+          "confidence": 0.8782,
+          "text": "福建省注册会计师协会",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b016",
+          "page_no": 7,
+          "bbox": [
+            1090.0,
+            1690.0,
+            1378.0,
+            1718.0
+          ],
+          "confidence": 0.7549,
+          "text": "股置芳350100010023",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b017",
+          "page_no": 7,
+          "bbox": [
+            333.0,
+            1716.0,
+            556.0,
+            1738.0
+          ],
+          "confidence": 0.5165,
+          "text": "AnriaonInstitneokCrAs",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b018",
+          "page_no": 7,
+          "bbox": [
+            541.0,
+            1760.0,
+            808.0,
+            1791.0
+          ],
+          "confidence": 0.7245,
+          "text": "1999年12月31#",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b019",
+          "page_no": 7,
+          "bbox": [
+            333.0,
+            1787.0,
+            464.0,
+            1812.0
+          ],
+          "confidence": 0.5431,
+          "text": "Due ntssunce",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b020",
+          "page_no": 7,
+          "bbox": [
+            391.0,
+            1838.0,
+            510.0,
+            1868.0
+          ],
+          "confidence": 0.6007,
+          "text": "换发时机：",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b021",
+          "page_no": 7,
+          "bbox": [
+            543.0,
+            1840.0,
+            795.0,
+            1871.0
+          ],
+          "confidence": 0.8242,
+          "text": "2021年12月10月",
+          "reading_order": 21,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p7-t00",
+          "page_no": 7,
+          "bbox": [
+            1156.0,
+            651.0,
+            1308.0,
+            794.0
+          ],
+          "n_rows": 1,
+          "n_cols": 3,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p7-b004",
+                "col_index": 0,
+                "text": "Dalc or birth",
+                "confidence": 0.6784,
+                "bbox": [
+                  1156.0,
+                  651.0,
+                  1192.0,
+                  792.0
+                ]
+              },
+              {
+                "block_id": "p7-b005",
+                "col_index": 1,
+                "text": "中份证号码",
+                "confidence": 0.5003,
+                "bbox": [
+                  1242.0,
+                  652.0,
+                  1281.0,
+                  780.0
+                ]
+              },
+              {
+                "block_id": "p7-b006",
+                "col_index": 2,
+                "text": "Ideniny cad No.",
+                "confidence": 0.7879,
+                "bbox": [
+                  1274.0,
+                  651.0,
+                  1308.0,
+                  794.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p7-t01",
+          "page_no": 7,
+          "bbox": [
+            335.0,
+            1607.0,
+            686.0,
+            1644.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p7-b012",
+                "col_index": 0,
+                "text": "证书热号：",
+                "confidence": 0.5918,
+                "bbox": [
+                  335.0,
+                  1617.0,
+                  466.0,
+                  1644.0
+                ]
+              },
+              {
+                "block_id": "p7-b013",
+                "col_index": 1,
+                "text": "350100010023",
+                "confidence": 0.855,
+                "bbox": [
+                  529.0,
+                  1607.0,
+                  686.0,
+                  1637.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p7-t02",
+          "page_no": 7,
+          "bbox": [
+            555.0,
+            1690.0,
+            1378.0,
+            1722.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p7-b015",
+                "col_index": 0,
+                "text": "福建省注册会计师协会",
+                "confidence": 0.8782,
+                "bbox": [
+                  555.0,
+                  1691.0,
+                  813.0,
+                  1722.0
+                ]
+              },
+              {
+                "block_id": "p7-b016",
+                "col_index": 1,
+                "text": "股置芳350100010023",
+                "confidence": 0.7549,
+                "bbox": [
+                  1090.0,
+                  1690.0,
+                  1378.0,
+                  1718.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p7-t03",
+          "page_no": 7,
+          "bbox": [
+            391.0,
+            1838.0,
+            795.0,
+            1871.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p7-b020",
+                "col_index": 0,
+                "text": "换发时机：",
+                "confidence": 0.6007,
+                "bbox": [
+                  391.0,
+                  1838.0,
+                  510.0,
+                  1868.0
+                ]
+              },
+              {
+                "block_id": "p7-b021",
+                "col_index": 1,
+                "text": "2021年12月10月",
+                "confidence": 0.8242,
+                "bbox": [
+                  543.0,
+                  1840.0,
+                  795.0,
+                  1871.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p7-n000",
+          "page_no": 7,
+          "block_id": "p7-b002",
+          "raw": "1973",
+          "number": 1973.0,
+          "kind": "number",
+          "context": "1973-01-23",
+          "bbox": [
+            1148.0,
+            504.0,
+            1188.0,
+            645.0
+          ],
+          "confidence": 0.828
+        },
+        {
+          "number_id": "p7-n001",
+          "page_no": 7,
+          "block_id": "p7-b002",
+          "raw": "-01",
+          "number": -1.0,
+          "kind": "number",
+          "context": "1973-01-23",
+          "bbox": [
+            1148.0,
+            504.0,
+            1188.0,
+            645.0
+          ],
+          "confidence": 0.828
+        },
+        {
+          "number_id": "p7-n002",
+          "page_no": 7,
+          "block_id": "p7-b002",
+          "raw": "-23",
+          "number": -23.0,
+          "kind": "number",
+          "context": "1973-01-23",
+          "bbox": [
+            1148.0,
+            504.0,
+            1188.0,
+            645.0
+          ],
+          "confidence": 0.828
+        },
+        {
+          "number_id": "p7-n003",
+          "page_no": 7,
+          "block_id": "p7-b013",
+          "raw": "350100010023",
+          "number": 350100010023.0,
+          "kind": "number",
+          "context": "350100010023",
+          "bbox": [
+            529.0,
+            1607.0,
+            686.0,
+            1637.0
+          ],
+          "confidence": 0.855
+        },
+        {
+          "number_id": "p7-n004",
+          "page_no": 7,
+          "block_id": "p7-b016",
+          "raw": "350100010023",
+          "number": 350100010023.0,
+          "kind": "number",
+          "context": "股置芳350100010023",
+          "bbox": [
+            1090.0,
+            1690.0,
+            1378.0,
+            1718.0
+          ],
+          "confidence": 0.7549
+        },
+        {
+          "number_id": "p7-n005",
+          "page_no": 7,
+          "block_id": "p7-b018",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "1999年12月31#",
+          "bbox": [
+            541.0,
+            1760.0,
+            808.0,
+            1791.0
+          ],
+          "confidence": 0.7245
+        },
+        {
+          "number_id": "p7-n006",
+          "page_no": 7,
+          "block_id": "p7-b018",
+          "raw": "31",
+          "number": 31.0,
+          "kind": "number",
+          "context": "1999年12月31#",
+          "bbox": [
+            541.0,
+            1760.0,
+            808.0,
+            1791.0
+          ],
+          "confidence": 0.7245
+        },
+        {
+          "number_id": "p7-n007",
+          "page_no": 7,
+          "block_id": "p7-b021",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "2021年12月10月",
+          "bbox": [
+            543.0,
+            1840.0,
+            795.0,
+            1871.0
+          ],
+          "confidence": 0.8242
+        },
+        {
+          "number_id": "p7-n008",
+          "page_no": 7,
+          "block_id": "p7-b021",
+          "raw": "10",
+          "number": 10.0,
+          "kind": "number",
+          "context": "2021年12月10月",
+          "bbox": [
+            543.0,
+            1840.0,
+            795.0,
+            1871.0
+          ],
+          "confidence": 0.8242
+        }
+      ],
+      "page_text": "致同会计师事务所（转殊警\n通合伙，福州分所\n1973-01-23\n殿雪芳\nDalc or birth\n中份证号码\nIdeniny cad No.\n年度检验登记\nAnmualRenewal Regustrrtion\n本证书装检验合格经续有效年\nTais certificate is valid for nnother ycar atier\nthis renew\n证书热号：\n350100010023\nNg.orCenificatd\n福建省注册会计师协会\n股置芳350100010023\nAnriaonInstitneokCrAs\n1999年12月31#\nDue ntssunce\n换发时机：\n2021年12月10月"
+    },
+    {
+      "page_no": 8,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 24.866,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.7352,
+      "block_count": 20,
+      "text_char_count": 270,
+      "blocks": [
+        {
+          "block_id": "p8-b000",
+          "page_no": 8,
+          "bbox": [
+            1173.0,
+            447.0,
+            1213.0,
+            572.0
+          ],
+          "confidence": 0.7924,
+          "text": "福州分所",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b001",
+          "page_no": 8,
+          "bbox": [
+            1224.0,
+            425.0,
+            1258.0,
+            665.0
+          ],
+          "confidence": 0.8955,
+          "text": "350181198506301768",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b002",
+          "page_no": 8,
+          "bbox": [
+            1102.0,
+            524.0,
+            1135.0,
+            663.0
+          ],
+          "confidence": 0.8988,
+          "text": "1985-06-30",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b003",
+          "page_no": 8,
+          "bbox": [
+            980.0,
+            572.0,
+            1021.0,
+            663.0
+          ],
+          "confidence": 0.65,
+          "text": "郑海霞",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b004",
+          "page_no": 8,
+          "bbox": [
+            1249.0,
+            668.0,
+            1279.0,
+            810.0
+          ],
+          "confidence": 0.8262,
+          "text": "Identiry cand No.",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b005",
+          "page_no": 8,
+          "bbox": [
+            1074.0,
+            765.0,
+            1102.0,
+            811.0
+          ],
+          "confidence": 0.6077,
+          "text": "Sex",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b006",
+          "page_no": 8,
+          "bbox": [
+            943.0,
+            1234.0,
+            1193.0,
+            1271.0
+          ],
+          "confidence": 0.8532,
+          "text": "年度检验登记",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b007",
+          "page_no": 8,
+          "bbox": [
+            944.0,
+            1273.0,
+            1215.0,
+            1303.0
+          ],
+          "confidence": 0.8036,
+          "text": "Annual RenewalReptstralon",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b008",
+          "page_no": 8,
+          "bbox": [
+            943.0,
+            1354.0,
+            1389.0,
+            1389.0
+          ],
+          "confidence": 0.6461,
+          "text": "本证书经验验合格维续有效年。",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b009",
+          "page_no": 8,
+          "bbox": [
+            944.0,
+            1386.0,
+            1386.0,
+            1422.0
+          ],
+          "confidence": 0.8262,
+          "text": "This cerificale is valid for another yeur afier",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b010",
+          "page_no": 8,
+          "bbox": [
+            945.0,
+            1416.0,
+            1074.0,
+            1440.0
+          ],
+          "confidence": 0.787,
+          "text": "this renewal,",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b011",
+          "page_no": 8,
+          "bbox": [
+            506.0,
+            1608.0,
+            661.0,
+            1639.0
+          ],
+          "confidence": 0.849,
+          "text": "110101560021",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b012",
+          "page_no": 8,
+          "bbox": [
+            304.0,
+            1638.0,
+            444.0,
+            1662.0
+          ],
+          "confidence": 0.5968,
+          "text": "Naf Cerifcare",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b013",
+          "page_no": 8,
+          "bbox": [
+            300.0,
+            1687.0,
+            489.0,
+            1714.0
+          ],
+          "confidence": 0.5018,
+          "text": "批准设研协会：",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b014",
+          "page_no": 8,
+          "bbox": [
+            534.0,
+            1689.0,
+            790.0,
+            1725.0
+          ],
+          "confidence": 0.8496,
+          "text": "福建省注册会计师协会",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b015",
+          "page_no": 8,
+          "bbox": [
+            304.0,
+            1712.0,
+            527.0,
+            1736.0
+          ],
+          "confidence": 0.5764,
+          "text": "Authorizod lstintd ofCpas",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b016",
+          "page_no": 8,
+          "bbox": [
+            1069.0,
+            1731.0,
+            1359.0,
+            1761.0
+          ],
+          "confidence": 0.8147,
+          "text": "郑海茂110101560021",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b017",
+          "page_no": 8,
+          "bbox": [
+            306.0,
+            1758.0,
+            433.0,
+            1788.0
+          ],
+          "confidence": 0.5444,
+          "text": "发证日期：",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b018",
+          "page_no": 8,
+          "bbox": [
+            513.0,
+            1757.0,
+            780.0,
+            1795.0
+          ],
+          "confidence": 0.752,
+          "text": "2012年12月27日",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p8-b019",
+          "page_no": 8,
+          "bbox": [
+            304.0,
+            1785.0,
+            435.0,
+            1808.0
+          ],
+          "confidence": 0.6324,
+          "text": "DaofIssunnce",
+          "reading_order": 19,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p8-t00",
+          "page_no": 8,
+          "bbox": [
+            300.0,
+            1687.0,
+            790.0,
+            1725.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p8-b013",
+                "col_index": 0,
+                "text": "批准设研协会：",
+                "confidence": 0.5018,
+                "bbox": [
+                  300.0,
+                  1687.0,
+                  489.0,
+                  1714.0
+                ]
+              },
+              {
+                "block_id": "p8-b014",
+                "col_index": 1,
+                "text": "福建省注册会计师协会",
+                "confidence": 0.8496,
+                "bbox": [
+                  534.0,
+                  1689.0,
+                  790.0,
+                  1725.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p8-t01",
+          "page_no": 8,
+          "bbox": [
+            306.0,
+            1757.0,
+            780.0,
+            1795.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p8-b017",
+                "col_index": 0,
+                "text": "发证日期：",
+                "confidence": 0.5444,
+                "bbox": [
+                  306.0,
+                  1758.0,
+                  433.0,
+                  1788.0
+                ]
+              },
+              {
+                "block_id": "p8-b018",
+                "col_index": 1,
+                "text": "2012年12月27日",
+                "confidence": 0.752,
+                "bbox": [
+                  513.0,
+                  1757.0,
+                  780.0,
+                  1795.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p8-n000",
+          "page_no": 8,
+          "block_id": "p8-b001",
+          "raw": "350181198506301768",
+          "number": 3.5018119850630176e+17,
+          "kind": "number",
+          "context": "350181198506301768",
+          "bbox": [
+            1224.0,
+            425.0,
+            1258.0,
+            665.0
+          ],
+          "confidence": 0.8955
+        },
+        {
+          "number_id": "p8-n001",
+          "page_no": 8,
+          "block_id": "p8-b002",
+          "raw": "1985",
+          "number": 1985.0,
+          "kind": "number",
+          "context": "1985-06-30",
+          "bbox": [
+            1102.0,
+            524.0,
+            1135.0,
+            663.0
+          ],
+          "confidence": 0.8988
+        },
+        {
+          "number_id": "p8-n002",
+          "page_no": 8,
+          "block_id": "p8-b002",
+          "raw": "-06",
+          "number": -6.0,
+          "kind": "number",
+          "context": "1985-06-30",
+          "bbox": [
+            1102.0,
+            524.0,
+            1135.0,
+            663.0
+          ],
+          "confidence": 0.8988
+        },
+        {
+          "number_id": "p8-n003",
+          "page_no": 8,
+          "block_id": "p8-b002",
+          "raw": "-30",
+          "number": -30.0,
+          "kind": "number",
+          "context": "1985-06-30",
+          "bbox": [
+            1102.0,
+            524.0,
+            1135.0,
+            663.0
+          ],
+          "confidence": 0.8988
+        },
+        {
+          "number_id": "p8-n004",
+          "page_no": 8,
+          "block_id": "p8-b011",
+          "raw": "110101560021",
+          "number": 110101560021.0,
+          "kind": "number",
+          "context": "110101560021",
+          "bbox": [
+            506.0,
+            1608.0,
+            661.0,
+            1639.0
+          ],
+          "confidence": 0.849
+        },
+        {
+          "number_id": "p8-n005",
+          "page_no": 8,
+          "block_id": "p8-b016",
+          "raw": "110101560021",
+          "number": 110101560021.0,
+          "kind": "number",
+          "context": "郑海茂110101560021",
+          "bbox": [
+            1069.0,
+            1731.0,
+            1359.0,
+            1761.0
+          ],
+          "confidence": 0.8147
+        },
+        {
+          "number_id": "p8-n006",
+          "page_no": 8,
+          "block_id": "p8-b018",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "2012年12月27日",
+          "bbox": [
+            513.0,
+            1757.0,
+            780.0,
+            1795.0
+          ],
+          "confidence": 0.752
+        },
+        {
+          "number_id": "p8-n007",
+          "page_no": 8,
+          "block_id": "p8-b018",
+          "raw": "27",
+          "number": 27.0,
+          "kind": "number",
+          "context": "2012年12月27日",
+          "bbox": [
+            513.0,
+            1757.0,
+            780.0,
+            1795.0
+          ],
+          "confidence": 0.752
+        }
+      ],
+      "page_text": "福州分所\n350181198506301768\n1985-06-30\n郑海霞\nIdentiry cand No.\nSex\n年度检验登记\nAnnual RenewalReptstralon\n本证书经验验合格维续有效年。\nThis cerificale is valid for another yeur afier\nthis renewal,\n110101560021\nNaf Cerifcare\n批准设研协会：\n福建省注册会计师协会\nAuthorizod lstintd ofCpas\n郑海茂110101560021\n发证日期：\n2012年12月27日\nDaofIssunnce"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "p3-t00",
+      "page_no": 3,
+      "bbox": [
+        244.0,
+        853.0,
+        549.0,
+        1006.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p3-b005",
+            "col_index": 0,
+            "text": "师事务所",
+            "confidence": 0.6387,
+            "bbox": [
+              244.0,
+              853.0,
+              426.0,
+              1000.0
+            ]
+          },
+          {
+            "block_id": "p3-b006",
+            "col_index": 1,
+            "text": "（特殊普",
+            "confidence": 0.7292,
+            "bbox": [
+              394.0,
+              862.0,
+              549.0,
+              1006.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p3-t01",
+      "page_no": 3,
+      "bbox": [
+        860.0,
+        1165.0,
+        1527.0,
+        1210.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p3-b013",
+            "col_index": 0,
+            "text": "中国注册会计师",
+            "confidence": 0.8075,
+            "bbox": [
+              860.0,
+              1168.0,
+              1080.0,
+              1201.0
+            ]
+          },
+          {
+            "block_id": "p3-b014",
+            "col_index": 1,
+            "text": "注册会计师",
+            "confidence": 0.792,
+            "bbox": [
+              1382.0,
+              1165.0,
+              1527.0,
+              1210.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p3-t02",
+      "page_no": 3,
+      "bbox": [
+        297.0,
+        1345.0,
+        1133.0,
+        1382.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p3-b017",
+            "col_index": 0,
+            "text": "中国·北京",
+            "confidence": 0.7245,
+            "bbox": [
+              297.0,
+              1345.0,
+              456.0,
+              1379.0
+            ]
+          },
+          {
+            "block_id": "p3-b018",
+            "col_index": 1,
+            "text": "二〇二六年三月九日",
+            "confidence": 0.8175,
+            "bbox": [
+              857.0,
+              1349.0,
+              1133.0,
+              1382.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t00",
+      "page_no": 4,
+      "bbox": [
+        262.0,
+        183.0,
+        1462.0,
+        477.0
+      ],
+      "n_rows": 1,
+      "n_cols": 7,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b000",
+            "col_index": 0,
+            "text": "复印无效",
+            "confidence": 0.7896,
+            "bbox": [
+              262.0,
+              208.0,
+              314.0,
+              411.0
+            ]
+          },
+          {
+            "block_id": "p4-b001",
+            "col_index": 1,
+            "text": "扫描市场主体身份码",
+            "confidence": 0.8607,
+            "bbox": [
+              434.0,
+              249.0,
+              466.0,
+              462.0
+            ]
+          },
+          {
+            "block_id": "p4-b002",
+            "col_index": 2,
+            "text": "了解史多登记、备案、",
+            "confidence": 0.8298,
+            "bbox": [
+              473.0,
+              254.0,
+              507.0,
+              454.0
+            ]
+          },
+          {
+            "block_id": "p4-b003",
+            "col_index": 3,
+            "text": "许可、监管信息，体",
+            "confidence": 0.8942,
+            "bbox": [
+              516.0,
+              250.0,
+              546.0,
+              464.0
+            ]
+          },
+          {
+            "block_id": "p4-b004",
+            "col_index": 4,
+            "text": "验更多应用服务。",
+            "confidence": 0.8384,
+            "bbox": [
+              557.0,
+              292.0,
+              583.0,
+              464.0
+            ]
+          },
+          {
+            "block_id": "p4-b005",
+            "col_index": 5,
+            "text": "理局",
+            "confidence": 0.6655,
+            "bbox": [
+              1161.0,
+              265.0,
+              1277.0,
+              363.0
+            ]
+          },
+          {
+            "block_id": "p4-b006",
+            "col_index": 6,
+            "text": "国家市场监督管理总局监制",
+            "confidence": 0.9057,
+            "bbox": [
+              1429.0,
+              183.0,
+              1462.0,
+              477.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t01",
+      "page_no": 4,
+      "bbox": [
+        824.0,
+        263.0,
+        1266.0,
+        733.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b007",
+            "col_index": 0,
+            "text": "北京市朝阳区建国门外大街22号赛特广",
+            "confidence": 0.875,
+            "bbox": [
+              824.0,
+              263.0,
+              854.0,
+              733.0
+            ]
+          },
+          {
+            "block_id": "p4-b008",
+            "col_index": 1,
+            "text": "北京",
+            "confidence": 0.6662,
+            "bbox": [
+              1171.0,
+              464.0,
+              1266.0,
+              537.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t02",
+      "page_no": 4,
+      "bbox": [
+        258.0,
+        392.0,
+        891.0,
+        956.0
+      ],
+      "n_rows": 1,
+      "n_cols": 4,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b010",
+            "col_index": 0,
+            "text": "此件仅供业务报告使用，",
+            "confidence": 0.9131,
+            "bbox": [
+              258.0,
+              392.0,
+              314.0,
+              956.0
+            ]
+          },
+          {
+            "block_id": "p4-b011",
+            "col_index": 1,
+            "text": "额5235万元",
+            "confidence": 0.874,
+            "bbox": [
+              655.0,
+              610.0,
+              698.0,
+              798.0
+            ]
+          },
+          {
+            "block_id": "p4-b012",
+            "col_index": 2,
+            "text": "月2011年12月",
+            "confidence": 0.8348,
+            "bbox": [
+              738.0,
+              572.0,
+              778.0,
+              768.0
+            ]
+          },
+          {
+            "block_id": "p4-b013",
+            "col_index": 3,
+            "text": "场五层",
+            "confidence": 0.7492,
+            "bbox": [
+              856.0,
+              647.0,
+              891.0,
+              735.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t03",
+      "page_no": 4,
+      "bbox": [
+        732.0,
+        745.0,
+        854.0,
+        979.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b015",
+            "col_index": 0,
+            "text": "成立日期",
+            "confidence": 0.6685,
+            "bbox": [
+              732.0,
+              745.0,
+              778.0,
+              979.0
+            ]
+          },
+          {
+            "block_id": "p4-b016",
+            "col_index": 1,
+            "text": "主要经营场所",
+            "confidence": 0.8562,
+            "bbox": [
+              815.0,
+              755.0,
+              854.0,
+              974.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t04",
+      "page_no": 4,
+      "bbox": [
+        345.0,
+        831.0,
+        579.0,
+        1291.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b017",
+            "col_index": 0,
+            "text": "业执照",
+            "confidence": 0.748,
+            "bbox": [
+              345.0,
+              831.0,
+              501.0,
+              1291.0
+            ]
+          },
+          {
+            "block_id": "p4-b018",
+            "col_index": 1,
+            "text": "本)(20-1)",
+            "confidence": 0.8739,
+            "bbox": [
+              509.0,
+              927.0,
+              579.0,
+              1113.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t05",
+      "page_no": 4,
+      "bbox": [
+        932.0,
+        949.0,
+        1470.0,
+        1410.0
+      ],
+      "n_rows": 1,
+      "n_cols": 3,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b019",
+            "col_index": 0,
+            "text": "、清算事宜中的审计业务，出具有",
+            "confidence": 0.8809,
+            "bbox": [
+              932.0,
+              980.0,
+              973.0,
+              1378.0
+            ]
+          },
+          {
+            "block_id": "p4-b020",
+            "col_index": 1,
+            "text": "市场主体应当于每年1月1日至6月30日通过",
+            "confidence": 0.827,
+            "bbox": [
+              1404.0,
+              949.0,
+              1429.0,
+              1407.0
+            ]
+          },
+          {
+            "block_id": "p4-b021",
+            "col_index": 2,
+            "text": "国家企业信息公示系统报送公示年度报告。",
+            "confidence": 0.9435,
+            "bbox": [
+              1438.0,
+              991.0,
+              1470.0,
+              1410.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t06",
+      "page_no": 4,
+      "bbox": [
+        624.0,
+        979.0,
+        1140.0,
+        1707.0
+      ],
+      "n_rows": 1,
+      "n_cols": 7,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b022",
+            "col_index": 0,
+            "text": "合秋",
+            "confidence": 0.589,
+            "bbox": [
+              624.0,
+              1348.0,
+              716.0,
+              1421.0
+            ]
+          },
+          {
+            "block_id": "p4-b023",
+            "col_index": 1,
+            "text": "审计企业会计报表，出具审计报告；验证企业资本，出具验资",
+            "confidence": 0.9139,
+            "bbox": [
+              899.0,
+              979.0,
+              937.0,
+              1707.0
+            ]
+          },
+          {
+            "block_id": "p4-b024",
+            "col_index": 2,
+            "text": "：基本建设年度财务决算审计；代理记账；会计咨询、",
+            "confidence": 0.922,
+            "bbox": [
+              966.0,
+              994.0,
+              1005.0,
+              1618.0
+            ]
+          },
+          {
+            "block_id": "p4-b025",
+            "col_index": 3,
+            "text": "税务咨询、管理咨询、会计培训；法律、法规规定的其他业务。",
+            "confidence": 0.9384,
+            "bbox": [
+              999.0,
+              985.0,
+              1039.0,
+              1706.0
+            ]
+          },
+          {
+            "block_id": "p4-b026",
+            "col_index": 4,
+            "text": "（市场主体依法自主选择经营项目，开展经营活动；依法须经",
+            "confidence": 0.9353,
+            "bbox": [
+              1034.0,
+              981.0,
+              1073.0,
+              1698.0
+            ]
+          },
+          {
+            "block_id": "p4-b027",
+            "col_index": 5,
+            "text": "批准的项目，经相关部门批准后依批准的内容开展经营活动；",
+            "confidence": 0.9138,
+            "bbox": [
+              1068.0,
+              996.0,
+              1106.0,
+              1704.0
+            ]
+          },
+          {
+            "block_id": "p4-b028",
+            "col_index": 6,
+            "text": "不得从事国家和本市产业政策禁止和限制类项目的经营活动。",
+            "confidence": 0.9369,
+            "bbox": [
+              1102.0,
+              1000.0,
+              1140.0,
+              1705.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t07",
+      "page_no": 4,
+      "bbox": [
+        656.0,
+        1364.0,
+        967.0,
+        1705.0
+      ],
+      "n_rows": 1,
+      "n_cols": 3,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b030",
+            "col_index": 0,
+            "text": "师事",
+            "confidence": 0.5528,
+            "bbox": [
+              656.0,
+              1542.0,
+              688.0,
+              1607.0
+            ]
+          },
+          {
+            "block_id": "p4-b031",
+            "col_index": 1,
+            "text": "合伙企业",
+            "confidence": 0.7625,
+            "bbox": [
+              735.0,
+              1487.0,
+              772.0,
+              1607.0
+            ]
+          },
+          {
+            "block_id": "p4-b032",
+            "col_index": 2,
+            "text": "报告：办理企业合并、分立、",
+            "confidence": 0.8989,
+            "bbox": [
+              934.0,
+              1364.0,
+              967.0,
+              1705.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t08",
+      "page_no": 4,
+      "bbox": [
+        733.0,
+        1513.0,
+        1447.0,
+        1742.0
+      ],
+      "n_rows": 1,
+      "n_cols": 4,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b033",
+            "col_index": 0,
+            "text": "特殊普",
+            "confidence": 0.7069,
+            "bbox": [
+              733.0,
+              1624.0,
+              769.0,
+              1712.0
+            ]
+          },
+          {
+            "block_id": "p4-b034",
+            "col_index": 1,
+            "text": "李惠琦",
+            "confidence": 0.7076,
+            "bbox": [
+              820.0,
+              1625.0,
+              851.0,
+              1712.0
+            ]
+          },
+          {
+            "block_id": "p4-b035",
+            "col_index": 2,
+            "text": "关报告；",
+            "confidence": 0.7752,
+            "bbox": [
+              967.0,
+              1599.0,
+              1000.0,
+              1703.0
+            ]
+          },
+          {
+            "block_id": "p4-b036",
+            "col_index": 3,
+            "text": "http://www.gsxt.gov.cn",
+            "confidence": 0.9266,
+            "bbox": [
+              1415.0,
+              1513.0,
+              1447.0,
+              1742.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t09",
+      "page_no": 4,
+      "bbox": [
+        405.0,
+        1648.0,
+        513.0,
+        1895.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b037",
+            "col_index": 0,
+            "text": "统一社会信用代码",
+            "confidence": 0.8204,
+            "bbox": [
+              405.0,
+              1648.0,
+              437.0,
+              1891.0
+            ]
+          },
+          {
+            "block_id": "p4-b038",
+            "col_index": 1,
+            "text": "91110105592343655N",
+            "confidence": 0.8491,
+            "bbox": [
+              484.0,
+              1651.0,
+              513.0,
+              1895.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t10",
+      "page_no": 4,
+      "bbox": [
+        808.0,
+        1728.0,
+        934.0,
+        1961.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b039",
+            "col_index": 0,
+            "text": "执行事务合伙人",
+            "confidence": 0.8178,
+            "bbox": [
+              808.0,
+              1728.0,
+              850.0,
+              1955.0
+            ]
+          },
+          {
+            "block_id": "p4-b040",
+            "col_index": 1,
+            "text": "经营范围",
+            "confidence": 0.7996,
+            "bbox": [
+              885.0,
+              1729.0,
+              934.0,
+              1961.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p5-t00",
+      "page_no": 5,
+      "bbox": [
+        124.0,
+        196.0,
+        1514.0,
+        625.0
+      ],
+      "n_rows": 1,
+      "n_cols": 5,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p5-b000",
+            "col_index": 0,
+            "text": "证书序号：0014469",
+            "confidence": 0.9139,
+            "bbox": [
+              124.0,
+              200.0,
+              167.0,
+              568.0
+            ]
+          },
+          {
+            "block_id": "p5-b001",
+            "col_index": 1,
+            "text": "涂改、出",
+            "confidence": 0.7898,
+            "bbox": [
+              758.0,
+              208.0,
+              796.0,
+              349.0
+            ]
+          },
+          {
+            "block_id": "p5-b002",
+            "col_index": 2,
+            "text": "北京市财政局会",
+            "confidence": 0.7786,
+            "bbox": [
+              1185.0,
+              224.0,
+              1249.0,
+              490.0
+            ]
+          },
+          {
+            "block_id": "p5-b003",
+            "col_index": 3,
+            "text": "十一月十一",
+            "confidence": 0.696,
+            "bbox": [
+              1331.0,
+              248.0,
+              1385.0,
+              428.0
+            ]
+          },
+          {
+            "block_id": "p5-b004",
+            "col_index": 4,
+            "text": "中华人民共和国财政部制",
+            "confidence": 0.8312,
+            "bbox": [
+              1472.0,
+              196.0,
+              1514.0,
+              625.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p5-t01",
+      "page_no": 5,
+      "bbox": [
+        434.0,
+        190.0,
+        926.0,
+        895.0
+      ],
+      "n_rows": 1,
+      "n_cols": 4,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p5-b005",
+            "col_index": 0,
+            "text": "《会计师事务所执业证书》是证明持有人经财政",
+            "confidence": 0.9305,
+            "bbox": [
+              434.0,
+              190.0,
+              470.0,
+              891.0
+            ]
+          },
+          {
+            "block_id": "p5-b006",
+            "col_index": 1,
+            "text": "部门依法审批，准予执行注册会计师法定业务的",
+            "confidence": 0.9167,
+            "bbox": [
+              498.0,
+              192.0,
+              534.0,
+              892.0
+            ]
+          },
+          {
+            "block_id": "p5-b007",
+            "col_index": 2,
+            "text": "《会计师事务所执业证书》记载事项发生变动的",
+            "confidence": 0.9365,
+            "bbox": [
+              627.0,
+              222.0,
+              668.0,
+              894.0
+            ]
+          },
+          {
+            "block_id": "p5-b008",
+            "col_index": 3,
+            "text": "会计师事务所终止或执业许可注销的，应当向财",
+            "confidence": 0.9154,
+            "bbox": [
+              886.0,
+              190.0,
+              926.0,
+              895.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p5-t02",
+      "page_no": 5,
+      "bbox": [
+        757.0,
+        325.0,
+        1240.0,
+        895.0
+      ],
+      "n_rows": 1,
+      "n_cols": 3,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p5-b009",
+            "col_index": 0,
+            "text": "《会计师事务所执业证书》不得伪造、",
+            "confidence": 0.8887,
+            "bbox": [
+              757.0,
+              332.0,
+              797.0,
+              894.0
+            ]
+          },
+          {
+            "block_id": "p5-b010",
+            "col_index": 1,
+            "text": "政部门交回《会计师事务所执业证书》",
+            "confidence": 0.8606,
+            "bbox": [
+              951.0,
+              325.0,
+              993.0,
+              895.0
+            ]
+          },
+          {
+            "block_id": "p5-b011",
+            "col_index": 2,
+            "text": "发证机关",
+            "confidence": 0.7339,
+            "bbox": [
+              1197.0,
+              557.0,
+              1240.0,
+              736.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p5-t03",
+      "page_no": 5,
+      "bbox": [
+        695.0,
+        521.0,
+        861.0,
+        896.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p5-b012",
+            "col_index": 0,
+            "text": "应当向财政部门申请换发",
+            "confidence": 0.897,
+            "bbox": [
+              695.0,
+              521.0,
+              731.0,
+              893.0
+            ]
+          },
+          {
+            "block_id": "p5-b013",
+            "col_index": 1,
+            "text": "租、出借、转让。",
+            "confidence": 0.876,
+            "bbox": [
+              824.0,
+              647.0,
+              861.0,
+              896.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p5-t04",
+      "page_no": 5,
+      "bbox": [
+        493.0,
+        1525.0,
+        1531.0,
+        1977.0
+      ],
+      "n_rows": 1,
+      "n_cols": 5,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p5-b019",
+            "col_index": 0,
+            "text": "会计师事务所",
+            "confidence": 0.8028,
+            "bbox": [
+              493.0,
+              1525.0,
+              552.0,
+              1977.0
+            ]
+          },
+          {
+            "block_id": "p5-b020",
+            "col_index": 1,
+            "text": "李惠琦",
+            "confidence": 0.7433,
+            "bbox": [
+              879.0,
+              1758.0,
+              920.0,
+              1877.0
+            ]
+          },
+          {
+            "block_id": "p5-b021",
+            "col_index": 2,
+            "text": "特殊普通合伙",
+            "confidence": 0.7533,
+            "bbox": [
+              1243.0,
+              1646.0,
+              1285.0,
+              1875.0
+            ]
+          },
+          {
+            "block_id": "p5-b022",
+            "col_index": 3,
+            "text": "11010156",
+            "confidence": 0.8406,
+            "bbox": [
+              1330.0,
+              1717.0,
+              1367.0,
+              1878.0
+            ]
+          },
+          {
+            "block_id": "p5-b023",
+            "col_index": 4,
+            "text": "2011年12月13日",
+            "confidence": 0.8329,
+            "bbox": [
+              1493.0,
+              1609.0,
+              1531.0,
+              1875.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p5-t05",
+      "page_no": 5,
+      "bbox": [
+        579.0,
+        1758.0,
+        806.0,
+        1978.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p5-b024",
+            "col_index": 0,
+            "text": "执业",
+            "confidence": 0.6507,
+            "bbox": [
+              579.0,
+              1758.0,
+              679.0,
+              1978.0
+            ]
+          },
+          {
+            "block_id": "p5-b025",
+            "col_index": 1,
+            "text": "致同",
+            "confidence": 0.6443,
+            "bbox": [
+              763.0,
+              1797.0,
+              806.0,
+              1878.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p5-t06",
+      "page_no": 5,
+      "bbox": [
+        880.0,
+        1886.0,
+        1530.0,
+        2170.0
+      ],
+      "n_rows": 1,
+      "n_cols": 7,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p5-b026",
+            "col_index": 0,
+            "text": "首席合伙人：",
+            "confidence": 0.8493,
+            "bbox": [
+              880.0,
+              1905.0,
+              926.0,
+              2165.0
+            ]
+          },
+          {
+            "block_id": "p5-b027",
+            "col_index": 1,
+            "text": "主任会计师",
+            "confidence": 0.8,
+            "bbox": [
+              954.0,
+              1926.0,
+              997.0,
+              2165.0
+            ]
+          },
+          {
+            "block_id": "p5-b028",
+            "col_index": 2,
+            "text": "经营场所：",
+            "confidence": 0.7599,
+            "bbox": [
+              1022.0,
+              1893.0,
+              1074.0,
+              2170.0
+            ]
+          },
+          {
+            "block_id": "p5-b029",
+            "col_index": 3,
+            "text": "组织形式：",
+            "confidence": 0.8025,
+            "bbox": [
+              1245.0,
+              1886.0,
+              1291.0,
+              2170.0
+            ]
+          },
+          {
+            "block_id": "p5-b030",
+            "col_index": 4,
+            "text": "执业证书编号：",
+            "confidence": 0.8253,
+            "bbox": [
+              1329.0,
+              1886.0,
+              1369.0,
+              2164.0
+            ]
+          },
+          {
+            "block_id": "p5-b031",
+            "col_index": 5,
+            "text": "批准执业文号：",
+            "confidence": 0.7938,
+            "bbox": [
+              1406.0,
+              1906.0,
+              1452.0,
+              2167.0
+            ]
+          },
+          {
+            "block_id": "p5-b032",
+            "col_index": 6,
+            "text": "批准执业日期：",
+            "confidence": 0.8351,
+            "bbox": [
+              1490.0,
+              1906.0,
+              1530.0,
+              2165.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p7-t00",
+      "page_no": 7,
+      "bbox": [
+        1156.0,
+        651.0,
+        1308.0,
+        794.0
+      ],
+      "n_rows": 1,
+      "n_cols": 3,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p7-b004",
+            "col_index": 0,
+            "text": "Dalc or birth",
+            "confidence": 0.6784,
+            "bbox": [
+              1156.0,
+              651.0,
+              1192.0,
+              792.0
+            ]
+          },
+          {
+            "block_id": "p7-b005",
+            "col_index": 1,
+            "text": "中份证号码",
+            "confidence": 0.5003,
+            "bbox": [
+              1242.0,
+              652.0,
+              1281.0,
+              780.0
+            ]
+          },
+          {
+            "block_id": "p7-b006",
+            "col_index": 2,
+            "text": "Ideniny cad No.",
+            "confidence": 0.7879,
+            "bbox": [
+              1274.0,
+              651.0,
+              1308.0,
+              794.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p7-t01",
+      "page_no": 7,
+      "bbox": [
+        335.0,
+        1607.0,
+        686.0,
+        1644.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p7-b012",
+            "col_index": 0,
+            "text": "证书热号：",
+            "confidence": 0.5918,
+            "bbox": [
+              335.0,
+              1617.0,
+              466.0,
+              1644.0
+            ]
+          },
+          {
+            "block_id": "p7-b013",
+            "col_index": 1,
+            "text": "350100010023",
+            "confidence": 0.855,
+            "bbox": [
+              529.0,
+              1607.0,
+              686.0,
+              1637.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p7-t02",
+      "page_no": 7,
+      "bbox": [
+        555.0,
+        1690.0,
+        1378.0,
+        1722.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p7-b015",
+            "col_index": 0,
+            "text": "福建省注册会计师协会",
+            "confidence": 0.8782,
+            "bbox": [
+              555.0,
+              1691.0,
+              813.0,
+              1722.0
+            ]
+          },
+          {
+            "block_id": "p7-b016",
+            "col_index": 1,
+            "text": "股置芳350100010023",
+            "confidence": 0.7549,
+            "bbox": [
+              1090.0,
+              1690.0,
+              1378.0,
+              1718.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p7-t03",
+      "page_no": 7,
+      "bbox": [
+        391.0,
+        1838.0,
+        795.0,
+        1871.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p7-b020",
+            "col_index": 0,
+            "text": "换发时机：",
+            "confidence": 0.6007,
+            "bbox": [
+              391.0,
+              1838.0,
+              510.0,
+              1868.0
+            ]
+          },
+          {
+            "block_id": "p7-b021",
+            "col_index": 1,
+            "text": "2021年12月10月",
+            "confidence": 0.8242,
+            "bbox": [
+              543.0,
+              1840.0,
+              795.0,
+              1871.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p8-t00",
+      "page_no": 8,
+      "bbox": [
+        300.0,
+        1687.0,
+        790.0,
+        1725.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p8-b013",
+            "col_index": 0,
+            "text": "批准设研协会：",
+            "confidence": 0.5018,
+            "bbox": [
+              300.0,
+              1687.0,
+              489.0,
+              1714.0
+            ]
+          },
+          {
+            "block_id": "p8-b014",
+            "col_index": 1,
+            "text": "福建省注册会计师协会",
+            "confidence": 0.8496,
+            "bbox": [
+              534.0,
+              1689.0,
+              790.0,
+              1725.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p8-t01",
+      "page_no": 8,
+      "bbox": [
+        306.0,
+        1757.0,
+        780.0,
+        1795.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p8-b017",
+            "col_index": 0,
+            "text": "发证日期：",
+            "confidence": 0.5444,
+            "bbox": [
+              306.0,
+              1758.0,
+              433.0,
+              1788.0
+            ]
+          },
+          {
+            "block_id": "p8-b018",
+            "col_index": 1,
+            "text": "2012年12月27日",
+            "confidence": 0.752,
+            "bbox": [
+              513.0,
+              1757.0,
+              780.0,
+              1795.0
+            ]
+          }
+        ]
+      ]
+    }
+  ],
+  "amounts": [
+    {
+      "amount_id": "p4-a000",
+      "page_no": 4,
+      "block_id": "p4-b011",
+      "raw": "5235万元",
+      "number": 5235.0,
+      "currency": null,
+      "unit": "万元",
+      "normalized_amount": 52350000.0,
+      "context": "额5235万元",
+      "bbox": [
+        655.0,
+        610.0,
+        698.0,
+        798.0
+      ],
+      "confidence": 0.874
+    }
+  ],
+  "numeric_tokens": [
+    {
+      "number_id": "p1-n000",
+      "page_no": 1,
+      "block_id": "p1-b009",
+      "raw": "26",
+      "number": 26.0,
+      "kind": "number",
+      "context": "报告编码：京26SHXBL2L1",
+      "bbox": [
+        1192.0,
+        2253.0,
+        1407.0,
+        2279.0
+      ],
+      "confidence": 0.8886
+    },
+    {
+      "number_id": "p1-n001",
+      "page_no": 1,
+      "block_id": "p1-b009",
+      "raw": "2",
+      "number": 2.0,
+      "kind": "number",
+      "context": "码：京26SHXBL2L1",
+      "bbox": [
+        1192.0,
+        2253.0,
+        1407.0,
+        2279.0
+      ],
+      "confidence": 0.8886
+    },
+    {
+      "number_id": "p1-n002",
+      "page_no": 1,
+      "block_id": "p1-b009",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "京26SHXBL2L1",
+      "bbox": [
+        1192.0,
+        2253.0,
+        1407.0,
+        2279.0
+      ],
+      "confidence": 0.8886
+    },
+    {
+      "number_id": "p2-n000",
+      "page_no": 2,
+      "block_id": "p2-b003",
+      "raw": "22",
+      "number": 22.0,
+      "kind": "number",
+      "context": "京朝阳区建国门外大街22号",
+      "bbox": [
+        1116.0,
+        202.0,
+        1415.0,
+        222.0
+      ],
+      "confidence": 0.842
+    },
+    {
+      "number_id": "p2-n001",
+      "page_no": 2,
+      "block_id": "p2-b004",
+      "raw": "5",
+      "number": 5.0,
+      "kind": "number",
+      "context": "赛特广场5层邮编100004",
+      "bbox": [
+        1114.0,
+        227.0,
+        1328.0,
+        247.0
+      ],
+      "confidence": 0.9056
+    },
+    {
+      "number_id": "p2-n002",
+      "page_no": 2,
+      "block_id": "p2-b004",
+      "raw": "100004",
+      "number": 100004.0,
+      "kind": "number",
+      "context": "赛特广场5层邮编100004",
+      "bbox": [
+        1114.0,
+        227.0,
+        1328.0,
+        247.0
+      ],
+      "confidence": 0.9056
+    },
+    {
+      "number_id": "p2-n003",
+      "page_no": 2,
+      "block_id": "p2-b005",
+      "raw": "861085665588",
+      "number": 861085665588.0,
+      "kind": "number",
+      "context": "电话+861085665588",
+      "bbox": [
+        1112.0,
+        250.0,
+        1286.0,
+        276.0
+      ],
+      "confidence": 0.8805
+    },
+    {
+      "number_id": "p2-n004",
+      "page_no": 2,
+      "block_id": "p2-b006",
+      "raw": "861085665120",
+      "number": 861085665120.0,
+      "kind": "number",
+      "context": "传真+861085665120",
+      "bbox": [
+        1111.0,
+        275.0,
+        1286.0,
+        301.0
+      ],
+      "confidence": 0.8844
+    },
+    {
+      "number_id": "p2-n005",
+      "page_no": 2,
+      "block_id": "p2-b009",
+      "raw": "2026",
+      "number": 2026.0,
+      "kind": "number",
+      "context": "致同审字（2026）第351A0013",
+      "bbox": [
+        910.0,
+        597.0,
+        1401.0,
+        628.0
+      ],
+      "confidence": 0.9378
+    },
+    {
+      "number_id": "p2-n006",
+      "page_no": 2,
+      "block_id": "p2-b009",
+      "raw": "351",
+      "number": 351.0,
+      "kind": "number",
+      "context": "同审字（2026）第351A001325号",
+      "bbox": [
+        910.0,
+        597.0,
+        1401.0,
+        628.0
+      ],
+      "confidence": 0.9378
+    },
+    {
+      "number_id": "p2-n007",
+      "page_no": 2,
+      "block_id": "p2-b009",
+      "raw": "001325",
+      "number": 1325.0,
+      "kind": "number",
+      "context": "2026）第351A001325号",
+      "bbox": [
+        910.0,
+        597.0,
+        1401.0,
+        628.0
+      ],
+      "confidence": 0.9378
+    },
+    {
+      "number_id": "p2-n008",
+      "page_no": 2,
+      "block_id": "p2-b013",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "2025年12月31日的财务报告内",
+      "bbox": [
+        273.0,
+        926.0,
+        990.0,
+        962.0
+      ],
+      "confidence": 0.9048
+    },
+    {
+      "number_id": "p2-n009",
+      "page_no": 2,
+      "block_id": "p2-b013",
+      "raw": "31",
+      "number": 31.0,
+      "kind": "number",
+      "context": "2025年12月31日的财务报告内部控制",
+      "bbox": [
+        273.0,
+        926.0,
+        990.0,
+        962.0
+      ],
+      "confidence": 0.9048
+    },
+    {
+      "number_id": "p3-n000",
+      "page_no": 3,
+      "block_id": "p3-b003",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "时代公司于2025年12月31日按照《企业内",
+      "bbox": [
+        379.0,
+        522.0,
+        1390.0,
+        560.0
+      ],
+      "confidence": 0.9083
+    },
+    {
+      "number_id": "p3-n001",
+      "page_no": 3,
+      "block_id": "p3-b003",
+      "raw": "31",
+      "number": 31.0,
+      "kind": "number",
+      "context": "司于2025年12月31日按照《企业内部控制",
+      "bbox": [
+        379.0,
+        522.0,
+        1390.0,
+        560.0
+      ],
+      "confidence": 0.9083
+    },
+    {
+      "number_id": "p3-n002",
+      "page_no": 3,
+      "block_id": "p3-b011",
+      "raw": "350100010023",
+      "number": 350100010023.0,
+      "kind": "number",
+      "context": "350100010023",
+      "bbox": [
+        1378.0,
+        1036.0,
+        1529.0,
+        1082.0
+      ],
+      "confidence": 0.865
+    },
+    {
+      "number_id": "p3-n003",
+      "page_no": 3,
+      "block_id": "p3-b016",
+      "raw": "110101560021",
+      "number": 110101560021.0,
+      "kind": "number",
+      "context": "110101560021",
+      "bbox": [
+        1379.0,
+        1238.0,
+        1525.0,
+        1277.0
+      ],
+      "confidence": 0.8979
+    },
+    {
+      "number_id": "p4-n000",
+      "page_no": 4,
+      "block_id": "p4-b007",
+      "raw": "22",
+      "number": 22.0,
+      "kind": "number",
+      "context": "市朝阳区建国门外大街22号赛特广",
+      "bbox": [
+        824.0,
+        263.0,
+        854.0,
+        733.0
+      ],
+      "confidence": 0.875
+    },
+    {
+      "number_id": "p4-n001",
+      "page_no": 4,
+      "block_id": "p4-b009",
+      "raw": "2025",
+      "number": 2025.0,
+      "kind": "number",
+      "context": "2025",
+      "bbox": [
+        1260.0,
+        537.0,
+        1300.0,
+        622.0
+      ],
+      "confidence": 0.6223
+    },
+    {
+      "number_id": "p4-n002",
+      "page_no": 4,
+      "block_id": "p4-b011",
+      "raw": "5235",
+      "number": 5235.0,
+      "kind": "number",
+      "context": "额5235万元",
+      "bbox": [
+        655.0,
+        610.0,
+        698.0,
+        798.0
+      ],
+      "confidence": 0.874
+    },
+    {
+      "number_id": "p4-n003",
+      "page_no": 4,
+      "block_id": "p4-b012",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "月2011年12月",
+      "bbox": [
+        738.0,
+        572.0,
+        778.0,
+        768.0
+      ],
+      "confidence": 0.8348
+    },
+    {
+      "number_id": "p4-n004",
+      "page_no": 4,
+      "block_id": "p4-b018",
+      "raw": "20",
+      "number": 20.0,
+      "kind": "number",
+      "context": "本)(20-1)",
+      "bbox": [
+        509.0,
+        927.0,
+        579.0,
+        1113.0
+      ],
+      "confidence": 0.8739
+    },
+    {
+      "number_id": "p4-n005",
+      "page_no": 4,
+      "block_id": "p4-b018",
+      "raw": "-1",
+      "number": -1.0,
+      "kind": "number",
+      "context": "本)(20-1)",
+      "bbox": [
+        509.0,
+        927.0,
+        579.0,
+        1113.0
+      ],
+      "confidence": 0.8739
+    },
+    {
+      "number_id": "p4-n006",
+      "page_no": 4,
+      "block_id": "p4-b020",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "市场主体应当于每年1月1日至6月30日通",
+      "bbox": [
+        1404.0,
+        949.0,
+        1429.0,
+        1407.0
+      ],
+      "confidence": 0.827
+    },
+    {
+      "number_id": "p4-n007",
+      "page_no": 4,
+      "block_id": "p4-b020",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "场主体应当于每年1月1日至6月30日通过",
+      "bbox": [
+        1404.0,
+        949.0,
+        1429.0,
+        1407.0
+      ],
+      "confidence": 0.827
+    },
+    {
+      "number_id": "p4-n008",
+      "page_no": 4,
+      "block_id": "p4-b020",
+      "raw": "6",
+      "number": 6.0,
+      "kind": "number",
+      "context": "应当于每年1月1日至6月30日通过",
+      "bbox": [
+        1404.0,
+        949.0,
+        1429.0,
+        1407.0
+      ],
+      "confidence": 0.827
+    },
+    {
+      "number_id": "p4-n009",
+      "page_no": 4,
+      "block_id": "p4-b020",
+      "raw": "30",
+      "number": 30.0,
+      "kind": "number",
+      "context": "于每年1月1日至6月30日通过",
+      "bbox": [
+        1404.0,
+        949.0,
+        1429.0,
+        1407.0
+      ],
+      "confidence": 0.827
+    },
+    {
+      "number_id": "p4-n010",
+      "page_no": 4,
+      "block_id": "p4-b038",
+      "raw": "91110105592343655",
+      "number": 9.111010559234365e+16,
+      "kind": "number",
+      "context": "91110105592343655N",
+      "bbox": [
+        484.0,
+        1651.0,
+        513.0,
+        1895.0
+      ],
+      "confidence": 0.8491
+    },
+    {
+      "number_id": "p5-n000",
+      "page_no": 5,
+      "block_id": "p5-b000",
+      "raw": "0014469",
+      "number": 14469.0,
+      "kind": "number",
+      "context": "证书序号：0014469",
+      "bbox": [
+        124.0,
+        200.0,
+        167.0,
+        568.0
+      ],
+      "confidence": 0.9139
+    },
+    {
+      "number_id": "p5-n001",
+      "page_no": 5,
+      "block_id": "p5-b017",
+      "raw": "22",
+      "number": 22.0,
+      "kind": "number",
+      "context": "市朝阳区建国门外大街22号赛特广场5",
+      "bbox": [
+        1022.0,
+        1173.0,
+        1068.0,
+        1874.0
+      ],
+      "confidence": 0.8793
+    },
+    {
+      "number_id": "p5-n002",
+      "page_no": 5,
+      "block_id": "p5-b017",
+      "raw": "5",
+      "number": 5.0,
+      "kind": "number",
+      "context": "外大街22号赛特广场5",
+      "bbox": [
+        1022.0,
+        1173.0,
+        1068.0,
+        1874.0
+      ],
+      "confidence": 0.8793
+    },
+    {
+      "number_id": "p5-n003",
+      "page_no": 5,
+      "block_id": "p5-b018",
+      "raw": "2011",
+      "number": 2011.0,
+      "kind": "number",
+      "context": "京财会许可[2011]0130号",
+      "bbox": [
+        1420.0,
+        1459.0,
+        1460.0,
+        1872.0
+      ],
+      "confidence": 0.8477
+    },
+    {
+      "number_id": "p5-n004",
+      "page_no": 5,
+      "block_id": "p5-b018",
+      "raw": "0130",
+      "number": 130.0,
+      "kind": "number",
+      "context": "财会许可[2011]0130号",
+      "bbox": [
+        1420.0,
+        1459.0,
+        1460.0,
+        1872.0
+      ],
+      "confidence": 0.8477
+    },
+    {
+      "number_id": "p5-n005",
+      "page_no": 5,
+      "block_id": "p5-b022",
+      "raw": "11010156",
+      "number": 11010156.0,
+      "kind": "number",
+      "context": "11010156",
+      "bbox": [
+        1330.0,
+        1717.0,
+        1367.0,
+        1878.0
+      ],
+      "confidence": 0.8406
+    },
+    {
+      "number_id": "p5-n006",
+      "page_no": 5,
+      "block_id": "p5-b023",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "2011年12月13日",
+      "bbox": [
+        1493.0,
+        1609.0,
+        1531.0,
+        1875.0
+      ],
+      "confidence": 0.8329
+    },
+    {
+      "number_id": "p5-n007",
+      "page_no": 5,
+      "block_id": "p5-b023",
+      "raw": "13",
+      "number": 13.0,
+      "kind": "number",
+      "context": "2011年12月13日",
+      "bbox": [
+        1493.0,
+        1609.0,
+        1531.0,
+        1875.0
+      ],
+      "confidence": 0.8329
+    },
+    {
+      "number_id": "p6-n000",
+      "page_no": 6,
+      "block_id": "p6-b004",
+      "raw": "2001",
+      "number": 2001.0,
+      "kind": "number",
+      "context": "（财会[2001]1035号），现授",
+      "bbox": [
+        217.0,
+        564.0,
+        1462.0,
+        613.0
+      ],
+      "confidence": 0.9024
+    },
+    {
+      "number_id": "p6-n001",
+      "page_no": 6,
+      "block_id": "p6-b004",
+      "raw": "1035",
+      "number": 1035.0,
+      "kind": "number",
+      "context": "（财会[2001]1035号），现授权致同会计",
+      "bbox": [
+        217.0,
+        564.0,
+        1462.0,
+        613.0
+      ],
+      "confidence": 0.9024
+    },
+    {
+      "number_id": "p6-n002",
+      "page_no": 6,
+      "block_id": "p6-b008",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "有效期为：2026年1月1日至2026年1",
+      "bbox": [
+        269.0,
+        948.0,
+        1309.0,
+        989.0
+      ],
+      "confidence": 0.8901
+    },
+    {
+      "number_id": "p6-n003",
+      "page_no": 6,
+      "block_id": "p6-b008",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "期为：2026年1月1日至2026年12月",
+      "bbox": [
+        269.0,
+        948.0,
+        1309.0,
+        989.0
+      ],
+      "confidence": 0.8901
+    },
+    {
+      "number_id": "p6-n004",
+      "page_no": 6,
+      "block_id": "p6-b008",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "1月1日至2026年12月31日。",
+      "bbox": [
+        269.0,
+        948.0,
+        1309.0,
+        989.0
+      ],
+      "confidence": 0.8901
+    },
+    {
+      "number_id": "p6-n005",
+      "page_no": 6,
+      "block_id": "p6-b008",
+      "raw": "31",
+      "number": 31.0,
+      "kind": "number",
+      "context": "日至2026年12月31日。",
+      "bbox": [
+        269.0,
+        948.0,
+        1309.0,
+        989.0
+      ],
+      "confidence": 0.8901
+    },
+    {
+      "number_id": "p6-n006",
+      "page_no": 6,
+      "block_id": "p6-b015",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "2026年1月1日",
+      "bbox": [
+        997.0,
+        1812.0,
+        1298.0,
+        1849.0
+      ],
+      "confidence": 0.8732
+    },
+    {
+      "number_id": "p6-n007",
+      "page_no": 6,
+      "block_id": "p6-b015",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "2026年1月1日",
+      "bbox": [
+        997.0,
+        1812.0,
+        1298.0,
+        1849.0
+      ],
+      "confidence": 0.8732
+    },
+    {
+      "number_id": "p7-n000",
+      "page_no": 7,
+      "block_id": "p7-b002",
+      "raw": "1973",
+      "number": 1973.0,
+      "kind": "number",
+      "context": "1973-01-23",
+      "bbox": [
+        1148.0,
+        504.0,
+        1188.0,
+        645.0
+      ],
+      "confidence": 0.828
+    },
+    {
+      "number_id": "p7-n001",
+      "page_no": 7,
+      "block_id": "p7-b002",
+      "raw": "-01",
+      "number": -1.0,
+      "kind": "number",
+      "context": "1973-01-23",
+      "bbox": [
+        1148.0,
+        504.0,
+        1188.0,
+        645.0
+      ],
+      "confidence": 0.828
+    },
+    {
+      "number_id": "p7-n002",
+      "page_no": 7,
+      "block_id": "p7-b002",
+      "raw": "-23",
+      "number": -23.0,
+      "kind": "number",
+      "context": "1973-01-23",
+      "bbox": [
+        1148.0,
+        504.0,
+        1188.0,
+        645.0
+      ],
+      "confidence": 0.828
+    },
+    {
+      "number_id": "p7-n003",
+      "page_no": 7,
+      "block_id": "p7-b013",
+      "raw": "350100010023",
+      "number": 350100010023.0,
+      "kind": "number",
+      "context": "350100010023",
+      "bbox": [
+        529.0,
+        1607.0,
+        686.0,
+        1637.0
+      ],
+      "confidence": 0.855
+    },
+    {
+      "number_id": "p7-n004",
+      "page_no": 7,
+      "block_id": "p7-b016",
+      "raw": "350100010023",
+      "number": 350100010023.0,
+      "kind": "number",
+      "context": "股置芳350100010023",
+      "bbox": [
+        1090.0,
+        1690.0,
+        1378.0,
+        1718.0
+      ],
+      "confidence": 0.7549
+    },
+    {
+      "number_id": "p7-n005",
+      "page_no": 7,
+      "block_id": "p7-b018",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "1999年12月31#",
+      "bbox": [
+        541.0,
+        1760.0,
+        808.0,
+        1791.0
+      ],
+      "confidence": 0.7245
+    },
+    {
+      "number_id": "p7-n006",
+      "page_no": 7,
+      "block_id": "p7-b018",
+      "raw": "31",
+      "number": 31.0,
+      "kind": "number",
+      "context": "1999年12月31#",
+      "bbox": [
+        541.0,
+        1760.0,
+        808.0,
+        1791.0
+      ],
+      "confidence": 0.7245
+    },
+    {
+      "number_id": "p7-n007",
+      "page_no": 7,
+      "block_id": "p7-b021",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "2021年12月10月",
+      "bbox": [
+        543.0,
+        1840.0,
+        795.0,
+        1871.0
+      ],
+      "confidence": 0.8242
+    },
+    {
+      "number_id": "p7-n008",
+      "page_no": 7,
+      "block_id": "p7-b021",
+      "raw": "10",
+      "number": 10.0,
+      "kind": "number",
+      "context": "2021年12月10月",
+      "bbox": [
+        543.0,
+        1840.0,
+        795.0,
+        1871.0
+      ],
+      "confidence": 0.8242
+    },
+    {
+      "number_id": "p8-n000",
+      "page_no": 8,
+      "block_id": "p8-b001",
+      "raw": "350181198506301768",
+      "number": 3.5018119850630176e+17,
+      "kind": "number",
+      "context": "350181198506301768",
+      "bbox": [
+        1224.0,
+        425.0,
+        1258.0,
+        665.0
+      ],
+      "confidence": 0.8955
+    },
+    {
+      "number_id": "p8-n001",
+      "page_no": 8,
+      "block_id": "p8-b002",
+      "raw": "1985",
+      "number": 1985.0,
+      "kind": "number",
+      "context": "1985-06-30",
+      "bbox": [
+        1102.0,
+        524.0,
+        1135.0,
+        663.0
+      ],
+      "confidence": 0.8988
+    },
+    {
+      "number_id": "p8-n002",
+      "page_no": 8,
+      "block_id": "p8-b002",
+      "raw": "-06",
+      "number": -6.0,
+      "kind": "number",
+      "context": "1985-06-30",
+      "bbox": [
+        1102.0,
+        524.0,
+        1135.0,
+        663.0
+      ],
+      "confidence": 0.8988
+    },
+    {
+      "number_id": "p8-n003",
+      "page_no": 8,
+      "block_id": "p8-b002",
+      "raw": "-30",
+      "number": -30.0,
+      "kind": "number",
+      "context": "1985-06-30",
+      "bbox": [
+        1102.0,
+        524.0,
+        1135.0,
+        663.0
+      ],
+      "confidence": 0.8988
+    },
+    {
+      "number_id": "p8-n004",
+      "page_no": 8,
+      "block_id": "p8-b011",
+      "raw": "110101560021",
+      "number": 110101560021.0,
+      "kind": "number",
+      "context": "110101560021",
+      "bbox": [
+        506.0,
+        1608.0,
+        661.0,
+        1639.0
+      ],
+      "confidence": 0.849
+    },
+    {
+      "number_id": "p8-n005",
+      "page_no": 8,
+      "block_id": "p8-b016",
+      "raw": "110101560021",
+      "number": 110101560021.0,
+      "kind": "number",
+      "context": "郑海茂110101560021",
+      "bbox": [
+        1069.0,
+        1731.0,
+        1359.0,
+        1761.0
+      ],
+      "confidence": 0.8147
+    },
+    {
+      "number_id": "p8-n006",
+      "page_no": 8,
+      "block_id": "p8-b018",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "2012年12月27日",
+      "bbox": [
+        513.0,
+        1757.0,
+        780.0,
+        1795.0
+      ],
+      "confidence": 0.752
+    },
+    {
+      "number_id": "p8-n007",
+      "page_no": 8,
+      "block_id": "p8-b018",
+      "raw": "27",
+      "number": 27.0,
+      "kind": "number",
+      "context": "2012年12月27日",
+      "bbox": [
+        513.0,
+        1757.0,
+        780.0,
+        1795.0
+      ],
+      "confidence": 0.752
+    }
+  ],
+  "full_text": "GrantThornton\n致同\n宁德时代新能源科技股份有限公司\n二〇二五年度\n致同会计师事\n内部控制审计报告\n骑缝专\n致同会计师事务所（特殊普通合伙）\n此码用于证明该审计报告是查由具有执业许可的会计师事务所出具，\n报告编码：京26SHXBL2L1\n\nGrantThornton\n致同会计师事务所（特殊普通合伙）\n致同\n中国北京朝阳区建国门外大街22号\n赛特广场5层邮编100004\n电话+861085665588\n传真+861085665120\nwww.grantthornton.cn\n内部控制审计报告\n致同审字（2026）第351A001325号\n宁德时代新能源科技股份有限公司全体股东：\n按照《企业内部控制审计指引》及中国注册会计师执业准则的相关要求，\n我们审计了宁德时代新能源科技股份有限公司（以下简称“宁德时代公司”）\n2025年12月31日的财务报告内部控制的有效性。\n一、企业对内部控制的责任\n按照《企业内部控制基本规范》、《企业内部控制应用指引》、《企业\n内部控制评价指引》的规定，建立健全和有效实施内部控制，并评价其有效\n性是宁德时代公司董事会的责任。\n二、注册会计师的责任\n我们的责任是在实施审计工作的基础上，对财务报告内部控制的有效性\n发表审计意见，并对注意到的非财务报告内部控制的重大缺陷进行披露。\n三、内部控制的固有局限性\n内部控制具有固有局限性，存在不能防止和发现错报的可能性。此外，\n由于情况的变化可能导致内部控制变得不恰当，或对控制政策和程序遵循的\n程度降低，根据内部控制审计结果推测未来内部控制的有效性具有一定风险。\n\nGrant Thornton\n致同\n四、财务报告内部控制审计意见\n我们认为，宁德时代公司于2025年12月31日按照《企业内部控制基本\n规范》和相关规定在所有重大方面保持了有效的财务报告内部控制。\n师事务所\n（特殊普\n中国\n注册会计师\n中国注册会计师\n殷雪芳\n350100010023\n中国\n中国注册会计师\n注册会计师\n郑海霞\n110101560021\n中国·北京\n二〇二六年三月九日\n\n复印无效\n扫描市场主体身份码\n了解史多登记、备案、\n许可、监管信息，体\n验更多应用服务。\n理局\n国家市场监督管理总局监制\n北京市朝阳区建国门外大街22号赛特广\n北京\n2025\n此件仅供业务报告使用，\n额5235万元\n月2011年12月\n场五层\n登记机关\n成立日期\n主要经营场所\n业执照\n本)(20-1)\n、清算事宜中的审计业务，出具有\n市场主体应当于每年1月1日至6月30日通过\n国家企业信息公示系统报送公示年度报告。\n合秋\n审计企业会计报表，出具审计报告；验证企业资本，出具验资\n：基本建设年度财务决算审计；代理记账；会计咨询、\n税务咨询、管理咨询、会计培训；法律、法规规定的其他业务。\n（市场主体依法自主选择经营项目，开展经营活动；依法须经\n批准的项目，经相关部门批准后依批准的内容开展经营活动；\n不得从事国家和本市产业政策禁止和限制类项目的经营活动。\n特殊\n师事\n合伙企业\n报告：办理企业合并、分立、\n特殊普\n李惠琦\n关报告；\nhttp://www.gsxt.gov.cn\n统一社会信用代码\n91110105592343655N\n执行事务合伙人\n经营范围\n国家企业信用信息公示系统网址：\n\n证书序号：0014469\n涂改、出\n北京市财政局会\n十一月十一\n中华人民共和国财政部制\n《会计师事务所执业证书》是证明持有人经财政\n部门依法审批，准予执行注册会计师法定业务的\n《会计师事务所执业证书》记载事项发生变动的\n会计师事务所终止或执业许可注销的，应当向财\n《会计师事务所执业证书》不得伪造、\n政部门交回《会计师事务所执业证书》\n发证机关\n应当向财政部门申请换发\n租、出借、转让。\n凭证。\n此件仅用于业务报告使用，复印无效\n普通合伙\n北京市朝阳区建国门外大街22号赛特广场5\n京财会许可[2011]0130号\n会计师事务所\n李惠琦\n特殊普通合伙\n11010156\n2011年12月13日\n执业\n致同\n首席合伙人：\n主任会计师\n经营场所：\n组织形式：\n执业证书编号：\n批准执业文号：\n批准执业日期：\n\nGrant Thornton\n致同\n授权书\n根据《财政部关于注册会计师在审计报告上签名盖章有关问题的通知》\n（财会[2001]1035号），现授权致同会计师事务所（特殊普通合伙）福州\n分所合伙人蔡志良、陈连锋、陈裕成、，林庆瑜、余丽娜、施旭锋、殷雪芳、\n郑海霞等八人签署本所出具的审计报告、验资报告、专项审核报告等法定业\n务报告及业务约定书。\n此授权有效期为：2026年1月1日至2026年12月31日。\n在授权终止日前，被授权人如果违反事务所的规定，事务所有权暂停或\n提前终止授权。\n所（特殊）\n致同会计师事务所（特殊普通合伙）\n首席合伙人、执行事务答伙人：\n李惠琦\n2026年1月1日\n\n致同会计师事务所（转殊警\n通合伙，福州分所\n1973-01-23\n殿雪芳\nDalc or birth\n中份证号码\nIdeniny cad No.\n年度检验登记\nAnmualRenewal Regustrrtion\n本证书装检验合格经续有效年\nTais certificate is valid for nnother ycar atier\nthis renew\n证书热号：\n350100010023\nNg.orCenificatd\n福建省注册会计师协会\n股置芳350100010023\nAnriaonInstitneokCrAs\n1999年12月31#\nDue ntssunce\n换发时机：\n2021年12月10月\n\n福州分所\n350181198506301768\n1985-06-30\n郑海霞\nIdentiry cand No.\nSex\n年度检验登记\nAnnual RenewalReptstralon\n本证书经验验合格维续有效年。\nThis cerificale is valid for another yeur afier\nthis renewal,\n110101560021\nNaf Cerifcare\n批准设研协会：\n福建省注册会计师协会\nAuthorizod lstintd ofCpas\n郑海茂110101560021\n发证日期：\n2012年12月27日\nDaofIssunnce",
+  "manifest_patch": {
+    "doc_id": "1225002238",
+    "company_code": "300750",
+    "doc_type": "announcement",
+    "source_file": "原始公告/1225002238.pdf",
+    "parse_status": "ocr_parsed",
+    "prior_parse_status": "metadata_only",
+    "ocr_required": true,
+    "ocr_engine": "RapidOCR",
+    "announcement_id": "1225002238",
+    "announce_date": "2026-03-10",
+    "title": "2025年度内部控制审计报告",
+    "gist": "宁德时代2025年度内部控制审计报告。",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-03-10/1225002238.PDF",
+    "sha256": "c5bbdde6f392db5d36f568f70afa368ef51b792d648483407d1d97ac0769b585",
+    "page_count": 8,
+    "ocr_confidence_mean": 0.8007,
+    "ocr_text_char_count": 2424,
+    "ocr_json_path": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\processed\\ocr\\300750_宁德时代\\ocr\\1225002238.json",
+    "ocr_txt_path": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\processed\\ocr\\300750_宁德时代\\docs\\1225002238.ocr.txt",
+    "ocr_group_count": 1,
+    "ocr_group_completed": 1
+  }
+}

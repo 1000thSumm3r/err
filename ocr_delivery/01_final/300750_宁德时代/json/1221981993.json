@@ -1,0 +1,6838 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-04T18:22:59+08:00",
+  "document": {
+    "doc_id": "1221981993",
+    "company_code": "300750",
+    "company_name": "宁德时代",
+    "doc_type": "announcement",
+    "source_file": "原始公告/1221981993.pdf",
+    "source_path": "D:\\微信\\xwechat_files\\wxid_qaahc80cehbz22_dbc5\\msg\\file\\2026-11\\data\\data\\300750_宁德时代\\原始公告\\1221981993.pdf",
+    "sha256": "37b6b07cb3b3716f11df1a99a5d6aca4b01b241f28af5a01805e82e72654240b",
+    "announcement_id": "1221981993",
+    "announce_date": "2024-12-11",
+    "title": "关于宁德时代新能源科技股份有限公司2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权的股票期权的法律意见书",
+    "gist": "宁德时代关于宁德时代新能源科技股份有限公司2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权的股票期权的法律意见书。",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-12-11/1221981993.PDF",
+    "page_count": 7,
+    "detected_as": "image_only"
+  },
+  "ocr": {
+    "engine": "RapidOCR",
+    "flavor": "rapidocr_1x",
+    "package": "rapidocr-onnxruntime",
+    "package_version": "1.2.3",
+    "runtime": "onnxruntime",
+    "runtime_version": "1.32.0",
+    "language": "chinese+english（PP-OCR 默认中英混合模型）",
+    "offline": true,
+    "providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "status": "ocr_parsed",
+    "elapsed_seconds": 203.235,
+    "group_elapsed_seconds": [
+      203.235
+    ],
+    "render_dpi": 200,
+    "max_pages_applied": 7,
+    "confidence_mean": 0.8642,
+    "confidence_min": 0.5007,
+    "confidence_max": 0.9599,
+    "block_count": 204,
+    "text_char_count": 4778,
+    "table_count": 13,
+    "amount_count": 0,
+    "numeric_count": 70,
+    "warnings": []
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 33.229,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8589,
+      "block_count": 44,
+      "text_char_count": 916,
+      "blocks": [
+        {
+          "block_id": "p1-b000",
+          "page_no": 1,
+          "bbox": [
+            879.0,
+            113.0,
+            932.0,
+            139.0
+          ],
+          "confidence": 0.6629,
+          "text": "上海",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b001",
+          "page_no": 1,
+          "bbox": [
+            1208.0,
+            114.0,
+            1317.0,
+            137.0
+          ],
+          "confidence": 0.8375,
+          "text": "SHANGHAI",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b002",
+          "page_no": 1,
+          "bbox": [
+            197.0,
+            103.0,
+            500.0,
+            216.0
+          ],
+          "confidence": 0.7502,
+          "text": "LLNKS",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b003",
+          "page_no": 1,
+          "bbox": [
+            881.0,
+            148.0,
+            1058.0,
+            171.0
+          ],
+          "confidence": 0.9079,
+          "text": "上海市银城中路68号",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b004",
+          "page_no": 1,
+          "bbox": [
+            1208.0,
+            148.0,
+            1360.0,
+            171.0
+          ],
+          "confidence": 0.7329,
+          "text": "19F,ONEUJIAZU",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b005",
+          "page_no": 1,
+          "bbox": [
+            878.0,
+            172.0,
+            1034.0,
+            198.0
+          ],
+          "confidence": 0.8669,
+          "text": "时代金融中心19楼",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b006",
+          "page_no": 1,
+          "bbox": [
+            1207.0,
+            173.0,
+            1449.0,
+            198.0
+          ],
+          "confidence": 0.9233,
+          "text": "68YinChengRoadMiddle",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b007",
+          "page_no": 1,
+          "bbox": [
+            309.0,
+            186.0,
+            490.0,
+            217.0
+          ],
+          "confidence": 0.8384,
+          "text": "/LawOffices",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b008",
+          "page_no": 1,
+          "bbox": [
+            879.0,
+            197.0,
+            992.0,
+            224.0
+          ],
+          "confidence": 0.8634,
+          "text": "邮编：200120",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b009",
+          "page_no": 1,
+          "bbox": [
+            1208.0,
+            201.0,
+            1451.0,
+            224.0
+          ],
+          "confidence": 0.8674,
+          "text": "Shanghai200120P.R.China",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b010",
+          "page_no": 1,
+          "bbox": [
+            882.0,
+            225.0,
+            1084.0,
+            245.0
+          ],
+          "confidence": 0.8911,
+          "text": "电话：+862131358666",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b011",
+          "page_no": 1,
+          "bbox": [
+            1207.0,
+            225.0,
+            1381.0,
+            248.0
+          ],
+          "confidence": 0.8749,
+          "text": "T: +862131358666",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b012",
+          "page_no": 1,
+          "bbox": [
+            203.0,
+            236.0,
+            487.0,
+            266.0
+          ],
+          "confidence": 0.8695,
+          "text": "通力律师事务所",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b013",
+          "page_no": 1,
+          "bbox": [
+            879.0,
+            249.0,
+            1085.0,
+            272.0
+          ],
+          "confidence": 0.8553,
+          "text": "传真：+862131358600",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b014",
+          "page_no": 1,
+          "bbox": [
+            1206.0,
+            251.0,
+            1379.0,
+            274.0
+          ],
+          "confidence": 0.8781,
+          "text": "F:+862131358600",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b015",
+          "page_no": 1,
+          "bbox": [
+            878.0,
+            280.0,
+            1093.0,
+            307.0
+          ],
+          "confidence": 0.8791,
+          "text": "master@llinkslaw.com",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b016",
+          "page_no": 1,
+          "bbox": [
+            1208.0,
+            282.0,
+            1384.0,
+            306.0
+          ],
+          "confidence": 0.8502,
+          "text": "www.linkslaw.com",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b017",
+          "page_no": 1,
+          "bbox": [
+            622.0,
+            439.0,
+            1029.0,
+            477.0
+          ],
+          "confidence": 0.8183,
+          "text": "上海市通力律师事务所",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b018",
+          "page_no": 1,
+          "bbox": [
+            476.0,
+            521.0,
+            1173.0,
+            557.0
+          ],
+          "confidence": 0.9072,
+          "text": "关于宁德时代新能源科技股份有限公司",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b019",
+          "page_no": 1,
+          "bbox": [
+            215.0,
+            601.0,
+            1430.0,
+            639.0
+          ],
+          "confidence": 0.9236,
+          "text": "2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b020",
+          "page_no": 1,
+          "bbox": [
+            601.0,
+            685.0,
+            1048.0,
+            718.0
+          ],
+          "confidence": 0.9032,
+          "text": "的股票期权的法律意见书",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b021",
+          "page_no": 1,
+          "bbox": [
+            201.0,
+            817.0,
+            733.0,
+            846.0
+          ],
+          "confidence": 0.9146,
+          "text": "致：宁德时代新能源科技股份有限公司",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b022",
+          "page_no": 1,
+          "bbox": [
+            194.0,
+            928.0,
+            310.0,
+            970.0
+          ],
+          "confidence": 0.6254,
+          "text": "敬启者：",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b023",
+          "page_no": 1,
+          "bbox": [
+            1565.0,
+            992.0,
+            1631.0,
+            1037.0
+          ],
+          "confidence": 0.6281,
+          "text": "LA",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b024",
+          "page_no": 1,
+          "bbox": [
+            263.0,
+            1051.0,
+            1446.0,
+            1083.0
+          ],
+          "confidence": 0.8896,
+          "text": "上海市通力律师事务所（以下简称“本所\")受宁德时代新能源科技股份有限公司（以下简",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b025",
+          "page_no": 1,
+          "bbox": [
+            1521.0,
+            1077.0,
+            1643.0,
+            1140.0
+          ],
+          "confidence": 0.8237,
+          "text": "上海市通力",
+          "reading_order": 25,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b026",
+          "page_no": 1,
+          "bbox": [
+            198.0,
+            1113.0,
+            1449.0,
+            1144.0
+          ],
+          "confidence": 0.8904,
+          "text": "称“宁德时代”或“公司\")委托，指派王利民律师、李琼律师（以下合称“本所律师\")作为公司特聘",
+          "reading_order": 26,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b027",
+          "page_no": 1,
+          "bbox": [
+            198.0,
+            1175.0,
+            1445.0,
+            1206.0
+          ],
+          "confidence": 0.902,
+          "text": "专项法律顾问，就公司2021年股票期权与限制性股票激励计划（以下简称“2021年激励计",
+          "reading_order": 27,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b028",
+          "page_no": 1,
+          "bbox": [
+            199.0,
+            1239.0,
+            1447.0,
+            1268.0
+          ],
+          "confidence": 0.8798,
+          "text": "划\"）注销部分已获授但尚未行权的股票期权（以下简称“本次注销\"）之事项，根据《中华人民共",
+          "reading_order": 28,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b029",
+          "page_no": 1,
+          "bbox": [
+            197.0,
+            1300.0,
+            1444.0,
+            1332.0
+          ],
+          "confidence": 0.9225,
+          "text": "和国公司法》、《中华人民共和国证券法》（以下简称“《证券法》”）、中国证券监督管理委员",
+          "reading_order": 29,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b030",
+          "page_no": 1,
+          "bbox": [
+            198.0,
+            1362.0,
+            1445.0,
+            1393.0
+          ],
+          "confidence": 0.936,
+          "text": "会发布的《上市公司股权激励管理办法》（以下简称《管理办法》”)等法律、行政法规和其",
+          "reading_order": 30,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b031",
+          "page_no": 1,
+          "bbox": [
+            198.0,
+            1425.0,
+            1445.0,
+            1456.0
+          ],
+          "confidence": 0.9026,
+          "text": "他规范性文件（以下合称“法律、法规和规范性文件\")以及公司《2021年股票期权与限制性股",
+          "reading_order": 31,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b032",
+          "page_no": 1,
+          "bbox": [
+            197.0,
+            1486.0,
+            1390.0,
+            1520.0
+          ],
+          "confidence": 0.89,
+          "text": "票激励计划(草案)》（以下简称《2021年激励计划》\")的有关规定出具本法律意见书。",
+          "reading_order": 32,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b033",
+          "page_no": 1,
+          "bbox": [
+            260.0,
+            1604.0,
+            1445.0,
+            1636.0
+          ],
+          "confidence": 0.9258,
+          "text": "本所及经办律师依据《证券法》《律师事务所从事证券法律业务管理办法》和《律师事",
+          "reading_order": 33,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b034",
+          "page_no": 1,
+          "bbox": [
+            198.0,
+            1667.0,
+            1444.0,
+            1698.0
+          ],
+          "confidence": 0.8795,
+          "text": "务所证券法律业务执业规则（试行)》等规定及本法律意见书出具日以前已经发生或者存在的",
+          "reading_order": 34,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b035",
+          "page_no": 1,
+          "bbox": [
+            195.0,
+            1728.0,
+            1446.0,
+            1762.0
+          ],
+          "confidence": 0.9032,
+          "text": "事实，严格履行了法定职责，遵循了勤勉尽责和诚实信用原则，进行了充分的核查验证，保",
+          "reading_order": 35,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b036",
+          "page_no": 1,
+          "bbox": [
+            198.0,
+            1792.0,
+            1444.0,
+            1823.0
+          ],
+          "confidence": 0.9203,
+          "text": "证本法律意见书所认定的事实真实、准确、完整，所发表的结论性意见合法、准确，不存在",
+          "reading_order": 36,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b037",
+          "page_no": 1,
+          "bbox": [
+            198.0,
+            1855.0,
+            1024.0,
+            1884.0
+          ],
+          "confidence": 0.9263,
+          "text": "虚假记载、误导性陈述或者重大遗漏，并承担相应法律责任。",
+          "reading_order": 37,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b038",
+          "page_no": 1,
+          "bbox": [
+            198.0,
+            2131.0,
+            459.0,
+            2154.0
+          ],
+          "confidence": 0.9286,
+          "text": "21SH3110037/LS/jwj/cm/D8",
+          "reading_order": 38,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b039",
+          "page_no": 1,
+          "bbox": [
+            196.0,
+            2204.0,
+            349.0,
+            2224.0
+          ],
+          "confidence": 0.8609,
+          "text": "上海SHANGHAI",
+          "reading_order": 39,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b040",
+          "page_no": 1,
+          "bbox": [
+            475.0,
+            2202.0,
+            603.0,
+            2225.0
+          ],
+          "confidence": 0.7773,
+          "text": "北京 BEIJING",
+          "reading_order": 40,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b041",
+          "page_no": 1,
+          "bbox": [
+            729.0,
+            2201.0,
+            884.0,
+            2226.0
+          ],
+          "confidence": 0.8249,
+          "text": "深圳 SHENZHEN",
+          "reading_order": 41,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b042",
+          "page_no": 1,
+          "bbox": [
+            1011.0,
+            2203.0,
+            1187.0,
+            2226.0
+          ],
+          "confidence": 0.8673,
+          "text": "香港HONG KONG",
+          "reading_order": 42,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b043",
+          "page_no": 1,
+          "bbox": [
+            1315.0,
+            2203.0,
+            1449.0,
+            2227.0
+          ],
+          "confidence": 0.8693,
+          "text": "伦敦LONDON",
+          "reading_order": 43,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p1-t00",
+          "page_no": 1,
+          "bbox": [
+            197.0,
+            103.0,
+            1451.0,
+            307.0
+          ],
+          "n_rows": 7,
+          "n_cols": 3,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p1-b000",
+                "col_index": 0,
+                "text": "上海",
+                "confidence": 0.6629,
+                "bbox": [
+                  879.0,
+                  113.0,
+                  932.0,
+                  139.0
+                ]
+              },
+              {
+                "block_id": "p1-b001",
+                "col_index": 1,
+                "text": "SHANGHAI",
+                "confidence": 0.8375,
+                "bbox": [
+                  1208.0,
+                  114.0,
+                  1317.0,
+                  137.0
+                ]
+              },
+              null
+            ],
+            [
+              {
+                "block_id": "p1-b002",
+                "col_index": 0,
+                "text": "LLNKS",
+                "confidence": 0.7502,
+                "bbox": [
+                  197.0,
+                  103.0,
+                  500.0,
+                  216.0
+                ]
+              },
+              {
+                "block_id": "p1-b003",
+                "col_index": 1,
+                "text": "上海市银城中路68号",
+                "confidence": 0.9079,
+                "bbox": [
+                  881.0,
+                  148.0,
+                  1058.0,
+                  171.0
+                ]
+              },
+              {
+                "block_id": "p1-b004",
+                "col_index": 2,
+                "text": "19F,ONEUJIAZU",
+                "confidence": 0.7329,
+                "bbox": [
+                  1208.0,
+                  148.0,
+                  1360.0,
+                  171.0
+                ]
+              }
+            ],
+            [
+              {
+                "block_id": "p1-b005",
+                "col_index": 0,
+                "text": "时代金融中心19楼",
+                "confidence": 0.8669,
+                "bbox": [
+                  878.0,
+                  172.0,
+                  1034.0,
+                  198.0
+                ]
+              },
+              {
+                "block_id": "p1-b006",
+                "col_index": 1,
+                "text": "68YinChengRoadMiddle",
+                "confidence": 0.9233,
+                "bbox": [
+                  1207.0,
+                  173.0,
+                  1449.0,
+                  198.0
+                ]
+              },
+              null
+            ],
+            [
+              {
+                "block_id": "p1-b007",
+                "col_index": 0,
+                "text": "/LawOffices",
+                "confidence": 0.8384,
+                "bbox": [
+                  309.0,
+                  186.0,
+                  490.0,
+                  217.0
+                ]
+              },
+              {
+                "block_id": "p1-b008",
+                "col_index": 1,
+                "text": "邮编：200120",
+                "confidence": 0.8634,
+                "bbox": [
+                  879.0,
+                  197.0,
+                  992.0,
+                  224.0
+                ]
+              },
+              {
+                "block_id": "p1-b009",
+                "col_index": 2,
+                "text": "Shanghai200120P.R.China",
+                "confidence": 0.8674,
+                "bbox": [
+                  1208.0,
+                  201.0,
+                  1451.0,
+                  224.0
+                ]
+              }
+            ],
+            [
+              {
+                "block_id": "p1-b010",
+                "col_index": 0,
+                "text": "电话：+862131358666",
+                "confidence": 0.8911,
+                "bbox": [
+                  882.0,
+                  225.0,
+                  1084.0,
+                  245.0
+                ]
+              },
+              {
+                "block_id": "p1-b011",
+                "col_index": 1,
+                "text": "T: +862131358666",
+                "confidence": 0.8749,
+                "bbox": [
+                  1207.0,
+                  225.0,
+                  1381.0,
+                  248.0
+                ]
+              },
+              null
+            ],
+            [
+              {
+                "block_id": "p1-b012",
+                "col_index": 0,
+                "text": "通力律师事务所",
+                "confidence": 0.8695,
+                "bbox": [
+                  203.0,
+                  236.0,
+                  487.0,
+                  266.0
+                ]
+              },
+              {
+                "block_id": "p1-b013",
+                "col_index": 1,
+                "text": "传真：+862131358600",
+                "confidence": 0.8553,
+                "bbox": [
+                  879.0,
+                  249.0,
+                  1085.0,
+                  272.0
+                ]
+              },
+              {
+                "block_id": "p1-b014",
+                "col_index": 2,
+                "text": "F:+862131358600",
+                "confidence": 0.8781,
+                "bbox": [
+                  1206.0,
+                  251.0,
+                  1379.0,
+                  274.0
+                ]
+              }
+            ],
+            [
+              {
+                "block_id": "p1-b015",
+                "col_index": 0,
+                "text": "master@llinkslaw.com",
+                "confidence": 0.8791,
+                "bbox": [
+                  878.0,
+                  280.0,
+                  1093.0,
+                  307.0
+                ]
+              },
+              {
+                "block_id": "p1-b016",
+                "col_index": 1,
+                "text": "www.linkslaw.com",
+                "confidence": 0.8502,
+                "bbox": [
+                  1208.0,
+                  282.0,
+                  1384.0,
+                  306.0
+                ]
+              },
+              null
+            ]
+          ]
+        },
+        {
+          "table_id": "p1-t01",
+          "page_no": 1,
+          "bbox": [
+            196.0,
+            2201.0,
+            1449.0,
+            2227.0
+          ],
+          "n_rows": 1,
+          "n_cols": 5,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p1-b039",
+                "col_index": 0,
+                "text": "上海SHANGHAI",
+                "confidence": 0.8609,
+                "bbox": [
+                  196.0,
+                  2204.0,
+                  349.0,
+                  2224.0
+                ]
+              },
+              {
+                "block_id": "p1-b040",
+                "col_index": 1,
+                "text": "北京 BEIJING",
+                "confidence": 0.7773,
+                "bbox": [
+                  475.0,
+                  2202.0,
+                  603.0,
+                  2225.0
+                ]
+              },
+              {
+                "block_id": "p1-b041",
+                "col_index": 2,
+                "text": "深圳 SHENZHEN",
+                "confidence": 0.8249,
+                "bbox": [
+                  729.0,
+                  2201.0,
+                  884.0,
+                  2226.0
+                ]
+              },
+              {
+                "block_id": "p1-b042",
+                "col_index": 3,
+                "text": "香港HONG KONG",
+                "confidence": 0.8673,
+                "bbox": [
+                  1011.0,
+                  2203.0,
+                  1187.0,
+                  2226.0
+                ]
+              },
+              {
+                "block_id": "p1-b043",
+                "col_index": 4,
+                "text": "伦敦LONDON",
+                "confidence": 0.8693,
+                "bbox": [
+                  1315.0,
+                  2203.0,
+                  1449.0,
+                  2227.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p1-n000",
+          "page_no": 1,
+          "block_id": "p1-b003",
+          "raw": "68",
+          "number": 68.0,
+          "kind": "number",
+          "context": "上海市银城中路68号",
+          "bbox": [
+            881.0,
+            148.0,
+            1058.0,
+            171.0
+          ],
+          "confidence": 0.9079
+        },
+        {
+          "number_id": "p1-n001",
+          "page_no": 1,
+          "block_id": "p1-b004",
+          "raw": "19",
+          "number": 19.0,
+          "kind": "number",
+          "context": "19F,ONEUJIAZ",
+          "bbox": [
+            1208.0,
+            148.0,
+            1360.0,
+            171.0
+          ],
+          "confidence": 0.7329
+        },
+        {
+          "number_id": "p1-n002",
+          "page_no": 1,
+          "block_id": "p1-b005",
+          "raw": "19",
+          "number": 19.0,
+          "kind": "number",
+          "context": "时代金融中心19楼",
+          "bbox": [
+            878.0,
+            172.0,
+            1034.0,
+            198.0
+          ],
+          "confidence": 0.8669
+        },
+        {
+          "number_id": "p1-n003",
+          "page_no": 1,
+          "block_id": "p1-b006",
+          "raw": "68",
+          "number": 68.0,
+          "kind": "number",
+          "context": "68YinChengRo",
+          "bbox": [
+            1207.0,
+            173.0,
+            1449.0,
+            198.0
+          ],
+          "confidence": 0.9233
+        },
+        {
+          "number_id": "p1-n004",
+          "page_no": 1,
+          "block_id": "p1-b008",
+          "raw": "200120",
+          "number": 200120.0,
+          "kind": "number",
+          "context": "邮编：200120",
+          "bbox": [
+            879.0,
+            197.0,
+            992.0,
+            224.0
+          ],
+          "confidence": 0.8634
+        },
+        {
+          "number_id": "p1-n005",
+          "page_no": 1,
+          "block_id": "p1-b009",
+          "raw": "200120",
+          "number": 200120.0,
+          "kind": "number",
+          "context": "Shanghai200120P.R.China",
+          "bbox": [
+            1208.0,
+            201.0,
+            1451.0,
+            224.0
+          ],
+          "confidence": 0.8674
+        },
+        {
+          "number_id": "p1-n006",
+          "page_no": 1,
+          "block_id": "p1-b010",
+          "raw": "862131358666",
+          "number": 862131358666.0,
+          "kind": "number",
+          "context": "电话：+862131358666",
+          "bbox": [
+            882.0,
+            225.0,
+            1084.0,
+            245.0
+          ],
+          "confidence": 0.8911
+        },
+        {
+          "number_id": "p1-n007",
+          "page_no": 1,
+          "block_id": "p1-b011",
+          "raw": "862131358666",
+          "number": 862131358666.0,
+          "kind": "number",
+          "context": "T: +862131358666",
+          "bbox": [
+            1207.0,
+            225.0,
+            1381.0,
+            248.0
+          ],
+          "confidence": 0.8749
+        },
+        {
+          "number_id": "p1-n008",
+          "page_no": 1,
+          "block_id": "p1-b013",
+          "raw": "862131358600",
+          "number": 862131358600.0,
+          "kind": "number",
+          "context": "传真：+862131358600",
+          "bbox": [
+            879.0,
+            249.0,
+            1085.0,
+            272.0
+          ],
+          "confidence": 0.8553
+        },
+        {
+          "number_id": "p1-n009",
+          "page_no": 1,
+          "block_id": "p1-b014",
+          "raw": "862131358600",
+          "number": 862131358600.0,
+          "kind": "number",
+          "context": "F:+862131358600",
+          "bbox": [
+            1206.0,
+            251.0,
+            1379.0,
+            274.0
+          ],
+          "confidence": 0.8781
+        },
+        {
+          "number_id": "p1-n010",
+          "page_no": 1,
+          "block_id": "p1-b038",
+          "raw": "21",
+          "number": 21.0,
+          "kind": "number",
+          "context": "21SH3110037/",
+          "bbox": [
+            198.0,
+            2131.0,
+            459.0,
+            2154.0
+          ],
+          "confidence": 0.9286
+        },
+        {
+          "number_id": "p1-n011",
+          "page_no": 1,
+          "block_id": "p1-b038",
+          "raw": "3110037",
+          "number": 3110037.0,
+          "kind": "number",
+          "context": "21SH3110037/LS/jwj/cm",
+          "bbox": [
+            198.0,
+            2131.0,
+            459.0,
+            2154.0
+          ],
+          "confidence": 0.9286
+        },
+        {
+          "number_id": "p1-n012",
+          "page_no": 1,
+          "block_id": "p1-b038",
+          "raw": "8",
+          "number": 8.0,
+          "kind": "number",
+          "context": "S/jwj/cm/D8",
+          "bbox": [
+            198.0,
+            2131.0,
+            459.0,
+            2154.0
+          ],
+          "confidence": 0.9286
+        }
+      ],
+      "page_text": "上海\nSHANGHAI\nLLNKS\n上海市银城中路68号\n19F,ONEUJIAZU\n时代金融中心19楼\n68YinChengRoadMiddle\n/LawOffices\n邮编：200120\nShanghai200120P.R.China\n电话：+862131358666\nT: +862131358666\n通力律师事务所\n传真：+862131358600\nF:+862131358600\nmaster@llinkslaw.com\nwww.linkslaw.com\n上海市通力律师事务所\n关于宁德时代新能源科技股份有限公司\n2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权\n的股票期权的法律意见书\n致：宁德时代新能源科技股份有限公司\n敬启者：\nLA\n上海市通力律师事务所（以下简称“本所\")受宁德时代新能源科技股份有限公司（以下简\n上海市通力\n称“宁德时代”或“公司\")委托，指派王利民律师、李琼律师（以下合称“本所律师\")作为公司特聘\n专项法律顾问，就公司2021年股票期权与限制性股票激励计划（以下简称“2021年激励计\n划\"）注销部分已获授但尚未行权的股票期权（以下简称“本次注销\"）之事项，根据《中华人民共\n和国公司法》、《中华人民共和国证券法》（以下简称“《证券法》”）、中国证券监督管理委员\n会发布的《上市公司股权激励管理办法》（以下简称《管理办法》”)等法律、行政法规和其\n他规范性文件（以下合称“法律、法规和规范性文件\")以及公司《2021年股票期权与限制性股\n票激励计划(草案)》（以下简称《2021年激励计划》\")的有关规定出具本法律意见书。\n本所及经办律师依据《证券法》《律师事务所从事证券法律业务管理办法》和《律师事\n务所证券法律业务执业规则（试行)》等规定及本法律意见书出具日以前已经发生或者存在的\n事实，严格履行了法定职责，遵循了勤勉尽责和诚实信用原则，进行了充分的核查验证，保\n证本法律意见书所认定的事实真实、准确、完整，所发表的结论性意见合法、准确，不存在\n虚假记载、误导性陈述或者重大遗漏，并承担相应法律责任。\n21SH3110037/LS/jwj/cm/D8\n上海SHANGHAI\n北京 BEIJING\n深圳 SHENZHEN\n香港HONG KONG\n伦敦LONDON"
+    },
+    {
+      "page_no": 2,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 32.51,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8517,
+      "block_count": 29,
+      "text_char_count": 715,
+      "blocks": [
+        {
+          "block_id": "p2-b000",
+          "page_no": 2,
+          "bbox": [
+            195.0,
+            104.0,
+            401.0,
+            187.0
+          ],
+          "confidence": 0.7423,
+          "text": "LLNKS",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b001",
+          "page_no": 2,
+          "bbox": [
+            271.0,
+            166.0,
+            395.0,
+            189.0
+          ],
+          "confidence": 0.8308,
+          "text": "MLawOffices",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b002",
+          "page_no": 2,
+          "bbox": [
+            197.0,
+            198.0,
+            396.0,
+            224.0
+          ],
+          "confidence": 0.8703,
+          "text": "通力律师事务所",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b003",
+          "page_no": 2,
+          "bbox": [
+            262.0,
+            335.0,
+            1447.0,
+            367.0
+          ],
+          "confidence": 0.8996,
+          "text": "本所在出具本法律意见书之前已得到公司如下保证：（1)其已向本所提供了出具本法律",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b004",
+          "page_no": 2,
+          "bbox": [
+            198.0,
+            397.0,
+            1448.0,
+            429.0
+          ],
+          "confidence": 0.9258,
+          "text": "意见书所需全部原始书面材料或副本材料或口头陈述，且全部文件、资料或口头陈述均真",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b005",
+          "page_no": 2,
+          "bbox": [
+            197.0,
+            460.0,
+            1448.0,
+            492.0
+          ],
+          "confidence": 0.9217,
+          "text": "实、完整、准确；（2)其已向本所提供或披露了出具本法律意见书所需全部有关事实，且全部",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b006",
+          "page_no": 2,
+          "bbox": [
+            198.0,
+            522.0,
+            1446.0,
+            554.0
+          ],
+          "confidence": 0.9038,
+          "text": "事实是真实、准确、完整的；（3)其向本所提交的各项文件、资料中的签字与印章真实无误，公",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b007",
+          "page_no": 2,
+          "bbox": [
+            199.0,
+            583.0,
+            1447.0,
+            615.0
+          ],
+          "confidence": 0.9282,
+          "text": "司有关人员在本所律师调查、验证过程中所作的陈述真实有效，所提供有关文件、资料的复",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b008",
+          "page_no": 2,
+          "bbox": [
+            199.0,
+            646.0,
+            1443.0,
+            678.0
+          ],
+          "confidence": 0.926,
+          "text": "印件与原件相符；（4)其向本所提交的各项文件、资料的签署人均具有完全的民事行为能力",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b009",
+          "page_no": 2,
+          "bbox": [
+            198.0,
+            710.0,
+            780.0,
+            739.0
+          ],
+          "confidence": 0.9176,
+          "text": "并且其签署行为已获得恰当、有效的授权。",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b010",
+          "page_no": 2,
+          "bbox": [
+            260.0,
+            826.0,
+            803.0,
+            857.0
+          ],
+          "confidence": 0.9014,
+          "text": "在出具本法律意见书时，本所假设公司：",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b011",
+          "page_no": 2,
+          "bbox": [
+            259.0,
+            947.0,
+            346.0,
+            975.0
+          ],
+          "confidence": 0.691,
+          "text": "1.月",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b012",
+          "page_no": 2,
+          "bbox": [
+            331.0,
+            946.0,
+            1443.0,
+            974.0
+          ],
+          "confidence": 0.8978,
+          "text": "所有提交予本所的文件中的所有签署、盖章及印章都是真实的，所有作为正本提",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b013",
+          "page_no": 2,
+          "bbox": [
+            333.0,
+            1006.0,
+            913.0,
+            1038.0
+          ],
+          "confidence": 0.9104,
+          "text": "交给本所的文件都是真实、准确、完整的；",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b014",
+          "page_no": 2,
+          "bbox": [
+            255.0,
+            1122.0,
+            292.0,
+            1157.0
+          ],
+          "confidence": 0.5007,
+          "text": "2.",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b015",
+          "page_no": 2,
+          "bbox": [
+            333.0,
+            1123.0,
+            1262.0,
+            1156.0
+          ],
+          "confidence": 0.8899,
+          "text": "所有提交予本所的文件中所述的全部事实都是真实、准确、完整的；",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b016",
+          "page_no": 2,
+          "bbox": [
+            254.0,
+            1239.0,
+            292.0,
+            1273.0
+          ],
+          "confidence": 0.5695,
+          "text": "3.",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b017",
+          "page_no": 2,
+          "bbox": [
+            332.0,
+            1242.0,
+            1445.0,
+            1270.0
+          ],
+          "confidence": 0.9377,
+          "text": "各项提交予本所的文件的签署人均具有完全民事行为能力，并且其签署行为已获",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b018",
+          "page_no": 2,
+          "bbox": [
+            333.0,
+            1304.0,
+            624.0,
+            1331.0
+          ],
+          "confidence": 0.8742,
+          "text": "得恰当、有效的授权：",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b019",
+          "page_no": 2,
+          "bbox": [
+            255.0,
+            1420.0,
+            339.0,
+            1452.0
+          ],
+          "confidence": 0.5524,
+          "text": "4.",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b020",
+          "page_no": 2,
+          "bbox": [
+            331.0,
+            1422.0,
+            1441.0,
+            1450.0
+          ],
+          "confidence": 0.9309,
+          "text": "所有提交给本所的复印件是同原件一致的，并且这些文件的原件均是真实、准确、",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b021",
+          "page_no": 2,
+          "bbox": [
+            329.0,
+            1480.0,
+            443.0,
+            1514.0
+          ],
+          "confidence": 0.7743,
+          "text": "完整的。",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b022",
+          "page_no": 2,
+          "bbox": [
+            259.0,
+            1601.0,
+            1443.0,
+            1632.0
+          ],
+          "confidence": 0.9247,
+          "text": "本所律师依据本法律意见书出具日前公布且有效的法律、法规和规范性文件的规定及",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b023",
+          "page_no": 2,
+          "bbox": [
+            195.0,
+            1663.0,
+            1443.0,
+            1695.0
+          ],
+          "confidence": 0.9076,
+          "text": "对有关法律、法规和规范性文件的理解，并基于对本法律意见书出具日前已经发生或存在的",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b024",
+          "page_no": 2,
+          "bbox": [
+            194.0,
+            1788.0,
+            1444.0,
+            1819.0
+          ],
+          "confidence": 0.95,
+          "text": "律意见，并不对有关会计、审计等专业事项发表评论。在本法律意见书中提及的第三方出具",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b025",
+          "page_no": 2,
+          "bbox": [
+            195.0,
+            1850.0,
+            1444.0,
+            1881.0
+          ],
+          "confidence": 0.9413,
+          "text": "的有关报告内容时，仅为对有关报告的引述，并不表明本所律师对该等内容的真实性、准确",
+          "reading_order": 25,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b026",
+          "page_no": 2,
+          "bbox": [
+            195.0,
+            1913.0,
+            651.0,
+            1942.0
+          ],
+          "confidence": 0.8696,
+          "text": "性、合法性做出任何判断或保证。",
+          "reading_order": 26,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b027",
+          "page_no": 2,
+          "bbox": [
+            258.0,
+            2030.0,
+            1442.0,
+            2062.0
+          ],
+          "confidence": 0.9498,
+          "text": "本法律意见书仅供宁德时代本次注销之目的使用，未经本所书面同意不得用作其他目",
+          "reading_order": 27,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b028",
+          "page_no": 2,
+          "bbox": [
+            194.0,
+            2203.0,
+            459.0,
+            2226.0
+          ],
+          "confidence": 0.8611,
+          "text": "21SH3110037/LS/jwj/cm/D8",
+          "reading_order": 28,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p2-t00",
+          "page_no": 2,
+          "bbox": [
+            259.0,
+            946.0,
+            1443.0,
+            975.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p2-b011",
+                "col_index": 0,
+                "text": "1.月",
+                "confidence": 0.691,
+                "bbox": [
+                  259.0,
+                  947.0,
+                  346.0,
+                  975.0
+                ]
+              },
+              {
+                "block_id": "p2-b012",
+                "col_index": 1,
+                "text": "所有提交予本所的文件中的所有签署、盖章及印章都是真实的，所有作为正本提",
+                "confidence": 0.8978,
+                "bbox": [
+                  331.0,
+                  946.0,
+                  1443.0,
+                  974.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p2-t01",
+          "page_no": 2,
+          "bbox": [
+            255.0,
+            1122.0,
+            1262.0,
+            1157.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p2-b014",
+                "col_index": 0,
+                "text": "2.",
+                "confidence": 0.5007,
+                "bbox": [
+                  255.0,
+                  1122.0,
+                  292.0,
+                  1157.0
+                ]
+              },
+              {
+                "block_id": "p2-b015",
+                "col_index": 1,
+                "text": "所有提交予本所的文件中所述的全部事实都是真实、准确、完整的；",
+                "confidence": 0.8899,
+                "bbox": [
+                  333.0,
+                  1123.0,
+                  1262.0,
+                  1156.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p2-t02",
+          "page_no": 2,
+          "bbox": [
+            254.0,
+            1239.0,
+            1445.0,
+            1273.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p2-b016",
+                "col_index": 0,
+                "text": "3.",
+                "confidence": 0.5695,
+                "bbox": [
+                  254.0,
+                  1239.0,
+                  292.0,
+                  1273.0
+                ]
+              },
+              {
+                "block_id": "p2-b017",
+                "col_index": 1,
+                "text": "各项提交予本所的文件的签署人均具有完全民事行为能力，并且其签署行为已获",
+                "confidence": 0.9377,
+                "bbox": [
+                  332.0,
+                  1242.0,
+                  1445.0,
+                  1270.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p2-t03",
+          "page_no": 2,
+          "bbox": [
+            255.0,
+            1420.0,
+            1441.0,
+            1452.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p2-b019",
+                "col_index": 0,
+                "text": "4.",
+                "confidence": 0.5524,
+                "bbox": [
+                  255.0,
+                  1420.0,
+                  339.0,
+                  1452.0
+                ]
+              },
+              {
+                "block_id": "p2-b020",
+                "col_index": 1,
+                "text": "所有提交给本所的复印件是同原件一致的，并且这些文件的原件均是真实、准确、",
+                "confidence": 0.9309,
+                "bbox": [
+                  331.0,
+                  1422.0,
+                  1441.0,
+                  1450.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p2-n000",
+          "page_no": 2,
+          "block_id": "p2-b003",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "得到公司如下保证：（1)其已向本所提供了出",
+          "bbox": [
+            262.0,
+            335.0,
+            1447.0,
+            367.0
+          ],
+          "confidence": 0.8996
+        },
+        {
+          "number_id": "p2-n001",
+          "page_no": 2,
+          "block_id": "p2-b005",
+          "raw": "2",
+          "number": 2.0,
+          "kind": "number",
+          "context": "实、完整、准确；（2)其已向本所提供或披",
+          "bbox": [
+            197.0,
+            460.0,
+            1448.0,
+            492.0
+          ],
+          "confidence": 0.9217
+        },
+        {
+          "number_id": "p2-n002",
+          "page_no": 2,
+          "block_id": "p2-b006",
+          "raw": "3",
+          "number": 3.0,
+          "kind": "number",
+          "context": "实、准确、完整的；（3)其向本所提交的各项",
+          "bbox": [
+            198.0,
+            522.0,
+            1446.0,
+            554.0
+          ],
+          "confidence": 0.9038
+        },
+        {
+          "number_id": "p2-n003",
+          "page_no": 2,
+          "block_id": "p2-b008",
+          "raw": "4",
+          "number": 4.0,
+          "kind": "number",
+          "context": "印件与原件相符；（4)其向本所提交的各项",
+          "bbox": [
+            199.0,
+            646.0,
+            1443.0,
+            678.0
+          ],
+          "confidence": 0.926
+        },
+        {
+          "number_id": "p2-n004",
+          "page_no": 2,
+          "block_id": "p2-b011",
+          "raw": "1.",
+          "number": 1.0,
+          "kind": "number",
+          "context": "1.月",
+          "bbox": [
+            259.0,
+            947.0,
+            346.0,
+            975.0
+          ],
+          "confidence": 0.691
+        },
+        {
+          "number_id": "p2-n005",
+          "page_no": 2,
+          "block_id": "p2-b014",
+          "raw": "2.",
+          "number": 2.0,
+          "kind": "number",
+          "context": "2.",
+          "bbox": [
+            255.0,
+            1122.0,
+            292.0,
+            1157.0
+          ],
+          "confidence": 0.5007
+        },
+        {
+          "number_id": "p2-n006",
+          "page_no": 2,
+          "block_id": "p2-b016",
+          "raw": "3.",
+          "number": 3.0,
+          "kind": "number",
+          "context": "3.",
+          "bbox": [
+            254.0,
+            1239.0,
+            292.0,
+            1273.0
+          ],
+          "confidence": 0.5695
+        },
+        {
+          "number_id": "p2-n007",
+          "page_no": 2,
+          "block_id": "p2-b019",
+          "raw": "4.",
+          "number": 4.0,
+          "kind": "number",
+          "context": "4.",
+          "bbox": [
+            255.0,
+            1420.0,
+            339.0,
+            1452.0
+          ],
+          "confidence": 0.5524
+        },
+        {
+          "number_id": "p2-n008",
+          "page_no": 2,
+          "block_id": "p2-b028",
+          "raw": "21",
+          "number": 21.0,
+          "kind": "number",
+          "context": "21SH3110037/",
+          "bbox": [
+            194.0,
+            2203.0,
+            459.0,
+            2226.0
+          ],
+          "confidence": 0.8611
+        },
+        {
+          "number_id": "p2-n009",
+          "page_no": 2,
+          "block_id": "p2-b028",
+          "raw": "3110037",
+          "number": 3110037.0,
+          "kind": "number",
+          "context": "21SH3110037/LS/jwj/cm",
+          "bbox": [
+            194.0,
+            2203.0,
+            459.0,
+            2226.0
+          ],
+          "confidence": 0.8611
+        },
+        {
+          "number_id": "p2-n010",
+          "page_no": 2,
+          "block_id": "p2-b028",
+          "raw": "8",
+          "number": 8.0,
+          "kind": "number",
+          "context": "S/jwj/cm/D8",
+          "bbox": [
+            194.0,
+            2203.0,
+            459.0,
+            2226.0
+          ],
+          "confidence": 0.8611
+        }
+      ],
+      "page_text": "LLNKS\nMLawOffices\n通力律师事务所\n本所在出具本法律意见书之前已得到公司如下保证：（1)其已向本所提供了出具本法律\n意见书所需全部原始书面材料或副本材料或口头陈述，且全部文件、资料或口头陈述均真\n实、完整、准确；（2)其已向本所提供或披露了出具本法律意见书所需全部有关事实，且全部\n事实是真实、准确、完整的；（3)其向本所提交的各项文件、资料中的签字与印章真实无误，公\n司有关人员在本所律师调查、验证过程中所作的陈述真实有效，所提供有关文件、资料的复\n印件与原件相符；（4)其向本所提交的各项文件、资料的签署人均具有完全的民事行为能力\n并且其签署行为已获得恰当、有效的授权。\n在出具本法律意见书时，本所假设公司：\n1.月\n所有提交予本所的文件中的所有签署、盖章及印章都是真实的，所有作为正本提\n交给本所的文件都是真实、准确、完整的；\n2.\n所有提交予本所的文件中所述的全部事实都是真实、准确、完整的；\n3.\n各项提交予本所的文件的签署人均具有完全民事行为能力，并且其签署行为已获\n得恰当、有效的授权：\n4.\n所有提交给本所的复印件是同原件一致的，并且这些文件的原件均是真实、准确、\n完整的。\n本所律师依据本法律意见书出具日前公布且有效的法律、法规和规范性文件的规定及\n对有关法律、法规和规范性文件的理解，并基于对本法律意见书出具日前已经发生或存在的\n律意见，并不对有关会计、审计等专业事项发表评论。在本法律意见书中提及的第三方出具\n的有关报告内容时，仅为对有关报告的引述，并不表明本所律师对该等内容的真实性、准确\n性、合法性做出任何判断或保证。\n本法律意见书仅供宁德时代本次注销之目的使用，未经本所书面同意不得用作其他目\n21SH3110037/LS/jwj/cm/D8"
+    },
+    {
+      "page_no": 3,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 33.325,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8653,
+      "block_count": 31,
+      "text_char_count": 808,
+      "blocks": [
+        {
+          "block_id": "p3-b000",
+          "page_no": 3,
+          "bbox": [
+            195.0,
+            109.0,
+            397.0,
+            182.0
+          ],
+          "confidence": 0.7465,
+          "text": "LLINKS",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b001",
+          "page_no": 3,
+          "bbox": [
+            267.0,
+            164.0,
+            394.0,
+            187.0
+          ],
+          "confidence": 0.7618,
+          "text": "MLawoffices",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b002",
+          "page_no": 3,
+          "bbox": [
+            197.0,
+            197.0,
+            393.0,
+            223.0
+          ],
+          "confidence": 0.8703,
+          "text": "通力律师事务所",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b003",
+          "page_no": 3,
+          "bbox": [
+            199.0,
+            280.0,
+            1444.0,
+            313.0
+          ],
+          "confidence": 0.9192,
+          "text": "的。本所律师同意将本法律意见书作为公司本次注销的组成部分或公开披露，并对本法律意",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b004",
+          "page_no": 3,
+          "bbox": [
+            201.0,
+            346.0,
+            523.0,
+            373.0
+          ],
+          "confidence": 0.8433,
+          "text": "见书内容依法承担责任。",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b005",
+          "page_no": 3,
+          "bbox": [
+            260.0,
+            461.0,
+            1442.0,
+            493.0
+          ],
+          "confidence": 0.9257,
+          "text": "基于以上所述，按照律师行业公认的业务标准、道德规范和勤勉尽责精神，本所律师出",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b006",
+          "page_no": 3,
+          "bbox": [
+            197.0,
+            523.0,
+            429.0,
+            555.0
+          ],
+          "confidence": 0.7854,
+          "text": "具法律意见如下：",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b007",
+          "page_no": 3,
+          "bbox": [
+            196.0,
+            639.0,
+            654.0,
+            674.0
+          ],
+          "confidence": 0.8709,
+          "text": "一。关于本次注销的批准和授权",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b008",
+          "page_no": 3,
+          "bbox": [
+            269.0,
+            758.0,
+            337.0,
+            795.0
+          ],
+          "confidence": 0.6432,
+          "text": "(一)",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b009",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            758.0,
+            1443.0,
+            790.0
+          ],
+          "confidence": 0.9263,
+          "text": "2021年10月26日，公司召开第二届董事会第三十六次会议，审议通过了《关",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b010",
+          "page_no": 3,
+          "bbox": [
+            373.0,
+            821.0,
+            1442.0,
+            852.0
+          ],
+          "confidence": 0.9125,
+          "text": "于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b011",
+          "page_no": 3,
+          "bbox": [
+            373.0,
+            883.0,
+            1444.0,
+            915.0
+          ],
+          "confidence": 0.9411,
+          "text": "于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b012",
+          "page_no": 3,
+          "bbox": [
+            387.0,
+            946.0,
+            1439.0,
+            977.0
+          ],
+          "confidence": 0.9396,
+          "text": "《关于提请股东大会授权董事会办理公司股权激励相关事宜的议案》等与2021",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b013",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            1007.0,
+            1395.0,
+            1039.0
+          ],
+          "confidence": 0.8962,
+          "text": "年激励计划相关的议案。公司独立董事对相关议案发表了同意的独立意见。",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b014",
+          "page_no": 3,
+          "bbox": [
+            269.0,
+            1125.0,
+            334.0,
+            1162.0
+          ],
+          "confidence": 0.6767,
+          "text": "(二)",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b015",
+          "page_no": 3,
+          "bbox": [
+            370.0,
+            1125.0,
+            1441.0,
+            1157.0
+          ],
+          "confidence": 0.9322,
+          "text": "2021年10月26日，公司召开第二届监事会第二十六次会议，审议通过了《关",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b016",
+          "page_no": 3,
+          "bbox": [
+            372.0,
+            1187.0,
+            1441.0,
+            1219.0
+          ],
+          "confidence": 0.8908,
+          "text": "于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b017",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            1249.0,
+            1442.0,
+            1281.0
+          ],
+          "confidence": 0.9072,
+          "text": "于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b018",
+          "page_no": 3,
+          "bbox": [
+            387.0,
+            1311.0,
+            1441.0,
+            1343.0
+          ],
+          "confidence": 0.905,
+          "text": "《关于核实公司<2021年股票期权与限制性股票激励计划首次授予部分激励",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b019",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            1373.0,
+            1120.0,
+            1405.0
+          ],
+          "confidence": 0.9176,
+          "text": "对象名单的议案》等与2021年激励计划相关的议案。",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b020",
+          "page_no": 3,
+          "bbox": [
+            268.0,
+            1490.0,
+            330.0,
+            1529.0
+          ],
+          "confidence": 0.6521,
+          "text": "(三)",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b021",
+          "page_no": 3,
+          "bbox": [
+            370.0,
+            1554.0,
+            1443.0,
+            1585.0
+          ],
+          "confidence": 0.93,
+          "text": "股票期权与限制性股票激励计划首次授予部分激励对象名单》。2021年11月8",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b022",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            1617.0,
+            1440.0,
+            1648.0
+          ],
+          "confidence": 0.8852,
+          "text": "日，公司公告了《监事会关于公司2021年股票期权与限制性股票激励计划首",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b023",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            1679.0,
+            1440.0,
+            1710.0
+          ],
+          "confidence": 0.927,
+          "text": "次授予部分激励对象名单的审核意见及公示情况说明》，监事会对2021年激",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b024",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            1741.0,
+            1360.0,
+            1772.0
+          ],
+          "confidence": 0.9115,
+          "text": "励计划首次授予部分激励对象名单进行了核查并对公示情况进行了说明。",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b025",
+          "page_no": 3,
+          "bbox": [
+            268.0,
+            1856.0,
+            329.0,
+            1894.0
+          ],
+          "confidence": 0.7443,
+          "text": "(四)",
+          "reading_order": 25,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b026",
+          "page_no": 3,
+          "bbox": [
+            368.0,
+            1858.0,
+            1440.0,
+            1890.0
+          ],
+          "confidence": 0.9012,
+          "text": "2021年11月12日，公司召开2021年第二次临时股东大会，审议通过了《关",
+          "reading_order": 26,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b027",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            1921.0,
+            1441.0,
+            1952.0
+          ],
+          "confidence": 0.9078,
+          "text": "于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关",
+          "reading_order": 27,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b028",
+          "page_no": 3,
+          "bbox": [
+            371.0,
+            1983.0,
+            1441.0,
+            2015.0
+          ],
+          "confidence": 0.9292,
+          "text": "于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》",
+          "reading_order": 28,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b029",
+          "page_no": 3,
+          "bbox": [
+            384.0,
+            2045.0,
+            1440.0,
+            2078.0
+          ],
+          "confidence": 0.9091,
+          "text": "《关于提请股东大会授权董事会办理股权激励相关事宜的议案》等与2021年",
+          "reading_order": 29,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b030",
+          "page_no": 3,
+          "bbox": [
+            192.0,
+            2202.0,
+            457.0,
+            2225.0
+          ],
+          "confidence": 0.9166,
+          "text": "21SH3110037/LS/jwj/cm/D8",
+          "reading_order": 30,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p3-t00",
+          "page_no": 3,
+          "bbox": [
+            269.0,
+            758.0,
+            1443.0,
+            795.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p3-b008",
+                "col_index": 0,
+                "text": "(一)",
+                "confidence": 0.6432,
+                "bbox": [
+                  269.0,
+                  758.0,
+                  337.0,
+                  795.0
+                ]
+              },
+              {
+                "block_id": "p3-b009",
+                "col_index": 1,
+                "text": "2021年10月26日，公司召开第二届董事会第三十六次会议，审议通过了《关",
+                "confidence": 0.9263,
+                "bbox": [
+                  371.0,
+                  758.0,
+                  1443.0,
+                  790.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p3-t01",
+          "page_no": 3,
+          "bbox": [
+            269.0,
+            1125.0,
+            1441.0,
+            1162.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p3-b014",
+                "col_index": 0,
+                "text": "(二)",
+                "confidence": 0.6767,
+                "bbox": [
+                  269.0,
+                  1125.0,
+                  334.0,
+                  1162.0
+                ]
+              },
+              {
+                "block_id": "p3-b015",
+                "col_index": 1,
+                "text": "2021年10月26日，公司召开第二届监事会第二十六次会议，审议通过了《关",
+                "confidence": 0.9322,
+                "bbox": [
+                  370.0,
+                  1125.0,
+                  1441.0,
+                  1157.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p3-t02",
+          "page_no": 3,
+          "bbox": [
+            268.0,
+            1856.0,
+            1440.0,
+            1894.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p3-b025",
+                "col_index": 0,
+                "text": "(四)",
+                "confidence": 0.7443,
+                "bbox": [
+                  268.0,
+                  1856.0,
+                  329.0,
+                  1894.0
+                ]
+              },
+              {
+                "block_id": "p3-b026",
+                "col_index": 1,
+                "text": "2021年11月12日，公司召开2021年第二次临时股东大会，审议通过了《关",
+                "confidence": 0.9012,
+                "bbox": [
+                  368.0,
+                  1858.0,
+                  1440.0,
+                  1890.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p3-n000",
+          "page_no": 3,
+          "block_id": "p3-b009",
+          "raw": "10",
+          "number": 10.0,
+          "kind": "number",
+          "context": "2021年10月26日，公司召开第",
+          "bbox": [
+            371.0,
+            758.0,
+            1443.0,
+            790.0
+          ],
+          "confidence": 0.9263
+        },
+        {
+          "number_id": "p3-n001",
+          "page_no": 3,
+          "block_id": "p3-b009",
+          "raw": "26",
+          "number": 26.0,
+          "kind": "number",
+          "context": "2021年10月26日，公司召开第二届董",
+          "bbox": [
+            371.0,
+            758.0,
+            1443.0,
+            790.0
+          ],
+          "confidence": 0.9263
+        },
+        {
+          "number_id": "p3-n002",
+          "page_no": 3,
+          "block_id": "p3-b012",
+          "raw": "2021",
+          "number": 2021.0,
+          "kind": "number",
+          "context": "相关事宜的议案》等与2021",
+          "bbox": [
+            387.0,
+            946.0,
+            1439.0,
+            977.0
+          ],
+          "confidence": 0.9396
+        },
+        {
+          "number_id": "p3-n003",
+          "page_no": 3,
+          "block_id": "p3-b015",
+          "raw": "10",
+          "number": 10.0,
+          "kind": "number",
+          "context": "2021年10月26日，公司召开第",
+          "bbox": [
+            370.0,
+            1125.0,
+            1441.0,
+            1157.0
+          ],
+          "confidence": 0.9322
+        },
+        {
+          "number_id": "p3-n004",
+          "page_no": 3,
+          "block_id": "p3-b015",
+          "raw": "26",
+          "number": 26.0,
+          "kind": "number",
+          "context": "2021年10月26日，公司召开第二届监",
+          "bbox": [
+            370.0,
+            1125.0,
+            1441.0,
+            1157.0
+          ],
+          "confidence": 0.9322
+        },
+        {
+          "number_id": "p3-n005",
+          "page_no": 3,
+          "block_id": "p3-b021",
+          "raw": "11",
+          "number": 11.0,
+          "kind": "number",
+          "context": "象名单》。2021年11月8",
+          "bbox": [
+            370.0,
+            1554.0,
+            1443.0,
+            1585.0
+          ],
+          "confidence": 0.93
+        },
+        {
+          "number_id": "p3-n006",
+          "page_no": 3,
+          "block_id": "p3-b021",
+          "raw": "8",
+          "number": 8.0,
+          "kind": "number",
+          "context": "》。2021年11月8",
+          "bbox": [
+            370.0,
+            1554.0,
+            1443.0,
+            1585.0
+          ],
+          "confidence": 0.93
+        },
+        {
+          "number_id": "p3-n007",
+          "page_no": 3,
+          "block_id": "p3-b026",
+          "raw": "11",
+          "number": 11.0,
+          "kind": "number",
+          "context": "2021年11月12日，公司召开2",
+          "bbox": [
+            368.0,
+            1858.0,
+            1440.0,
+            1890.0
+          ],
+          "confidence": 0.9012
+        },
+        {
+          "number_id": "p3-n008",
+          "page_no": 3,
+          "block_id": "p3-b026",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "2021年11月12日，公司召开2021",
+          "bbox": [
+            368.0,
+            1858.0,
+            1440.0,
+            1890.0
+          ],
+          "confidence": 0.9012
+        },
+        {
+          "number_id": "p3-n009",
+          "page_no": 3,
+          "block_id": "p3-b030",
+          "raw": "21",
+          "number": 21.0,
+          "kind": "number",
+          "context": "21SH3110037/",
+          "bbox": [
+            192.0,
+            2202.0,
+            457.0,
+            2225.0
+          ],
+          "confidence": 0.9166
+        },
+        {
+          "number_id": "p3-n010",
+          "page_no": 3,
+          "block_id": "p3-b030",
+          "raw": "3110037",
+          "number": 3110037.0,
+          "kind": "number",
+          "context": "21SH3110037/LS/jwj/cm",
+          "bbox": [
+            192.0,
+            2202.0,
+            457.0,
+            2225.0
+          ],
+          "confidence": 0.9166
+        },
+        {
+          "number_id": "p3-n011",
+          "page_no": 3,
+          "block_id": "p3-b030",
+          "raw": "8",
+          "number": 8.0,
+          "kind": "number",
+          "context": "S/jwj/cm/D8",
+          "bbox": [
+            192.0,
+            2202.0,
+            457.0,
+            2225.0
+          ],
+          "confidence": 0.9166
+        }
+      ],
+      "page_text": "LLINKS\nMLawoffices\n通力律师事务所\n的。本所律师同意将本法律意见书作为公司本次注销的组成部分或公开披露，并对本法律意\n见书内容依法承担责任。\n基于以上所述，按照律师行业公认的业务标准、道德规范和勤勉尽责精神，本所律师出\n具法律意见如下：\n一。关于本次注销的批准和授权\n(一)\n2021年10月26日，公司召开第二届董事会第三十六次会议，审议通过了《关\n于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关\n于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》\n《关于提请股东大会授权董事会办理公司股权激励相关事宜的议案》等与2021\n年激励计划相关的议案。公司独立董事对相关议案发表了同意的独立意见。\n(二)\n2021年10月26日，公司召开第二届监事会第二十六次会议，审议通过了《关\n于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关\n于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》\n《关于核实公司<2021年股票期权与限制性股票激励计划首次授予部分激励\n对象名单的议案》等与2021年激励计划相关的议案。\n(三)\n股票期权与限制性股票激励计划首次授予部分激励对象名单》。2021年11月8\n日，公司公告了《监事会关于公司2021年股票期权与限制性股票激励计划首\n次授予部分激励对象名单的审核意见及公示情况说明》，监事会对2021年激\n励计划首次授予部分激励对象名单进行了核查并对公示情况进行了说明。\n(四)\n2021年11月12日，公司召开2021年第二次临时股东大会，审议通过了《关\n于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关\n于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》\n《关于提请股东大会授权董事会办理股权激励相关事宜的议案》等与2021年\n21SH3110037/LS/jwj/cm/D8"
+    },
+    {
+      "page_no": 4,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 33.265,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8852,
+      "block_count": 31,
+      "text_char_count": 820,
+      "blocks": [
+        {
+          "block_id": "p4-b000",
+          "page_no": 4,
+          "bbox": [
+            194.0,
+            111.0,
+            396.0,
+            179.0
+          ],
+          "confidence": 0.7315,
+          "text": "LIINKS",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b001",
+          "page_no": 4,
+          "bbox": [
+            264.0,
+            162.0,
+            392.0,
+            187.0
+          ],
+          "confidence": 0.8342,
+          "text": "ALawOffices",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b002",
+          "page_no": 4,
+          "bbox": [
+            193.0,
+            193.0,
+            392.0,
+            224.0
+          ],
+          "confidence": 0.8264,
+          "text": "通力律师事务所",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b003",
+          "page_no": 4,
+          "bbox": [
+            374.0,
+            280.0,
+            1443.0,
+            312.0
+          ],
+          "confidence": 0.9404,
+          "text": "激励计划相关的议案，并披露了《关于公司2021年股票期权与限制性股票激",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b004",
+          "page_no": 4,
+          "bbox": [
+            374.0,
+            343.0,
+            1442.0,
+            375.0
+          ],
+          "confidence": 0.9193,
+          "text": "励计划内幕信息知情人及激励对象买卖公司股票情况的自查报告》。公司独立",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b005",
+          "page_no": 4,
+          "bbox": [
+            372.0,
+            405.0,
+            1443.0,
+            437.0
+          ],
+          "confidence": 0.9025,
+          "text": "董事就2021年第二次临时股东大会的相关议案向公司全体股东征集了投票",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b006",
+          "page_no": 4,
+          "bbox": [
+            271.0,
+            585.0,
+            332.0,
+            619.0
+          ],
+          "confidence": 0.7038,
+          "text": "(五)",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b007",
+          "page_no": 4,
+          "bbox": [
+            371.0,
+            585.0,
+            1442.0,
+            617.0
+          ],
+          "confidence": 0.9066,
+          "text": "2021年11月19日，公司分别召开第二届董事会第四十次会议和第二届监事",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b008",
+          "page_no": 4,
+          "bbox": [
+            371.0,
+            647.0,
+            1441.0,
+            679.0
+          ],
+          "confidence": 0.9091,
+          "text": "会第三十次会议，审议通过了《关于调整2021年股票期权与限制性股票激励",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b009",
+          "page_no": 4,
+          "bbox": [
+            371.0,
+            709.0,
+            1441.0,
+            741.0
+          ],
+          "confidence": 0.8919,
+          "text": "计划首次授予部分激励对象名单和授予数量的议案》《关于公司向2021年股票",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b010",
+          "page_no": 4,
+          "bbox": [
+            371.0,
+            771.0,
+            1441.0,
+            804.0
+          ],
+          "confidence": 0.8954,
+          "text": "期权与限制性股票激励计划激励对象首次授予股票期权与限制性股票的议案》",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b011",
+          "page_no": 4,
+          "bbox": [
+            386.0,
+            834.0,
+            1440.0,
+            867.0
+          ],
+          "confidence": 0.8934,
+          "text": "《关于公司向2021年股票期权与限制性股票激励计划激励对象授予预留股票",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b012",
+          "page_no": 4,
+          "bbox": [
+            371.0,
+            895.0,
+            1409.0,
+            929.0
+          ],
+          "confidence": 0.9336,
+          "text": "期权与限制性股票的议案》。公司独立董事对相关议案发表同意的独立意见。",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b013",
+          "page_no": 4,
+          "bbox": [
+            270.0,
+            1014.0,
+            328.0,
+            1047.0
+          ],
+          "confidence": 0.7436,
+          "text": "(六)",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b014",
+          "page_no": 4,
+          "bbox": [
+            371.0,
+            1076.0,
+            1437.0,
+            1108.0
+          ],
+          "confidence": 0.9344,
+          "text": "会第十次会议，审议通过《关于调整股票期权行权价格和限制性股票授予价格",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b015",
+          "page_no": 4,
+          "bbox": [
+            370.0,
+            1137.0,
+            1437.0,
+            1170.0
+          ],
+          "confidence": 0.9421,
+          "text": "的议案》《关于作废部分已授予尚未归属的限制性股票的议案》《关于注销2021",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b016",
+          "page_no": 4,
+          "bbox": [
+            368.0,
+            1200.0,
+            1439.0,
+            1232.0
+          ],
+          "confidence": 0.9369,
+          "text": "年股票期权与限制性股票激励计划首次及预留授予股票期权的议案》《关于",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b017",
+          "page_no": 4,
+          "bbox": [
+            370.0,
+            1262.0,
+            1438.0,
+            1295.0
+          ],
+          "confidence": 0.9385,
+          "text": "2021年股票期权与限制性股票激励计划之限制性股票首次及预留授予第一个",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b018",
+          "page_no": 4,
+          "bbox": [
+            370.0,
+            1324.0,
+            1436.0,
+            1356.0
+          ],
+          "confidence": 0.9353,
+          "text": "归属期归属条件成就的议案》《关于2021年股票期权与限制性股票激励计划之",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b019",
+          "page_no": 4,
+          "bbox": [
+            369.0,
+            1386.0,
+            1440.0,
+            1418.0
+          ],
+          "confidence": 0.9484,
+          "text": "股票期权首次及预留授予第一个行权期行权条件成就的议案》。公司独立董事",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b020",
+          "page_no": 4,
+          "bbox": [
+            370.0,
+            1449.0,
+            853.0,
+            1480.0
+          ],
+          "confidence": 0.9243,
+          "text": "对相关议案发表了同意的独立意见。",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b021",
+          "page_no": 4,
+          "bbox": [
+            265.0,
+            1565.0,
+            329.0,
+            1603.0
+          ],
+          "confidence": 0.7384,
+          "text": "(七)",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b022",
+          "page_no": 4,
+          "bbox": [
+            369.0,
+            1629.0,
+            1437.0,
+            1662.0
+          ],
+          "confidence": 0.938,
+          "text": "第十四次会议，审议通过《关于调整股票期权行权价格及数量和限制性股票授",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b023",
+          "page_no": 4,
+          "bbox": [
+            370.0,
+            1691.0,
+            1439.0,
+            1724.0
+          ],
+          "confidence": 0.9323,
+          "text": "予价格及数量的议案》《关于作废部分已授予但尚未归属的限制性股票的议案》",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b024",
+          "page_no": 4,
+          "bbox": [
+            383.0,
+            1754.0,
+            1438.0,
+            1786.0
+          ],
+          "confidence": 0.9265,
+          "text": "《关于注销部分已授予但尚未行权的股票期权的议案》，公司独立董事对相关",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b025",
+          "page_no": 4,
+          "bbox": [
+            368.0,
+            1817.0,
+            757.0,
+            1846.0
+          ],
+          "confidence": 0.8854,
+          "text": "议案发表了同意的独立意见。",
+          "reading_order": 25,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b026",
+          "page_no": 4,
+          "bbox": [
+            265.0,
+            1932.0,
+            326.0,
+            1970.0
+          ],
+          "confidence": 0.7451,
+          "text": "(八)",
+          "reading_order": 26,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b027",
+          "page_no": 4,
+          "bbox": [
+            366.0,
+            1933.0,
+            1436.0,
+            1966.0
+          ],
+          "confidence": 0.9118,
+          "text": "2023年10月19日，公司分别召开第三届董事会第二十四次会议和第三届监",
+          "reading_order": 27,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b028",
+          "page_no": 4,
+          "bbox": [
+            367.0,
+            2000.0,
+            1436.0,
+            2032.0
+          ],
+          "confidence": 0.9535,
+          "text": "事会第十九次会议，审议通过《关于作废部分已授予尚未归属的限制性股票的",
+          "reading_order": 28,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b029",
+          "page_no": 4,
+          "bbox": [
+            368.0,
+            2067.0,
+            1437.0,
+            2100.0
+          ],
+          "confidence": 0.9076,
+          "text": "议案》《关于注销部分已授予尚未行权的股票期权的议案》《关于2021年股票",
+          "reading_order": 29,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b030",
+          "page_no": 4,
+          "bbox": [
+            190.0,
+            2201.0,
+            453.0,
+            2224.0
+          ],
+          "confidence": 0.9116,
+          "text": "21SH3110037/LS/jwj/cm/D8",
+          "reading_order": 30,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p4-t00",
+          "page_no": 4,
+          "bbox": [
+            271.0,
+            585.0,
+            1442.0,
+            619.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b006",
+                "col_index": 0,
+                "text": "(五)",
+                "confidence": 0.7038,
+                "bbox": [
+                  271.0,
+                  585.0,
+                  332.0,
+                  619.0
+                ]
+              },
+              {
+                "block_id": "p4-b007",
+                "col_index": 1,
+                "text": "2021年11月19日，公司分别召开第二届董事会第四十次会议和第二届监事",
+                "confidence": 0.9066,
+                "bbox": [
+                  371.0,
+                  585.0,
+                  1442.0,
+                  617.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p4-t01",
+          "page_no": 4,
+          "bbox": [
+            265.0,
+            1932.0,
+            1436.0,
+            1970.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p4-b026",
+                "col_index": 0,
+                "text": "(八)",
+                "confidence": 0.7451,
+                "bbox": [
+                  265.0,
+                  1932.0,
+                  326.0,
+                  1970.0
+                ]
+              },
+              {
+                "block_id": "p4-b027",
+                "col_index": 1,
+                "text": "2023年10月19日，公司分别召开第三届董事会第二十四次会议和第三届监",
+                "confidence": 0.9118,
+                "bbox": [
+                  366.0,
+                  1933.0,
+                  1436.0,
+                  1966.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p4-n000",
+          "page_no": 4,
+          "block_id": "p4-b007",
+          "raw": "11",
+          "number": 11.0,
+          "kind": "number",
+          "context": "2021年11月19日，公司分别召",
+          "bbox": [
+            371.0,
+            585.0,
+            1442.0,
+            617.0
+          ],
+          "confidence": 0.9066
+        },
+        {
+          "number_id": "p4-n001",
+          "page_no": 4,
+          "block_id": "p4-b007",
+          "raw": "19",
+          "number": 19.0,
+          "kind": "number",
+          "context": "2021年11月19日，公司分别召开第二",
+          "bbox": [
+            371.0,
+            585.0,
+            1442.0,
+            617.0
+          ],
+          "confidence": 0.9066
+        },
+        {
+          "number_id": "p4-n002",
+          "page_no": 4,
+          "block_id": "p4-b015",
+          "raw": "2021",
+          "number": 2021.0,
+          "kind": "number",
+          "context": "票的议案》《关于注销2021",
+          "bbox": [
+            370.0,
+            1137.0,
+            1437.0,
+            1170.0
+          ],
+          "confidence": 0.9421
+        },
+        {
+          "number_id": "p4-n003",
+          "page_no": 4,
+          "block_id": "p4-b027",
+          "raw": "10",
+          "number": 10.0,
+          "kind": "number",
+          "context": "2023年10月19日，公司分别召",
+          "bbox": [
+            366.0,
+            1933.0,
+            1436.0,
+            1966.0
+          ],
+          "confidence": 0.9118
+        },
+        {
+          "number_id": "p4-n004",
+          "page_no": 4,
+          "block_id": "p4-b027",
+          "raw": "19",
+          "number": 19.0,
+          "kind": "number",
+          "context": "2023年10月19日，公司分别召开第三",
+          "bbox": [
+            366.0,
+            1933.0,
+            1436.0,
+            1966.0
+          ],
+          "confidence": 0.9118
+        },
+        {
+          "number_id": "p4-n005",
+          "page_no": 4,
+          "block_id": "p4-b030",
+          "raw": "21",
+          "number": 21.0,
+          "kind": "number",
+          "context": "21SH3110037/",
+          "bbox": [
+            190.0,
+            2201.0,
+            453.0,
+            2224.0
+          ],
+          "confidence": 0.9116
+        },
+        {
+          "number_id": "p4-n006",
+          "page_no": 4,
+          "block_id": "p4-b030",
+          "raw": "3110037",
+          "number": 3110037.0,
+          "kind": "number",
+          "context": "21SH3110037/LS/jwj/cm",
+          "bbox": [
+            190.0,
+            2201.0,
+            453.0,
+            2224.0
+          ],
+          "confidence": 0.9116
+        },
+        {
+          "number_id": "p4-n007",
+          "page_no": 4,
+          "block_id": "p4-b030",
+          "raw": "8",
+          "number": 8.0,
+          "kind": "number",
+          "context": "S/jwj/cm/D8",
+          "bbox": [
+            190.0,
+            2201.0,
+            453.0,
+            2224.0
+          ],
+          "confidence": 0.9116
+        }
+      ],
+      "page_text": "LIINKS\nALawOffices\n通力律师事务所\n激励计划相关的议案，并披露了《关于公司2021年股票期权与限制性股票激\n励计划内幕信息知情人及激励对象买卖公司股票情况的自查报告》。公司独立\n董事就2021年第二次临时股东大会的相关议案向公司全体股东征集了投票\n(五)\n2021年11月19日，公司分别召开第二届董事会第四十次会议和第二届监事\n会第三十次会议，审议通过了《关于调整2021年股票期权与限制性股票激励\n计划首次授予部分激励对象名单和授予数量的议案》《关于公司向2021年股票\n期权与限制性股票激励计划激励对象首次授予股票期权与限制性股票的议案》\n《关于公司向2021年股票期权与限制性股票激励计划激励对象授予预留股票\n期权与限制性股票的议案》。公司独立董事对相关议案发表同意的独立意见。\n(六)\n会第十次会议，审议通过《关于调整股票期权行权价格和限制性股票授予价格\n的议案》《关于作废部分已授予尚未归属的限制性股票的议案》《关于注销2021\n年股票期权与限制性股票激励计划首次及预留授予股票期权的议案》《关于\n2021年股票期权与限制性股票激励计划之限制性股票首次及预留授予第一个\n归属期归属条件成就的议案》《关于2021年股票期权与限制性股票激励计划之\n股票期权首次及预留授予第一个行权期行权条件成就的议案》。公司独立董事\n对相关议案发表了同意的独立意见。\n(七)\n第十四次会议，审议通过《关于调整股票期权行权价格及数量和限制性股票授\n予价格及数量的议案》《关于作废部分已授予但尚未归属的限制性股票的议案》\n《关于注销部分已授予但尚未行权的股票期权的议案》，公司独立董事对相关\n议案发表了同意的独立意见。\n(八)\n2023年10月19日，公司分别召开第三届董事会第二十四次会议和第三届监\n事会第十九次会议，审议通过《关于作废部分已授予尚未归属的限制性股票的\n议案》《关于注销部分已授予尚未行权的股票期权的议案》《关于2021年股票\n21SH3110037/LS/jwj/cm/D8"
+    },
+    {
+      "page_no": 5,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 27.708,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8702,
+      "block_count": 26,
+      "text_char_count": 625,
+      "blocks": [
+        {
+          "block_id": "p5-b000",
+          "page_no": 5,
+          "bbox": [
+            193.0,
+            108.0,
+            397.0,
+            183.0
+          ],
+          "confidence": 0.7115,
+          "text": "LLNKS",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b001",
+          "page_no": 5,
+          "bbox": [
+            266.0,
+            165.0,
+            391.0,
+            188.0
+          ],
+          "confidence": 0.7994,
+          "text": "MLawOfices",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b002",
+          "page_no": 5,
+          "bbox": [
+            194.0,
+            197.0,
+            392.0,
+            223.0
+          ],
+          "confidence": 0.8723,
+          "text": "通力律师事务所",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b003",
+          "page_no": 5,
+          "bbox": [
+            375.0,
+            282.0,
+            1440.0,
+            311.0
+          ],
+          "confidence": 0.9109,
+          "text": "期权与限制性股票激励计划之限制性股票首次及预留授予第二个归属期归属",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b004",
+          "page_no": 5,
+          "bbox": [
+            373.0,
+            348.0,
+            1440.0,
+            379.0
+          ],
+          "confidence": 0.9258,
+          "text": "条件成就的议案》《关于2021年股票期权与限制性股票激励计划之股票期权首",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b005",
+          "page_no": 5,
+          "bbox": [
+            374.0,
+            415.0,
+            1441.0,
+            446.0
+          ],
+          "confidence": 0.9354,
+          "text": "次及预留授予第二个行权期行权条件成就的议案》，公司独立董事对相关议案",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b006",
+          "page_no": 5,
+          "bbox": [
+            375.0,
+            483.0,
+            698.0,
+            510.0
+          ],
+          "confidence": 0.8754,
+          "text": "发表了同意的独立意见。",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b007",
+          "page_no": 5,
+          "bbox": [
+            269.0,
+            605.0,
+            335.0,
+            643.0
+          ],
+          "confidence": 0.7379,
+          "text": "(九)",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b008",
+          "page_no": 5,
+          "bbox": [
+            371.0,
+            608.0,
+            1439.0,
+            637.0
+          ],
+          "confidence": 0.9326,
+          "text": "2023年12月11日，公司分别召开第三届董事会第二十六次会议和第三届监",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b009",
+          "page_no": 5,
+          "bbox": [
+            372.0,
+            673.0,
+            1440.0,
+            704.0
+          ],
+          "confidence": 0.9285,
+          "text": "事会第二十一次会议，审议通过《关于注销2021年股票期权与限制性股票激",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b010",
+          "page_no": 5,
+          "bbox": [
+            374.0,
+            742.0,
+            1439.0,
+            768.0
+          ],
+          "confidence": 0.9356,
+          "text": "励计划部分股票期权的议案》，公司独立董事对相关议案发表了同意的独立意",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b011",
+          "page_no": 5,
+          "bbox": [
+            369.0,
+            802.0,
+            417.0,
+            838.0
+          ],
+          "confidence": 0.6652,
+          "text": "见。",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b012",
+          "page_no": 5,
+          "bbox": [
+            269.0,
+            930.0,
+            330.0,
+            967.0
+          ],
+          "confidence": 0.633,
+          "text": "(十)",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b013",
+          "page_no": 5,
+          "bbox": [
+            373.0,
+            999.0,
+            1439.0,
+            1028.0
+          ],
+          "confidence": 0.9242,
+          "text": "会第二十四次会议审议通过《关于调整股票期权行权价格和限制性股票授予价",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b014",
+          "page_no": 5,
+          "bbox": [
+            370.0,
+            1064.0,
+            527.0,
+            1094.0
+          ],
+          "confidence": 0.8489,
+          "text": "格的议案》。",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b015",
+          "page_no": 5,
+          "bbox": [
+            272.0,
+            1189.0,
+            1438.0,
+            1220.0
+          ],
+          "confidence": 0.8934,
+          "text": "（十一）2024年10月18日，公司分别召开第三届董事会第三十一次会议和第三届监",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b016",
+          "page_no": 5,
+          "bbox": [
+            371.0,
+            1256.0,
+            1439.0,
+            1285.0
+          ],
+          "confidence": 0.9275,
+          "text": "事会第二十六次会议，审议通过《关于2021年股票期权与限制性股票激励计",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b017",
+          "page_no": 5,
+          "bbox": [
+            371.0,
+            1321.0,
+            1440.0,
+            1351.0
+          ],
+          "confidence": 0.9123,
+          "text": "划之限制性股票首次及预留授予第三个归属期归属条件成就的议案》《关于",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b018",
+          "page_no": 5,
+          "bbox": [
+            372.0,
+            1388.0,
+            1439.0,
+            1418.0
+          ],
+          "confidence": 0.9069,
+          "text": "2021年股票期权与限制性股票激励计划之股票期权首次及预留授予第三个行",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b019",
+          "page_no": 5,
+          "bbox": [
+            370.0,
+            1454.0,
+            1439.0,
+            1486.0
+          ],
+          "confidence": 0.9474,
+          "text": "权期行权条件成就的议案》《关于作废部分已授予尚未归属的限制性股票的议",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b020",
+          "page_no": 5,
+          "bbox": [
+            372.0,
+            1523.0,
+            1140.0,
+            1552.0
+          ],
+          "confidence": 0.9252,
+          "text": "案》《关于注销部分已授予尚未行权的股票期权的议案》。",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b021",
+          "page_no": 5,
+          "bbox": [
+            371.0,
+            1714.0,
+            1438.0,
+            1743.0
+          ],
+          "confidence": 0.9293,
+          "text": "事会第二十七次会议，审议通过《关于注销部分已授予尚未行权的股票期权的",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b022",
+          "page_no": 5,
+          "bbox": [
+            367.0,
+            1777.0,
+            464.0,
+            1812.0
+          ],
+          "confidence": 0.7986,
+          "text": "议案》。",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b023",
+          "page_no": 5,
+          "bbox": [
+            271.0,
+            1906.0,
+            1437.0,
+            1934.0
+          ],
+          "confidence": 0.9291,
+          "text": "基于上述核查，本所律师认为，截至本法律意见书出具日，本次注销已获得现阶段必",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b024",
+          "page_no": 5,
+          "bbox": [
+            270.0,
+            1971.0,
+            1276.0,
+            2001.0
+          ],
+          "confidence": 0.9354,
+          "text": "要的批准和授权，符合《管理办法》及《2021年激励计划》的相关规定。",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b025",
+          "page_no": 5,
+          "bbox": [
+            192.0,
+            2204.0,
+            455.0,
+            2224.0
+          ],
+          "confidence": 0.8829,
+          "text": "21SH3110037/LS/jwj/cm/D8",
+          "reading_order": 25,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p5-n000",
+          "page_no": 5,
+          "block_id": "p5-b008",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "2023年12月11日，公司分别召",
+          "bbox": [
+            371.0,
+            608.0,
+            1439.0,
+            637.0
+          ],
+          "confidence": 0.9326
+        },
+        {
+          "number_id": "p5-n001",
+          "page_no": 5,
+          "block_id": "p5-b008",
+          "raw": "11",
+          "number": 11.0,
+          "kind": "number",
+          "context": "2023年12月11日，公司分别召开第三",
+          "bbox": [
+            371.0,
+            608.0,
+            1439.0,
+            637.0
+          ],
+          "confidence": 0.9326
+        },
+        {
+          "number_id": "p5-n002",
+          "page_no": 5,
+          "block_id": "p5-b015",
+          "raw": "10",
+          "number": 10.0,
+          "kind": "number",
+          "context": "（十一）2024年10月18日，公司分别召",
+          "bbox": [
+            272.0,
+            1189.0,
+            1438.0,
+            1220.0
+          ],
+          "confidence": 0.8934
+        },
+        {
+          "number_id": "p5-n003",
+          "page_no": 5,
+          "block_id": "p5-b015",
+          "raw": "18",
+          "number": 18.0,
+          "kind": "number",
+          "context": "一）2024年10月18日，公司分别召开第三",
+          "bbox": [
+            272.0,
+            1189.0,
+            1438.0,
+            1220.0
+          ],
+          "confidence": 0.8934
+        },
+        {
+          "number_id": "p5-n004",
+          "page_no": 5,
+          "block_id": "p5-b025",
+          "raw": "21",
+          "number": 21.0,
+          "kind": "number",
+          "context": "21SH3110037/",
+          "bbox": [
+            192.0,
+            2204.0,
+            455.0,
+            2224.0
+          ],
+          "confidence": 0.8829
+        },
+        {
+          "number_id": "p5-n005",
+          "page_no": 5,
+          "block_id": "p5-b025",
+          "raw": "3110037",
+          "number": 3110037.0,
+          "kind": "number",
+          "context": "21SH3110037/LS/jwj/cm",
+          "bbox": [
+            192.0,
+            2204.0,
+            455.0,
+            2224.0
+          ],
+          "confidence": 0.8829
+        },
+        {
+          "number_id": "p5-n006",
+          "page_no": 5,
+          "block_id": "p5-b025",
+          "raw": "8",
+          "number": 8.0,
+          "kind": "number",
+          "context": "S/jwj/cm/D8",
+          "bbox": [
+            192.0,
+            2204.0,
+            455.0,
+            2224.0
+          ],
+          "confidence": 0.8829
+        }
+      ],
+      "page_text": "LLNKS\nMLawOfices\n通力律师事务所\n期权与限制性股票激励计划之限制性股票首次及预留授予第二个归属期归属\n条件成就的议案》《关于2021年股票期权与限制性股票激励计划之股票期权首\n次及预留授予第二个行权期行权条件成就的议案》，公司独立董事对相关议案\n发表了同意的独立意见。\n(九)\n2023年12月11日，公司分别召开第三届董事会第二十六次会议和第三届监\n事会第二十一次会议，审议通过《关于注销2021年股票期权与限制性股票激\n励计划部分股票期权的议案》，公司独立董事对相关议案发表了同意的独立意\n见。\n(十)\n会第二十四次会议审议通过《关于调整股票期权行权价格和限制性股票授予价\n格的议案》。\n（十一）2024年10月18日，公司分别召开第三届董事会第三十一次会议和第三届监\n事会第二十六次会议，审议通过《关于2021年股票期权与限制性股票激励计\n划之限制性股票首次及预留授予第三个归属期归属条件成就的议案》《关于\n2021年股票期权与限制性股票激励计划之股票期权首次及预留授予第三个行\n权期行权条件成就的议案》《关于作废部分已授予尚未归属的限制性股票的议\n案》《关于注销部分已授予尚未行权的股票期权的议案》。\n事会第二十七次会议，审议通过《关于注销部分已授予尚未行权的股票期权的\n议案》。\n基于上述核查，本所律师认为，截至本法律意见书出具日，本次注销已获得现阶段必\n要的批准和授权，符合《管理办法》及《2021年激励计划》的相关规定。\n21SH3110037/LS/jwj/cm/D8"
+    },
+    {
+      "page_no": 6,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 30.634,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.901,
+      "block_count": 25,
+      "text_char_count": 703,
+      "blocks": [
+        {
+          "block_id": "p6-b000",
+          "page_no": 6,
+          "bbox": [
+            189.0,
+            111.0,
+            395.0,
+            187.0
+          ],
+          "confidence": 0.808,
+          "text": "LLNKS",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b001",
+          "page_no": 6,
+          "bbox": [
+            263.0,
+            166.0,
+            390.0,
+            189.0
+          ],
+          "confidence": 0.8015,
+          "text": "ALawOffices",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b002",
+          "page_no": 6,
+          "bbox": [
+            191.0,
+            196.0,
+            391.0,
+            225.0
+          ],
+          "confidence": 0.8715,
+          "text": "通力律师事务所",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b003",
+          "page_no": 6,
+          "bbox": [
+            193.0,
+            280.0,
+            653.0,
+            315.0
+          ],
+          "confidence": 0.8934,
+          "text": "二关于本次注销的原因及数量",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b004",
+          "page_no": 6,
+          "bbox": [
+            270.0,
+            399.0,
+            1441.0,
+            433.0
+          ],
+          "confidence": 0.9273,
+          "text": "根据《2021年激励计划》的相关规定，2021年激励计划的激励对象因辞职、公司裁",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b005",
+          "page_no": 6,
+          "bbox": [
+            272.0,
+            462.0,
+            1439.0,
+            494.0
+          ],
+          "confidence": 0.9418,
+          "text": "员而离职的，在情况发生之日起，其已获授但尚未行权的股票期权不得行权，由公司",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b006",
+          "page_no": 6,
+          "bbox": [
+            269.0,
+            525.0,
+            1438.0,
+            556.0
+          ],
+          "confidence": 0.9518,
+          "text": "注销；2021年激励计划首次授予及预留授予的股票期权第二个行权期为“自相应部分",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b007",
+          "page_no": 6,
+          "bbox": [
+            270.0,
+            587.0,
+            1439.0,
+            618.0
+          ],
+          "confidence": 0.9004,
+          "text": "股票期权授权之日起24个月后的首个交易日起至相应部分股票期权授权之日起36个",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b008",
+          "page_no": 6,
+          "bbox": [
+            270.0,
+            649.0,
+            1438.0,
+            681.0
+          ],
+          "confidence": 0.8775,
+          "text": "月内的最后一个交易日当日止”，在该行权期内未行权的股票期权或因未达到行权条",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b009",
+          "page_no": 6,
+          "bbox": [
+            271.0,
+            713.0,
+            1343.0,
+            741.0
+          ],
+          "confidence": 0.9599,
+          "text": "件而不能申请行权的该期股票期权，不得行权或递延至下期行权，由公司注销。",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b010",
+          "page_no": 6,
+          "bbox": [
+            269.0,
+            829.0,
+            1437.0,
+            860.0
+          ],
+          "confidence": 0.9391,
+          "text": "经本所律师核查，公司于2024年12月10日召开第三届董事会第三十二次会议和第",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b011",
+          "page_no": 6,
+          "bbox": [
+            270.0,
+            890.0,
+            1437.0,
+            924.0
+          ],
+          "confidence": 0.9242,
+          "text": "三届监事会第二十七次会议，审议通过了《关于注销部分已授予尚未行权的股票期权",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b012",
+          "page_no": 6,
+          "bbox": [
+            270.0,
+            954.0,
+            1437.0,
+            985.0
+          ],
+          "confidence": 0.9583,
+          "text": "的议案》，由于2021年激励计划中4名获授股票期权的激励对象因离职，已不满足行",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b013",
+          "page_no": 6,
+          "bbox": [
+            268.0,
+            1016.0,
+            1439.0,
+            1048.0
+          ],
+          "confidence": 0.9188,
+          "text": "权条件，该部分激励对象已获授但尚未行权的股票期权共计34,330份应予以注销；除",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b014",
+          "page_no": 6,
+          "bbox": [
+            270.0,
+            1078.0,
+            1440.0,
+            1109.0
+          ],
+          "confidence": 0.9243,
+          "text": "前述离职的4名激励对象外，2021年激励计划中有309名获授股票期权的激励对象截",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b015",
+          "page_no": 6,
+          "bbox": [
+            269.0,
+            1139.0,
+            1439.0,
+            1174.0
+          ],
+          "confidence": 0.9311,
+          "text": "止股票期权的第二个行权期届满(2024年11月18日)未行权，公司拟对该部分激励对",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b016",
+          "page_no": 6,
+          "bbox": [
+            269.0,
+            1202.0,
+            1103.0,
+            1233.0
+          ],
+          "confidence": 0.9103,
+          "text": "象已获授但尚未行权的股票期权共计1,009,290份予以注销。",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b017",
+          "page_no": 6,
+          "bbox": [
+            268.0,
+            1319.0,
+            1437.0,
+            1350.0
+          ],
+          "confidence": 0.9582,
+          "text": "综上所述，本次注销公司拟注销上述人员所持已获授但尚未行权的股票期权合计",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b018",
+          "page_no": 6,
+          "bbox": [
+            268.0,
+            1381.0,
+            463.0,
+            1414.0
+          ],
+          "confidence": 0.8635,
+          "text": "1,043,620份。",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b019",
+          "page_no": 6,
+          "bbox": [
+            267.0,
+            1499.0,
+            1436.0,
+            1531.0
+          ],
+          "confidence": 0.9071,
+          "text": "基于以上核查，本所律师认为，本次注销的原因和数量符合《管理办法》以及《2021",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b020",
+          "page_no": 6,
+          "bbox": [
+            267.0,
+            1561.0,
+            627.0,
+            1593.0
+          ],
+          "confidence": 0.8808,
+          "text": "年激励计划》的相关规定。",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b021",
+          "page_no": 6,
+          "bbox": [
+            187.0,
+            1676.0,
+            396.0,
+            1713.0
+          ],
+          "confidence": 0.8323,
+          "text": "三．结论意见",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b022",
+          "page_no": 6,
+          "bbox": [
+            267.0,
+            1797.0,
+            1436.0,
+            1829.0
+          ],
+          "confidence": 0.879,
+          "text": "综上所述，本所律师认为，截至本法律意见书出具之日，公司本次注销事项已经取得",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b023",
+          "page_no": 6,
+          "bbox": [
+            268.0,
+            1922.0,
+            561.0,
+            1952.0
+          ],
+          "confidence": 0.8626,
+          "text": "励计划》的相关规定。",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p6-b024",
+          "page_no": 6,
+          "bbox": [
+            189.0,
+            2204.0,
+            453.0,
+            2227.0
+          ],
+          "confidence": 0.9019,
+          "text": "21SH3110037/LS/jwj/cm/D8",
+          "reading_order": 24,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p6-n000",
+          "page_no": 6,
+          "block_id": "p6-b007",
+          "raw": "24",
+          "number": 24.0,
+          "kind": "number",
+          "context": "股票期权授权之日起24个月后的首个交易日起",
+          "bbox": [
+            270.0,
+            587.0,
+            1439.0,
+            618.0
+          ],
+          "confidence": 0.9004
+        },
+        {
+          "number_id": "p6-n001",
+          "page_no": 6,
+          "block_id": "p6-b007",
+          "raw": "36",
+          "number": 36.0,
+          "kind": "number",
+          "context": "分股票期权授权之日起36个",
+          "bbox": [
+            270.0,
+            587.0,
+            1439.0,
+            618.0
+          ],
+          "confidence": 0.9004
+        },
+        {
+          "number_id": "p6-n002",
+          "page_no": 6,
+          "block_id": "p6-b010",
+          "raw": "12",
+          "number": 12.0,
+          "kind": "number",
+          "context": "查，公司于2024年12月10日召开第三届董",
+          "bbox": [
+            269.0,
+            829.0,
+            1437.0,
+            860.0
+          ],
+          "confidence": 0.9391
+        },
+        {
+          "number_id": "p6-n003",
+          "page_no": 6,
+          "block_id": "p6-b010",
+          "raw": "10",
+          "number": 10.0,
+          "kind": "number",
+          "context": "司于2024年12月10日召开第三届董事会第",
+          "bbox": [
+            269.0,
+            829.0,
+            1437.0,
+            860.0
+          ],
+          "confidence": 0.9391
+        },
+        {
+          "number_id": "p6-n004",
+          "page_no": 6,
+          "block_id": "p6-b012",
+          "raw": "4",
+          "number": 4.0,
+          "kind": "number",
+          "context": "2021年激励计划中4名获授股票期权的激励",
+          "bbox": [
+            270.0,
+            954.0,
+            1437.0,
+            985.0
+          ],
+          "confidence": 0.9583
+        },
+        {
+          "number_id": "p6-n005",
+          "page_no": 6,
+          "block_id": "p6-b013",
+          "raw": "34,330",
+          "number": 34330.0,
+          "kind": "number",
+          "context": "未行权的股票期权共计34,330份应予以注销；除",
+          "bbox": [
+            268.0,
+            1016.0,
+            1439.0,
+            1048.0
+          ],
+          "confidence": 0.9188
+        },
+        {
+          "number_id": "p6-n006",
+          "page_no": 6,
+          "block_id": "p6-b014",
+          "raw": "4",
+          "number": 4.0,
+          "kind": "number",
+          "context": "前述离职的4名激励对象外，202",
+          "bbox": [
+            270.0,
+            1078.0,
+            1440.0,
+            1109.0
+          ],
+          "confidence": 0.9243
+        },
+        {
+          "number_id": "p6-n007",
+          "page_no": 6,
+          "block_id": "p6-b014",
+          "raw": "309",
+          "number": 309.0,
+          "kind": "number",
+          "context": "021年激励计划中有309名获授股票期权的激励",
+          "bbox": [
+            270.0,
+            1078.0,
+            1440.0,
+            1109.0
+          ],
+          "confidence": 0.9243
+        },
+        {
+          "number_id": "p6-n008",
+          "page_no": 6,
+          "block_id": "p6-b015",
+          "raw": "11",
+          "number": 11.0,
+          "kind": "number",
+          "context": "权期届满(2024年11月18日)未行权，公",
+          "bbox": [
+            269.0,
+            1139.0,
+            1439.0,
+            1174.0
+          ],
+          "confidence": 0.9311
+        },
+        {
+          "number_id": "p6-n009",
+          "page_no": 6,
+          "block_id": "p6-b015",
+          "raw": "18",
+          "number": 18.0,
+          "kind": "number",
+          "context": "满(2024年11月18日)未行权，公司拟对",
+          "bbox": [
+            269.0,
+            1139.0,
+            1439.0,
+            1174.0
+          ],
+          "confidence": 0.9311
+        },
+        {
+          "number_id": "p6-n010",
+          "page_no": 6,
+          "block_id": "p6-b016",
+          "raw": "1,009,290",
+          "number": 1009290.0,
+          "kind": "number",
+          "context": "未行权的股票期权共计1,009,290份予以注销。",
+          "bbox": [
+            269.0,
+            1202.0,
+            1103.0,
+            1233.0
+          ],
+          "confidence": 0.9103
+        },
+        {
+          "number_id": "p6-n011",
+          "page_no": 6,
+          "block_id": "p6-b018",
+          "raw": "1,043,620",
+          "number": 1043620.0,
+          "kind": "number",
+          "context": "1,043,620份。",
+          "bbox": [
+            268.0,
+            1381.0,
+            463.0,
+            1414.0
+          ],
+          "confidence": 0.8635
+        },
+        {
+          "number_id": "p6-n012",
+          "page_no": 6,
+          "block_id": "p6-b019",
+          "raw": "2021",
+          "number": 2021.0,
+          "kind": "number",
+          "context": "合《管理办法》以及《2021",
+          "bbox": [
+            267.0,
+            1499.0,
+            1436.0,
+            1531.0
+          ],
+          "confidence": 0.9071
+        },
+        {
+          "number_id": "p6-n013",
+          "page_no": 6,
+          "block_id": "p6-b024",
+          "raw": "21",
+          "number": 21.0,
+          "kind": "number",
+          "context": "21SH3110037/",
+          "bbox": [
+            189.0,
+            2204.0,
+            453.0,
+            2227.0
+          ],
+          "confidence": 0.9019
+        },
+        {
+          "number_id": "p6-n014",
+          "page_no": 6,
+          "block_id": "p6-b024",
+          "raw": "3110037",
+          "number": 3110037.0,
+          "kind": "number",
+          "context": "21SH3110037/LS/jwj/cm",
+          "bbox": [
+            189.0,
+            2204.0,
+            453.0,
+            2227.0
+          ],
+          "confidence": 0.9019
+        },
+        {
+          "number_id": "p6-n015",
+          "page_no": 6,
+          "block_id": "p6-b024",
+          "raw": "8",
+          "number": 8.0,
+          "kind": "number",
+          "context": "S/jwj/cm/D8",
+          "bbox": [
+            189.0,
+            2204.0,
+            453.0,
+            2227.0
+          ],
+          "confidence": 0.9019
+        }
+      ],
+      "page_text": "LLNKS\nALawOffices\n通力律师事务所\n二关于本次注销的原因及数量\n根据《2021年激励计划》的相关规定，2021年激励计划的激励对象因辞职、公司裁\n员而离职的，在情况发生之日起，其已获授但尚未行权的股票期权不得行权，由公司\n注销；2021年激励计划首次授予及预留授予的股票期权第二个行权期为“自相应部分\n股票期权授权之日起24个月后的首个交易日起至相应部分股票期权授权之日起36个\n月内的最后一个交易日当日止”，在该行权期内未行权的股票期权或因未达到行权条\n件而不能申请行权的该期股票期权，不得行权或递延至下期行权，由公司注销。\n经本所律师核查，公司于2024年12月10日召开第三届董事会第三十二次会议和第\n三届监事会第二十七次会议，审议通过了《关于注销部分已授予尚未行权的股票期权\n的议案》，由于2021年激励计划中4名获授股票期权的激励对象因离职，已不满足行\n权条件，该部分激励对象已获授但尚未行权的股票期权共计34,330份应予以注销；除\n前述离职的4名激励对象外，2021年激励计划中有309名获授股票期权的激励对象截\n止股票期权的第二个行权期届满(2024年11月18日)未行权，公司拟对该部分激励对\n象已获授但尚未行权的股票期权共计1,009,290份予以注销。\n综上所述，本次注销公司拟注销上述人员所持已获授但尚未行权的股票期权合计\n1,043,620份。\n基于以上核查，本所律师认为，本次注销的原因和数量符合《管理办法》以及《2021\n年激励计划》的相关规定。\n三．结论意见\n综上所述，本所律师认为，截至本法律意见书出具之日，公司本次注销事项已经取得\n励计划》的相关规定。\n21SH3110037/LS/jwj/cm/D8"
+    },
+    {
+      "page_no": 7,
+      "width_px": 1654,
+      "height_px": 2340,
+      "render_dpi": 200,
+      "elapsed_seconds": 12.541,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.7998,
+      "block_count": 18,
+      "text_char_count": 191,
+      "blocks": [
+        {
+          "block_id": "p7-b000",
+          "page_no": 7,
+          "bbox": [
+            193.0,
+            106.0,
+            404.0,
+            192.0
+          ],
+          "confidence": 0.7763,
+          "text": "LLNKS",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b001",
+          "page_no": 7,
+          "bbox": [
+            271.0,
+            167.0,
+            395.0,
+            190.0
+          ],
+          "confidence": 0.8116,
+          "text": "MLawOffices",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b002",
+          "page_no": 7,
+          "bbox": [
+            197.0,
+            199.0,
+            396.0,
+            225.0
+          ],
+          "confidence": 0.8724,
+          "text": "通力律师事务所",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b003",
+          "page_no": 7,
+          "bbox": [
+            198.0,
+            336.0,
+            1445.0,
+            372.0
+          ],
+          "confidence": 0.9278,
+          "text": "（以下无正文，为《关于宁德时代新能源科技股份有限公司2021年股票期权与限制性股票激",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b004",
+          "page_no": 7,
+          "bbox": [
+            201.0,
+            402.0,
+            1190.0,
+            432.0
+          ],
+          "confidence": 0.9283,
+          "text": "励计划注销部分已获授但尚未行权的股票期权的法律意见书》之签署页）",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b005",
+          "page_no": 7,
+          "bbox": [
+            263.0,
+            519.0,
+            655.0,
+            549.0
+          ],
+          "confidence": 0.8293,
+          "text": "本法律意见书正本一式四份。",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b006",
+          "page_no": 7,
+          "bbox": [
+            339.0,
+            570.0,
+            442.0,
+            612.0
+          ],
+          "confidence": 0.7297,
+          "text": "LAW",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b007",
+          "page_no": 7,
+          "bbox": [
+            447.0,
+            579.0,
+            521.0,
+            638.0
+          ],
+          "confidence": 0.6589,
+          "text": "OF",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b008",
+          "page_no": 7,
+          "bbox": [
+            301.0,
+            660.0,
+            515.0,
+            702.0
+          ],
+          "confidence": 0.7433,
+          "text": "上海市通九律狮名所",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b009",
+          "page_no": 7,
+          "bbox": [
+            259.0,
+            690.0,
+            576.0,
+            723.0
+          ],
+          "confidence": 0.8706,
+          "text": "上海市通力律师事务所",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b010",
+          "page_no": 7,
+          "bbox": [
+            901.0,
+            690.0,
+            1089.0,
+            722.0
+          ],
+          "confidence": 0.8517,
+          "text": "事务所负责人",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b011",
+          "page_no": 7,
+          "bbox": [
+            901.0,
+            861.0,
+            1093.0,
+            896.0
+          ],
+          "confidence": 0.7776,
+          "text": "韩炯律师",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b012",
+          "page_no": 7,
+          "bbox": [
+            900.0,
+            1035.0,
+            1029.0,
+            1069.0
+          ],
+          "confidence": 0.7136,
+          "text": "经办律师",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b013",
+          "page_no": 7,
+          "bbox": [
+            900.0,
+            1207.0,
+            1002.0,
+            1241.0
+          ],
+          "confidence": 0.7483,
+          "text": "王利民",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b014",
+          "page_no": 7,
+          "bbox": [
+            1022.0,
+            1207.0,
+            1093.0,
+            1240.0
+          ],
+          "confidence": 0.6664,
+          "text": "律师",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b015",
+          "page_no": 7,
+          "bbox": [
+            900.0,
+            1379.0,
+            1092.0,
+            1413.0
+          ],
+          "confidence": 0.731,
+          "text": "李琼律师",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b016",
+          "page_no": 7,
+          "bbox": [
+            900.0,
+            1551.0,
+            1280.0,
+            1587.0
+          ],
+          "confidence": 0.8179,
+          "text": "二O二四年十二月十日",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p7-b017",
+          "page_no": 7,
+          "bbox": [
+            197.0,
+            2204.0,
+            462.0,
+            2227.0
+          ],
+          "confidence": 0.9425,
+          "text": "21SH3110037/LS/jwj/cm/D8",
+          "reading_order": 17,
+          "block_type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p7-t00",
+          "page_no": 7,
+          "bbox": [
+            259.0,
+            690.0,
+            1089.0,
+            723.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p7-b009",
+                "col_index": 0,
+                "text": "上海市通力律师事务所",
+                "confidence": 0.8706,
+                "bbox": [
+                  259.0,
+                  690.0,
+                  576.0,
+                  723.0
+                ]
+              },
+              {
+                "block_id": "p7-b010",
+                "col_index": 1,
+                "text": "事务所负责人",
+                "confidence": 0.8517,
+                "bbox": [
+                  901.0,
+                  690.0,
+                  1089.0,
+                  722.0
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "table_id": "p7-t01",
+          "page_no": 7,
+          "bbox": [
+            900.0,
+            1207.0,
+            1093.0,
+            1241.0
+          ],
+          "n_rows": 1,
+          "n_cols": 2,
+          "reconstruction": "ocr_box_heuristic",
+          "rows": [
+            [
+              {
+                "block_id": "p7-b013",
+                "col_index": 0,
+                "text": "王利民",
+                "confidence": 0.7483,
+                "bbox": [
+                  900.0,
+                  1207.0,
+                  1002.0,
+                  1241.0
+                ]
+              },
+              {
+                "block_id": "p7-b014",
+                "col_index": 1,
+                "text": "律师",
+                "confidence": 0.6664,
+                "bbox": [
+                  1022.0,
+                  1207.0,
+                  1093.0,
+                  1240.0
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p7-n000",
+          "page_no": 7,
+          "block_id": "p7-b017",
+          "raw": "21",
+          "number": 21.0,
+          "kind": "number",
+          "context": "21SH3110037/",
+          "bbox": [
+            197.0,
+            2204.0,
+            462.0,
+            2227.0
+          ],
+          "confidence": 0.9425
+        },
+        {
+          "number_id": "p7-n001",
+          "page_no": 7,
+          "block_id": "p7-b017",
+          "raw": "3110037",
+          "number": 3110037.0,
+          "kind": "number",
+          "context": "21SH3110037/LS/jwj/cm",
+          "bbox": [
+            197.0,
+            2204.0,
+            462.0,
+            2227.0
+          ],
+          "confidence": 0.9425
+        },
+        {
+          "number_id": "p7-n002",
+          "page_no": 7,
+          "block_id": "p7-b017",
+          "raw": "8",
+          "number": 8.0,
+          "kind": "number",
+          "context": "S/jwj/cm/D8",
+          "bbox": [
+            197.0,
+            2204.0,
+            462.0,
+            2227.0
+          ],
+          "confidence": 0.9425
+        }
+      ],
+      "page_text": "LLNKS\nMLawOffices\n通力律师事务所\n（以下无正文，为《关于宁德时代新能源科技股份有限公司2021年股票期权与限制性股票激\n励计划注销部分已获授但尚未行权的股票期权的法律意见书》之签署页）\n本法律意见书正本一式四份。\nLAW\nOF\n上海市通九律狮名所\n上海市通力律师事务所\n事务所负责人\n韩炯律师\n经办律师\n王利民\n律师\n李琼律师\n二O二四年十二月十日\n21SH3110037/LS/jwj/cm/D8"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "p1-t00",
+      "page_no": 1,
+      "bbox": [
+        197.0,
+        103.0,
+        1451.0,
+        307.0
+      ],
+      "n_rows": 7,
+      "n_cols": 3,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p1-b000",
+            "col_index": 0,
+            "text": "上海",
+            "confidence": 0.6629,
+            "bbox": [
+              879.0,
+              113.0,
+              932.0,
+              139.0
+            ]
+          },
+          {
+            "block_id": "p1-b001",
+            "col_index": 1,
+            "text": "SHANGHAI",
+            "confidence": 0.8375,
+            "bbox": [
+              1208.0,
+              114.0,
+              1317.0,
+              137.0
+            ]
+          },
+          null
+        ],
+        [
+          {
+            "block_id": "p1-b002",
+            "col_index": 0,
+            "text": "LLNKS",
+            "confidence": 0.7502,
+            "bbox": [
+              197.0,
+              103.0,
+              500.0,
+              216.0
+            ]
+          },
+          {
+            "block_id": "p1-b003",
+            "col_index": 1,
+            "text": "上海市银城中路68号",
+            "confidence": 0.9079,
+            "bbox": [
+              881.0,
+              148.0,
+              1058.0,
+              171.0
+            ]
+          },
+          {
+            "block_id": "p1-b004",
+            "col_index": 2,
+            "text": "19F,ONEUJIAZU",
+            "confidence": 0.7329,
+            "bbox": [
+              1208.0,
+              148.0,
+              1360.0,
+              171.0
+            ]
+          }
+        ],
+        [
+          {
+            "block_id": "p1-b005",
+            "col_index": 0,
+            "text": "时代金融中心19楼",
+            "confidence": 0.8669,
+            "bbox": [
+              878.0,
+              172.0,
+              1034.0,
+              198.0
+            ]
+          },
+          {
+            "block_id": "p1-b006",
+            "col_index": 1,
+            "text": "68YinChengRoadMiddle",
+            "confidence": 0.9233,
+            "bbox": [
+              1207.0,
+              173.0,
+              1449.0,
+              198.0
+            ]
+          },
+          null
+        ],
+        [
+          {
+            "block_id": "p1-b007",
+            "col_index": 0,
+            "text": "/LawOffices",
+            "confidence": 0.8384,
+            "bbox": [
+              309.0,
+              186.0,
+              490.0,
+              217.0
+            ]
+          },
+          {
+            "block_id": "p1-b008",
+            "col_index": 1,
+            "text": "邮编：200120",
+            "confidence": 0.8634,
+            "bbox": [
+              879.0,
+              197.0,
+              992.0,
+              224.0
+            ]
+          },
+          {
+            "block_id": "p1-b009",
+            "col_index": 2,
+            "text": "Shanghai200120P.R.China",
+            "confidence": 0.8674,
+            "bbox": [
+              1208.0,
+              201.0,
+              1451.0,
+              224.0
+            ]
+          }
+        ],
+        [
+          {
+            "block_id": "p1-b010",
+            "col_index": 0,
+            "text": "电话：+862131358666",
+            "confidence": 0.8911,
+            "bbox": [
+              882.0,
+              225.0,
+              1084.0,
+              245.0
+            ]
+          },
+          {
+            "block_id": "p1-b011",
+            "col_index": 1,
+            "text": "T: +862131358666",
+            "confidence": 0.8749,
+            "bbox": [
+              1207.0,
+              225.0,
+              1381.0,
+              248.0
+            ]
+          },
+          null
+        ],
+        [
+          {
+            "block_id": "p1-b012",
+            "col_index": 0,
+            "text": "通力律师事务所",
+            "confidence": 0.8695,
+            "bbox": [
+              203.0,
+              236.0,
+              487.0,
+              266.0
+            ]
+          },
+          {
+            "block_id": "p1-b013",
+            "col_index": 1,
+            "text": "传真：+862131358600",
+            "confidence": 0.8553,
+            "bbox": [
+              879.0,
+              249.0,
+              1085.0,
+              272.0
+            ]
+          },
+          {
+            "block_id": "p1-b014",
+            "col_index": 2,
+            "text": "F:+862131358600",
+            "confidence": 0.8781,
+            "bbox": [
+              1206.0,
+              251.0,
+              1379.0,
+              274.0
+            ]
+          }
+        ],
+        [
+          {
+            "block_id": "p1-b015",
+            "col_index": 0,
+            "text": "master@llinkslaw.com",
+            "confidence": 0.8791,
+            "bbox": [
+              878.0,
+              280.0,
+              1093.0,
+              307.0
+            ]
+          },
+          {
+            "block_id": "p1-b016",
+            "col_index": 1,
+            "text": "www.linkslaw.com",
+            "confidence": 0.8502,
+            "bbox": [
+              1208.0,
+              282.0,
+              1384.0,
+              306.0
+            ]
+          },
+          null
+        ]
+      ]
+    },
+    {
+      "table_id": "p1-t01",
+      "page_no": 1,
+      "bbox": [
+        196.0,
+        2201.0,
+        1449.0,
+        2227.0
+      ],
+      "n_rows": 1,
+      "n_cols": 5,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p1-b039",
+            "col_index": 0,
+            "text": "上海SHANGHAI",
+            "confidence": 0.8609,
+            "bbox": [
+              196.0,
+              2204.0,
+              349.0,
+              2224.0
+            ]
+          },
+          {
+            "block_id": "p1-b040",
+            "col_index": 1,
+            "text": "北京 BEIJING",
+            "confidence": 0.7773,
+            "bbox": [
+              475.0,
+              2202.0,
+              603.0,
+              2225.0
+            ]
+          },
+          {
+            "block_id": "p1-b041",
+            "col_index": 2,
+            "text": "深圳 SHENZHEN",
+            "confidence": 0.8249,
+            "bbox": [
+              729.0,
+              2201.0,
+              884.0,
+              2226.0
+            ]
+          },
+          {
+            "block_id": "p1-b042",
+            "col_index": 3,
+            "text": "香港HONG KONG",
+            "confidence": 0.8673,
+            "bbox": [
+              1011.0,
+              2203.0,
+              1187.0,
+              2226.0
+            ]
+          },
+          {
+            "block_id": "p1-b043",
+            "col_index": 4,
+            "text": "伦敦LONDON",
+            "confidence": 0.8693,
+            "bbox": [
+              1315.0,
+              2203.0,
+              1449.0,
+              2227.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p2-t00",
+      "page_no": 2,
+      "bbox": [
+        259.0,
+        946.0,
+        1443.0,
+        975.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p2-b011",
+            "col_index": 0,
+            "text": "1.月",
+            "confidence": 0.691,
+            "bbox": [
+              259.0,
+              947.0,
+              346.0,
+              975.0
+            ]
+          },
+          {
+            "block_id": "p2-b012",
+            "col_index": 1,
+            "text": "所有提交予本所的文件中的所有签署、盖章及印章都是真实的，所有作为正本提",
+            "confidence": 0.8978,
+            "bbox": [
+              331.0,
+              946.0,
+              1443.0,
+              974.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p2-t01",
+      "page_no": 2,
+      "bbox": [
+        255.0,
+        1122.0,
+        1262.0,
+        1157.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p2-b014",
+            "col_index": 0,
+            "text": "2.",
+            "confidence": 0.5007,
+            "bbox": [
+              255.0,
+              1122.0,
+              292.0,
+              1157.0
+            ]
+          },
+          {
+            "block_id": "p2-b015",
+            "col_index": 1,
+            "text": "所有提交予本所的文件中所述的全部事实都是真实、准确、完整的；",
+            "confidence": 0.8899,
+            "bbox": [
+              333.0,
+              1123.0,
+              1262.0,
+              1156.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p2-t02",
+      "page_no": 2,
+      "bbox": [
+        254.0,
+        1239.0,
+        1445.0,
+        1273.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p2-b016",
+            "col_index": 0,
+            "text": "3.",
+            "confidence": 0.5695,
+            "bbox": [
+              254.0,
+              1239.0,
+              292.0,
+              1273.0
+            ]
+          },
+          {
+            "block_id": "p2-b017",
+            "col_index": 1,
+            "text": "各项提交予本所的文件的签署人均具有完全民事行为能力，并且其签署行为已获",
+            "confidence": 0.9377,
+            "bbox": [
+              332.0,
+              1242.0,
+              1445.0,
+              1270.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p2-t03",
+      "page_no": 2,
+      "bbox": [
+        255.0,
+        1420.0,
+        1441.0,
+        1452.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p2-b019",
+            "col_index": 0,
+            "text": "4.",
+            "confidence": 0.5524,
+            "bbox": [
+              255.0,
+              1420.0,
+              339.0,
+              1452.0
+            ]
+          },
+          {
+            "block_id": "p2-b020",
+            "col_index": 1,
+            "text": "所有提交给本所的复印件是同原件一致的，并且这些文件的原件均是真实、准确、",
+            "confidence": 0.9309,
+            "bbox": [
+              331.0,
+              1422.0,
+              1441.0,
+              1450.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p3-t00",
+      "page_no": 3,
+      "bbox": [
+        269.0,
+        758.0,
+        1443.0,
+        795.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p3-b008",
+            "col_index": 0,
+            "text": "(一)",
+            "confidence": 0.6432,
+            "bbox": [
+              269.0,
+              758.0,
+              337.0,
+              795.0
+            ]
+          },
+          {
+            "block_id": "p3-b009",
+            "col_index": 1,
+            "text": "2021年10月26日，公司召开第二届董事会第三十六次会议，审议通过了《关",
+            "confidence": 0.9263,
+            "bbox": [
+              371.0,
+              758.0,
+              1443.0,
+              790.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p3-t01",
+      "page_no": 3,
+      "bbox": [
+        269.0,
+        1125.0,
+        1441.0,
+        1162.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p3-b014",
+            "col_index": 0,
+            "text": "(二)",
+            "confidence": 0.6767,
+            "bbox": [
+              269.0,
+              1125.0,
+              334.0,
+              1162.0
+            ]
+          },
+          {
+            "block_id": "p3-b015",
+            "col_index": 1,
+            "text": "2021年10月26日，公司召开第二届监事会第二十六次会议，审议通过了《关",
+            "confidence": 0.9322,
+            "bbox": [
+              370.0,
+              1125.0,
+              1441.0,
+              1157.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p3-t02",
+      "page_no": 3,
+      "bbox": [
+        268.0,
+        1856.0,
+        1440.0,
+        1894.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p3-b025",
+            "col_index": 0,
+            "text": "(四)",
+            "confidence": 0.7443,
+            "bbox": [
+              268.0,
+              1856.0,
+              329.0,
+              1894.0
+            ]
+          },
+          {
+            "block_id": "p3-b026",
+            "col_index": 1,
+            "text": "2021年11月12日，公司召开2021年第二次临时股东大会，审议通过了《关",
+            "confidence": 0.9012,
+            "bbox": [
+              368.0,
+              1858.0,
+              1440.0,
+              1890.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t00",
+      "page_no": 4,
+      "bbox": [
+        271.0,
+        585.0,
+        1442.0,
+        619.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b006",
+            "col_index": 0,
+            "text": "(五)",
+            "confidence": 0.7038,
+            "bbox": [
+              271.0,
+              585.0,
+              332.0,
+              619.0
+            ]
+          },
+          {
+            "block_id": "p4-b007",
+            "col_index": 1,
+            "text": "2021年11月19日，公司分别召开第二届董事会第四十次会议和第二届监事",
+            "confidence": 0.9066,
+            "bbox": [
+              371.0,
+              585.0,
+              1442.0,
+              617.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p4-t01",
+      "page_no": 4,
+      "bbox": [
+        265.0,
+        1932.0,
+        1436.0,
+        1970.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p4-b026",
+            "col_index": 0,
+            "text": "(八)",
+            "confidence": 0.7451,
+            "bbox": [
+              265.0,
+              1932.0,
+              326.0,
+              1970.0
+            ]
+          },
+          {
+            "block_id": "p4-b027",
+            "col_index": 1,
+            "text": "2023年10月19日，公司分别召开第三届董事会第二十四次会议和第三届监",
+            "confidence": 0.9118,
+            "bbox": [
+              366.0,
+              1933.0,
+              1436.0,
+              1966.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p7-t00",
+      "page_no": 7,
+      "bbox": [
+        259.0,
+        690.0,
+        1089.0,
+        723.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p7-b009",
+            "col_index": 0,
+            "text": "上海市通力律师事务所",
+            "confidence": 0.8706,
+            "bbox": [
+              259.0,
+              690.0,
+              576.0,
+              723.0
+            ]
+          },
+          {
+            "block_id": "p7-b010",
+            "col_index": 1,
+            "text": "事务所负责人",
+            "confidence": 0.8517,
+            "bbox": [
+              901.0,
+              690.0,
+              1089.0,
+              722.0
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "table_id": "p7-t01",
+      "page_no": 7,
+      "bbox": [
+        900.0,
+        1207.0,
+        1093.0,
+        1241.0
+      ],
+      "n_rows": 1,
+      "n_cols": 2,
+      "reconstruction": "ocr_box_heuristic",
+      "rows": [
+        [
+          {
+            "block_id": "p7-b013",
+            "col_index": 0,
+            "text": "王利民",
+            "confidence": 0.7483,
+            "bbox": [
+              900.0,
+              1207.0,
+              1002.0,
+              1241.0
+            ]
+          },
+          {
+            "block_id": "p7-b014",
+            "col_index": 1,
+            "text": "律师",
+            "confidence": 0.6664,
+            "bbox": [
+              1022.0,
+              1207.0,
+              1093.0,
+              1240.0
+            ]
+          }
+        ]
+      ]
+    }
+  ],
+  "amounts": [],
+  "numeric_tokens": [
+    {
+      "number_id": "p1-n000",
+      "page_no": 1,
+      "block_id": "p1-b003",
+      "raw": "68",
+      "number": 68.0,
+      "kind": "number",
+      "context": "上海市银城中路68号",
+      "bbox": [
+        881.0,
+        148.0,
+        1058.0,
+        171.0
+      ],
+      "confidence": 0.9079
+    },
+    {
+      "number_id": "p1-n001",
+      "page_no": 1,
+      "block_id": "p1-b004",
+      "raw": "19",
+      "number": 19.0,
+      "kind": "number",
+      "context": "19F,ONEUJIAZ",
+      "bbox": [
+        1208.0,
+        148.0,
+        1360.0,
+        171.0
+      ],
+      "confidence": 0.7329
+    },
+    {
+      "number_id": "p1-n002",
+      "page_no": 1,
+      "block_id": "p1-b005",
+      "raw": "19",
+      "number": 19.0,
+      "kind": "number",
+      "context": "时代金融中心19楼",
+      "bbox": [
+        878.0,
+        172.0,
+        1034.0,
+        198.0
+      ],
+      "confidence": 0.8669
+    },
+    {
+      "number_id": "p1-n003",
+      "page_no": 1,
+      "block_id": "p1-b006",
+      "raw": "68",
+      "number": 68.0,
+      "kind": "number",
+      "context": "68YinChengRo",
+      "bbox": [
+        1207.0,
+        173.0,
+        1449.0,
+        198.0
+      ],
+      "confidence": 0.9233
+    },
+    {
+      "number_id": "p1-n004",
+      "page_no": 1,
+      "block_id": "p1-b008",
+      "raw": "200120",
+      "number": 200120.0,
+      "kind": "number",
+      "context": "邮编：200120",
+      "bbox": [
+        879.0,
+        197.0,
+        992.0,
+        224.0
+      ],
+      "confidence": 0.8634
+    },
+    {
+      "number_id": "p1-n005",
+      "page_no": 1,
+      "block_id": "p1-b009",
+      "raw": "200120",
+      "number": 200120.0,
+      "kind": "number",
+      "context": "Shanghai200120P.R.China",
+      "bbox": [
+        1208.0,
+        201.0,
+        1451.0,
+        224.0
+      ],
+      "confidence": 0.8674
+    },
+    {
+      "number_id": "p1-n006",
+      "page_no": 1,
+      "block_id": "p1-b010",
+      "raw": "862131358666",
+      "number": 862131358666.0,
+      "kind": "number",
+      "context": "电话：+862131358666",
+      "bbox": [
+        882.0,
+        225.0,
+        1084.0,
+        245.0
+      ],
+      "confidence": 0.8911
+    },
+    {
+      "number_id": "p1-n007",
+      "page_no": 1,
+      "block_id": "p1-b011",
+      "raw": "862131358666",
+      "number": 862131358666.0,
+      "kind": "number",
+      "context": "T: +862131358666",
+      "bbox": [
+        1207.0,
+        225.0,
+        1381.0,
+        248.0
+      ],
+      "confidence": 0.8749
+    },
+    {
+      "number_id": "p1-n008",
+      "page_no": 1,
+      "block_id": "p1-b013",
+      "raw": "862131358600",
+      "number": 862131358600.0,
+      "kind": "number",
+      "context": "传真：+862131358600",
+      "bbox": [
+        879.0,
+        249.0,
+        1085.0,
+        272.0
+      ],
+      "confidence": 0.8553
+    },
+    {
+      "number_id": "p1-n009",
+      "page_no": 1,
+      "block_id": "p1-b014",
+      "raw": "862131358600",
+      "number": 862131358600.0,
+      "kind": "number",
+      "context": "F:+862131358600",
+      "bbox": [
+        1206.0,
+        251.0,
+        1379.0,
+        274.0
+      ],
+      "confidence": 0.8781
+    },
+    {
+      "number_id": "p1-n010",
+      "page_no": 1,
+      "block_id": "p1-b038",
+      "raw": "21",
+      "number": 21.0,
+      "kind": "number",
+      "context": "21SH3110037/",
+      "bbox": [
+        198.0,
+        2131.0,
+        459.0,
+        2154.0
+      ],
+      "confidence": 0.9286
+    },
+    {
+      "number_id": "p1-n011",
+      "page_no": 1,
+      "block_id": "p1-b038",
+      "raw": "3110037",
+      "number": 3110037.0,
+      "kind": "number",
+      "context": "21SH3110037/LS/jwj/cm",
+      "bbox": [
+        198.0,
+        2131.0,
+        459.0,
+        2154.0
+      ],
+      "confidence": 0.9286
+    },
+    {
+      "number_id": "p1-n012",
+      "page_no": 1,
+      "block_id": "p1-b038",
+      "raw": "8",
+      "number": 8.0,
+      "kind": "number",
+      "context": "S/jwj/cm/D8",
+      "bbox": [
+        198.0,
+        2131.0,
+        459.0,
+        2154.0
+      ],
+      "confidence": 0.9286
+    },
+    {
+      "number_id": "p2-n000",
+      "page_no": 2,
+      "block_id": "p2-b003",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "得到公司如下保证：（1)其已向本所提供了出",
+      "bbox": [
+        262.0,
+        335.0,
+        1447.0,
+        367.0
+      ],
+      "confidence": 0.8996
+    },
+    {
+      "number_id": "p2-n001",
+      "page_no": 2,
+      "block_id": "p2-b005",
+      "raw": "2",
+      "number": 2.0,
+      "kind": "number",
+      "context": "实、完整、准确；（2)其已向本所提供或披",
+      "bbox": [
+        197.0,
+        460.0,
+        1448.0,
+        492.0
+      ],
+      "confidence": 0.9217
+    },
+    {
+      "number_id": "p2-n002",
+      "page_no": 2,
+      "block_id": "p2-b006",
+      "raw": "3",
+      "number": 3.0,
+      "kind": "number",
+      "context": "实、准确、完整的；（3)其向本所提交的各项",
+      "bbox": [
+        198.0,
+        522.0,
+        1446.0,
+        554.0
+      ],
+      "confidence": 0.9038
+    },
+    {
+      "number_id": "p2-n003",
+      "page_no": 2,
+      "block_id": "p2-b008",
+      "raw": "4",
+      "number": 4.0,
+      "kind": "number",
+      "context": "印件与原件相符；（4)其向本所提交的各项",
+      "bbox": [
+        199.0,
+        646.0,
+        1443.0,
+        678.0
+      ],
+      "confidence": 0.926
+    },
+    {
+      "number_id": "p2-n004",
+      "page_no": 2,
+      "block_id": "p2-b011",
+      "raw": "1.",
+      "number": 1.0,
+      "kind": "number",
+      "context": "1.月",
+      "bbox": [
+        259.0,
+        947.0,
+        346.0,
+        975.0
+      ],
+      "confidence": 0.691
+    },
+    {
+      "number_id": "p2-n005",
+      "page_no": 2,
+      "block_id": "p2-b014",
+      "raw": "2.",
+      "number": 2.0,
+      "kind": "number",
+      "context": "2.",
+      "bbox": [
+        255.0,
+        1122.0,
+        292.0,
+        1157.0
+      ],
+      "confidence": 0.5007
+    },
+    {
+      "number_id": "p2-n006",
+      "page_no": 2,
+      "block_id": "p2-b016",
+      "raw": "3.",
+      "number": 3.0,
+      "kind": "number",
+      "context": "3.",
+      "bbox": [
+        254.0,
+        1239.0,
+        292.0,
+        1273.0
+      ],
+      "confidence": 0.5695
+    },
+    {
+      "number_id": "p2-n007",
+      "page_no": 2,
+      "block_id": "p2-b019",
+      "raw": "4.",
+      "number": 4.0,
+      "kind": "number",
+      "context": "4.",
+      "bbox": [
+        255.0,
+        1420.0,
+        339.0,
+        1452.0
+      ],
+      "confidence": 0.5524
+    },
+    {
+      "number_id": "p2-n008",
+      "page_no": 2,
+      "block_id": "p2-b028",
+      "raw": "21",
+      "number": 21.0,
+      "kind": "number",
+      "context": "21SH3110037/",
+      "bbox": [
+        194.0,
+        2203.0,
+        459.0,
+        2226.0
+      ],
+      "confidence": 0.8611
+    },
+    {
+      "number_id": "p2-n009",
+      "page_no": 2,
+      "block_id": "p2-b028",
+      "raw": "3110037",
+      "number": 3110037.0,
+      "kind": "number",
+      "context": "21SH3110037/LS/jwj/cm",
+      "bbox": [
+        194.0,
+        2203.0,
+        459.0,
+        2226.0
+      ],
+      "confidence": 0.8611
+    },
+    {
+      "number_id": "p2-n010",
+      "page_no": 2,
+      "block_id": "p2-b028",
+      "raw": "8",
+      "number": 8.0,
+      "kind": "number",
+      "context": "S/jwj/cm/D8",
+      "bbox": [
+        194.0,
+        2203.0,
+        459.0,
+        2226.0
+      ],
+      "confidence": 0.8611
+    },
+    {
+      "number_id": "p3-n000",
+      "page_no": 3,
+      "block_id": "p3-b009",
+      "raw": "10",
+      "number": 10.0,
+      "kind": "number",
+      "context": "2021年10月26日，公司召开第",
+      "bbox": [
+        371.0,
+        758.0,
+        1443.0,
+        790.0
+      ],
+      "confidence": 0.9263
+    },
+    {
+      "number_id": "p3-n001",
+      "page_no": 3,
+      "block_id": "p3-b009",
+      "raw": "26",
+      "number": 26.0,
+      "kind": "number",
+      "context": "2021年10月26日，公司召开第二届董",
+      "bbox": [
+        371.0,
+        758.0,
+        1443.0,
+        790.0
+      ],
+      "confidence": 0.9263
+    },
+    {
+      "number_id": "p3-n002",
+      "page_no": 3,
+      "block_id": "p3-b012",
+      "raw": "2021",
+      "number": 2021.0,
+      "kind": "number",
+      "context": "相关事宜的议案》等与2021",
+      "bbox": [
+        387.0,
+        946.0,
+        1439.0,
+        977.0
+      ],
+      "confidence": 0.9396
+    },
+    {
+      "number_id": "p3-n003",
+      "page_no": 3,
+      "block_id": "p3-b015",
+      "raw": "10",
+      "number": 10.0,
+      "kind": "number",
+      "context": "2021年10月26日，公司召开第",
+      "bbox": [
+        370.0,
+        1125.0,
+        1441.0,
+        1157.0
+      ],
+      "confidence": 0.9322
+    },
+    {
+      "number_id": "p3-n004",
+      "page_no": 3,
+      "block_id": "p3-b015",
+      "raw": "26",
+      "number": 26.0,
+      "kind": "number",
+      "context": "2021年10月26日，公司召开第二届监",
+      "bbox": [
+        370.0,
+        1125.0,
+        1441.0,
+        1157.0
+      ],
+      "confidence": 0.9322
+    },
+    {
+      "number_id": "p3-n005",
+      "page_no": 3,
+      "block_id": "p3-b021",
+      "raw": "11",
+      "number": 11.0,
+      "kind": "number",
+      "context": "象名单》。2021年11月8",
+      "bbox": [
+        370.0,
+        1554.0,
+        1443.0,
+        1585.0
+      ],
+      "confidence": 0.93
+    },
+    {
+      "number_id": "p3-n006",
+      "page_no": 3,
+      "block_id": "p3-b021",
+      "raw": "8",
+      "number": 8.0,
+      "kind": "number",
+      "context": "》。2021年11月8",
+      "bbox": [
+        370.0,
+        1554.0,
+        1443.0,
+        1585.0
+      ],
+      "confidence": 0.93
+    },
+    {
+      "number_id": "p3-n007",
+      "page_no": 3,
+      "block_id": "p3-b026",
+      "raw": "11",
+      "number": 11.0,
+      "kind": "number",
+      "context": "2021年11月12日，公司召开2",
+      "bbox": [
+        368.0,
+        1858.0,
+        1440.0,
+        1890.0
+      ],
+      "confidence": 0.9012
+    },
+    {
+      "number_id": "p3-n008",
+      "page_no": 3,
+      "block_id": "p3-b026",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "2021年11月12日，公司召开2021",
+      "bbox": [
+        368.0,
+        1858.0,
+        1440.0,
+        1890.0
+      ],
+      "confidence": 0.9012
+    },
+    {
+      "number_id": "p3-n009",
+      "page_no": 3,
+      "block_id": "p3-b030",
+      "raw": "21",
+      "number": 21.0,
+      "kind": "number",
+      "context": "21SH3110037/",
+      "bbox": [
+        192.0,
+        2202.0,
+        457.0,
+        2225.0
+      ],
+      "confidence": 0.9166
+    },
+    {
+      "number_id": "p3-n010",
+      "page_no": 3,
+      "block_id": "p3-b030",
+      "raw": "3110037",
+      "number": 3110037.0,
+      "kind": "number",
+      "context": "21SH3110037/LS/jwj/cm",
+      "bbox": [
+        192.0,
+        2202.0,
+        457.0,
+        2225.0
+      ],
+      "confidence": 0.9166
+    },
+    {
+      "number_id": "p3-n011",
+      "page_no": 3,
+      "block_id": "p3-b030",
+      "raw": "8",
+      "number": 8.0,
+      "kind": "number",
+      "context": "S/jwj/cm/D8",
+      "bbox": [
+        192.0,
+        2202.0,
+        457.0,
+        2225.0
+      ],
+      "confidence": 0.9166
+    },
+    {
+      "number_id": "p4-n000",
+      "page_no": 4,
+      "block_id": "p4-b007",
+      "raw": "11",
+      "number": 11.0,
+      "kind": "number",
+      "context": "2021年11月19日，公司分别召",
+      "bbox": [
+        371.0,
+        585.0,
+        1442.0,
+        617.0
+      ],
+      "confidence": 0.9066
+    },
+    {
+      "number_id": "p4-n001",
+      "page_no": 4,
+      "block_id": "p4-b007",
+      "raw": "19",
+      "number": 19.0,
+      "kind": "number",
+      "context": "2021年11月19日，公司分别召开第二",
+      "bbox": [
+        371.0,
+        585.0,
+        1442.0,
+        617.0
+      ],
+      "confidence": 0.9066
+    },
+    {
+      "number_id": "p4-n002",
+      "page_no": 4,
+      "block_id": "p4-b015",
+      "raw": "2021",
+      "number": 2021.0,
+      "kind": "number",
+      "context": "票的议案》《关于注销2021",
+      "bbox": [
+        370.0,
+        1137.0,
+        1437.0,
+        1170.0
+      ],
+      "confidence": 0.9421
+    },
+    {
+      "number_id": "p4-n003",
+      "page_no": 4,
+      "block_id": "p4-b027",
+      "raw": "10",
+      "number": 10.0,
+      "kind": "number",
+      "context": "2023年10月19日，公司分别召",
+      "bbox": [
+        366.0,
+        1933.0,
+        1436.0,
+        1966.0
+      ],
+      "confidence": 0.9118
+    },
+    {
+      "number_id": "p4-n004",
+      "page_no": 4,
+      "block_id": "p4-b027",
+      "raw": "19",
+      "number": 19.0,
+      "kind": "number",
+      "context": "2023年10月19日，公司分别召开第三",
+      "bbox": [
+        366.0,
+        1933.0,
+        1436.0,
+        1966.0
+      ],
+      "confidence": 0.9118
+    },
+    {
+      "number_id": "p4-n005",
+      "page_no": 4,
+      "block_id": "p4-b030",
+      "raw": "21",
+      "number": 21.0,
+      "kind": "number",
+      "context": "21SH3110037/",
+      "bbox": [
+        190.0,
+        2201.0,
+        453.0,
+        2224.0
+      ],
+      "confidence": 0.9116
+    },
+    {
+      "number_id": "p4-n006",
+      "page_no": 4,
+      "block_id": "p4-b030",
+      "raw": "3110037",
+      "number": 3110037.0,
+      "kind": "number",
+      "context": "21SH3110037/LS/jwj/cm",
+      "bbox": [
+        190.0,
+        2201.0,
+        453.0,
+        2224.0
+      ],
+      "confidence": 0.9116
+    },
+    {
+      "number_id": "p4-n007",
+      "page_no": 4,
+      "block_id": "p4-b030",
+      "raw": "8",
+      "number": 8.0,
+      "kind": "number",
+      "context": "S/jwj/cm/D8",
+      "bbox": [
+        190.0,
+        2201.0,
+        453.0,
+        2224.0
+      ],
+      "confidence": 0.9116
+    },
+    {
+      "number_id": "p5-n000",
+      "page_no": 5,
+      "block_id": "p5-b008",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "2023年12月11日，公司分别召",
+      "bbox": [
+        371.0,
+        608.0,
+        1439.0,
+        637.0
+      ],
+      "confidence": 0.9326
+    },
+    {
+      "number_id": "p5-n001",
+      "page_no": 5,
+      "block_id": "p5-b008",
+      "raw": "11",
+      "number": 11.0,
+      "kind": "number",
+      "context": "2023年12月11日，公司分别召开第三",
+      "bbox": [
+        371.0,
+        608.0,
+        1439.0,
+        637.0
+      ],
+      "confidence": 0.9326
+    },
+    {
+      "number_id": "p5-n002",
+      "page_no": 5,
+      "block_id": "p5-b015",
+      "raw": "10",
+      "number": 10.0,
+      "kind": "number",
+      "context": "（十一）2024年10月18日，公司分别召",
+      "bbox": [
+        272.0,
+        1189.0,
+        1438.0,
+        1220.0
+      ],
+      "confidence": 0.8934
+    },
+    {
+      "number_id": "p5-n003",
+      "page_no": 5,
+      "block_id": "p5-b015",
+      "raw": "18",
+      "number": 18.0,
+      "kind": "number",
+      "context": "一）2024年10月18日，公司分别召开第三",
+      "bbox": [
+        272.0,
+        1189.0,
+        1438.0,
+        1220.0
+      ],
+      "confidence": 0.8934
+    },
+    {
+      "number_id": "p5-n004",
+      "page_no": 5,
+      "block_id": "p5-b025",
+      "raw": "21",
+      "number": 21.0,
+      "kind": "number",
+      "context": "21SH3110037/",
+      "bbox": [
+        192.0,
+        2204.0,
+        455.0,
+        2224.0
+      ],
+      "confidence": 0.8829
+    },
+    {
+      "number_id": "p5-n005",
+      "page_no": 5,
+      "block_id": "p5-b025",
+      "raw": "3110037",
+      "number": 3110037.0,
+      "kind": "number",
+      "context": "21SH3110037/LS/jwj/cm",
+      "bbox": [
+        192.0,
+        2204.0,
+        455.0,
+        2224.0
+      ],
+      "confidence": 0.8829
+    },
+    {
+      "number_id": "p5-n006",
+      "page_no": 5,
+      "block_id": "p5-b025",
+      "raw": "8",
+      "number": 8.0,
+      "kind": "number",
+      "context": "S/jwj/cm/D8",
+      "bbox": [
+        192.0,
+        2204.0,
+        455.0,
+        2224.0
+      ],
+      "confidence": 0.8829
+    },
+    {
+      "number_id": "p6-n000",
+      "page_no": 6,
+      "block_id": "p6-b007",
+      "raw": "24",
+      "number": 24.0,
+      "kind": "number",
+      "context": "股票期权授权之日起24个月后的首个交易日起",
+      "bbox": [
+        270.0,
+        587.0,
+        1439.0,
+        618.0
+      ],
+      "confidence": 0.9004
+    },
+    {
+      "number_id": "p6-n001",
+      "page_no": 6,
+      "block_id": "p6-b007",
+      "raw": "36",
+      "number": 36.0,
+      "kind": "number",
+      "context": "分股票期权授权之日起36个",
+      "bbox": [
+        270.0,
+        587.0,
+        1439.0,
+        618.0
+      ],
+      "confidence": 0.9004
+    },
+    {
+      "number_id": "p6-n002",
+      "page_no": 6,
+      "block_id": "p6-b010",
+      "raw": "12",
+      "number": 12.0,
+      "kind": "number",
+      "context": "查，公司于2024年12月10日召开第三届董",
+      "bbox": [
+        269.0,
+        829.0,
+        1437.0,
+        860.0
+      ],
+      "confidence": 0.9391
+    },
+    {
+      "number_id": "p6-n003",
+      "page_no": 6,
+      "block_id": "p6-b010",
+      "raw": "10",
+      "number": 10.0,
+      "kind": "number",
+      "context": "司于2024年12月10日召开第三届董事会第",
+      "bbox": [
+        269.0,
+        829.0,
+        1437.0,
+        860.0
+      ],
+      "confidence": 0.9391
+    },
+    {
+      "number_id": "p6-n004",
+      "page_no": 6,
+      "block_id": "p6-b012",
+      "raw": "4",
+      "number": 4.0,
+      "kind": "number",
+      "context": "2021年激励计划中4名获授股票期权的激励",
+      "bbox": [
+        270.0,
+        954.0,
+        1437.0,
+        985.0
+      ],
+      "confidence": 0.9583
+    },
+    {
+      "number_id": "p6-n005",
+      "page_no": 6,
+      "block_id": "p6-b013",
+      "raw": "34,330",
+      "number": 34330.0,
+      "kind": "number",
+      "context": "未行权的股票期权共计34,330份应予以注销；除",
+      "bbox": [
+        268.0,
+        1016.0,
+        1439.0,
+        1048.0
+      ],
+      "confidence": 0.9188
+    },
+    {
+      "number_id": "p6-n006",
+      "page_no": 6,
+      "block_id": "p6-b014",
+      "raw": "4",
+      "number": 4.0,
+      "kind": "number",
+      "context": "前述离职的4名激励对象外，202",
+      "bbox": [
+        270.0,
+        1078.0,
+        1440.0,
+        1109.0
+      ],
+      "confidence": 0.9243
+    },
+    {
+      "number_id": "p6-n007",
+      "page_no": 6,
+      "block_id": "p6-b014",
+      "raw": "309",
+      "number": 309.0,
+      "kind": "number",
+      "context": "021年激励计划中有309名获授股票期权的激励",
+      "bbox": [
+        270.0,
+        1078.0,
+        1440.0,
+        1109.0
+      ],
+      "confidence": 0.9243
+    },
+    {
+      "number_id": "p6-n008",
+      "page_no": 6,
+      "block_id": "p6-b015",
+      "raw": "11",
+      "number": 11.0,
+      "kind": "number",
+      "context": "权期届满(2024年11月18日)未行权，公",
+      "bbox": [
+        269.0,
+        1139.0,
+        1439.0,
+        1174.0
+      ],
+      "confidence": 0.9311
+    },
+    {
+      "number_id": "p6-n009",
+      "page_no": 6,
+      "block_id": "p6-b015",
+      "raw": "18",
+      "number": 18.0,
+      "kind": "number",
+      "context": "满(2024年11月18日)未行权，公司拟对",
+      "bbox": [
+        269.0,
+        1139.0,
+        1439.0,
+        1174.0
+      ],
+      "confidence": 0.9311
+    },
+    {
+      "number_id": "p6-n010",
+      "page_no": 6,
+      "block_id": "p6-b016",
+      "raw": "1,009,290",
+      "number": 1009290.0,
+      "kind": "number",
+      "context": "未行权的股票期权共计1,009,290份予以注销。",
+      "bbox": [
+        269.0,
+        1202.0,
+        1103.0,
+        1233.0
+      ],
+      "confidence": 0.9103
+    },
+    {
+      "number_id": "p6-n011",
+      "page_no": 6,
+      "block_id": "p6-b018",
+      "raw": "1,043,620",
+      "number": 1043620.0,
+      "kind": "number",
+      "context": "1,043,620份。",
+      "bbox": [
+        268.0,
+        1381.0,
+        463.0,
+        1414.0
+      ],
+      "confidence": 0.8635
+    },
+    {
+      "number_id": "p6-n012",
+      "page_no": 6,
+      "block_id": "p6-b019",
+      "raw": "2021",
+      "number": 2021.0,
+      "kind": "number",
+      "context": "合《管理办法》以及《2021",
+      "bbox": [
+        267.0,
+        1499.0,
+        1436.0,
+        1531.0
+      ],
+      "confidence": 0.9071
+    },
+    {
+      "number_id": "p6-n013",
+      "page_no": 6,
+      "block_id": "p6-b024",
+      "raw": "21",
+      "number": 21.0,
+      "kind": "number",
+      "context": "21SH3110037/",
+      "bbox": [
+        189.0,
+        2204.0,
+        453.0,
+        2227.0
+      ],
+      "confidence": 0.9019
+    },
+    {
+      "number_id": "p6-n014",
+      "page_no": 6,
+      "block_id": "p6-b024",
+      "raw": "3110037",
+      "number": 3110037.0,
+      "kind": "number",
+      "context": "21SH3110037/LS/jwj/cm",
+      "bbox": [
+        189.0,
+        2204.0,
+        453.0,
+        2227.0
+      ],
+      "confidence": 0.9019
+    },
+    {
+      "number_id": "p6-n015",
+      "page_no": 6,
+      "block_id": "p6-b024",
+      "raw": "8",
+      "number": 8.0,
+      "kind": "number",
+      "context": "S/jwj/cm/D8",
+      "bbox": [
+        189.0,
+        2204.0,
+        453.0,
+        2227.0
+      ],
+      "confidence": 0.9019
+    },
+    {
+      "number_id": "p7-n000",
+      "page_no": 7,
+      "block_id": "p7-b017",
+      "raw": "21",
+      "number": 21.0,
+      "kind": "number",
+      "context": "21SH3110037/",
+      "bbox": [
+        197.0,
+        2204.0,
+        462.0,
+        2227.0
+      ],
+      "confidence": 0.9425
+    },
+    {
+      "number_id": "p7-n001",
+      "page_no": 7,
+      "block_id": "p7-b017",
+      "raw": "3110037",
+      "number": 3110037.0,
+      "kind": "number",
+      "context": "21SH3110037/LS/jwj/cm",
+      "bbox": [
+        197.0,
+        2204.0,
+        462.0,
+        2227.0
+      ],
+      "confidence": 0.9425
+    },
+    {
+      "number_id": "p7-n002",
+      "page_no": 7,
+      "block_id": "p7-b017",
+      "raw": "8",
+      "number": 8.0,
+      "kind": "number",
+      "context": "S/jwj/cm/D8",
+      "bbox": [
+        197.0,
+        2204.0,
+        462.0,
+        2227.0
+      ],
+      "confidence": 0.9425
+    }
+  ],
+  "full_text": "上海\nSHANGHAI\nLLNKS\n上海市银城中路68号\n19F,ONEUJIAZU\n时代金融中心19楼\n68YinChengRoadMiddle\n/LawOffices\n邮编：200120\nShanghai200120P.R.China\n电话：+862131358666\nT: +862131358666\n通力律师事务所\n传真：+862131358600\nF:+862131358600\nmaster@llinkslaw.com\nwww.linkslaw.com\n上海市通力律师事务所\n关于宁德时代新能源科技股份有限公司\n2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权\n的股票期权的法律意见书\n致：宁德时代新能源科技股份有限公司\n敬启者：\nLA\n上海市通力律师事务所（以下简称“本所\")受宁德时代新能源科技股份有限公司（以下简\n上海市通力\n称“宁德时代”或“公司\")委托，指派王利民律师、李琼律师（以下合称“本所律师\")作为公司特聘\n专项法律顾问，就公司2021年股票期权与限制性股票激励计划（以下简称“2021年激励计\n划\"）注销部分已获授但尚未行权的股票期权（以下简称“本次注销\"）之事项，根据《中华人民共\n和国公司法》、《中华人民共和国证券法》（以下简称“《证券法》”）、中国证券监督管理委员\n会发布的《上市公司股权激励管理办法》（以下简称《管理办法》”)等法律、行政法规和其\n他规范性文件（以下合称“法律、法规和规范性文件\")以及公司《2021年股票期权与限制性股\n票激励计划(草案)》（以下简称《2021年激励计划》\")的有关规定出具本法律意见书。\n本所及经办律师依据《证券法》《律师事务所从事证券法律业务管理办法》和《律师事\n务所证券法律业务执业规则（试行)》等规定及本法律意见书出具日以前已经发生或者存在的\n事实，严格履行了法定职责，遵循了勤勉尽责和诚实信用原则，进行了充分的核查验证，保\n证本法律意见书所认定的事实真实、准确、完整，所发表的结论性意见合法、准确，不存在\n虚假记载、误导性陈述或者重大遗漏，并承担相应法律责任。\n21SH3110037/LS/jwj/cm/D8\n上海SHANGHAI\n北京 BEIJING\n深圳 SHENZHEN\n香港HONG KONG\n伦敦LONDON\n\nLLNKS\nMLawOffices\n通力律师事务所\n本所在出具本法律意见书之前已得到公司如下保证：（1)其已向本所提供了出具本法律\n意见书所需全部原始书面材料或副本材料或口头陈述，且全部文件、资料或口头陈述均真\n实、完整、准确；（2)其已向本所提供或披露了出具本法律意见书所需全部有关事实，且全部\n事实是真实、准确、完整的；（3)其向本所提交的各项文件、资料中的签字与印章真实无误，公\n司有关人员在本所律师调查、验证过程中所作的陈述真实有效，所提供有关文件、资料的复\n印件与原件相符；（4)其向本所提交的各项文件、资料的签署人均具有完全的民事行为能力\n并且其签署行为已获得恰当、有效的授权。\n在出具本法律意见书时，本所假设公司：\n1.月\n所有提交予本所的文件中的所有签署、盖章及印章都是真实的，所有作为正本提\n交给本所的文件都是真实、准确、完整的；\n2.\n所有提交予本所的文件中所述的全部事实都是真实、准确、完整的；\n3.\n各项提交予本所的文件的签署人均具有完全民事行为能力，并且其签署行为已获\n得恰当、有效的授权：\n4.\n所有提交给本所的复印件是同原件一致的，并且这些文件的原件均是真实、准确、\n完整的。\n本所律师依据本法律意见书出具日前公布且有效的法律、法规和规范性文件的规定及\n对有关法律、法规和规范性文件的理解，并基于对本法律意见书出具日前已经发生或存在的\n律意见，并不对有关会计、审计等专业事项发表评论。在本法律意见书中提及的第三方出具\n的有关报告内容时，仅为对有关报告的引述，并不表明本所律师对该等内容的真实性、准确\n性、合法性做出任何判断或保证。\n本法律意见书仅供宁德时代本次注销之目的使用，未经本所书面同意不得用作其他目\n21SH3110037/LS/jwj/cm/D8\n\nLLINKS\nMLawoffices\n通力律师事务所\n的。本所律师同意将本法律意见书作为公司本次注销的组成部分或公开披露，并对本法律意\n见书内容依法承担责任。\n基于以上所述，按照律师行业公认的业务标准、道德规范和勤勉尽责精神，本所律师出\n具法律意见如下：\n一。关于本次注销的批准和授权\n(一)\n2021年10月26日，公司召开第二届董事会第三十六次会议，审议通过了《关\n于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关\n于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》\n《关于提请股东大会授权董事会办理公司股权激励相关事宜的议案》等与2021\n年激励计划相关的议案。公司独立董事对相关议案发表了同意的独立意见。\n(二)\n2021年10月26日，公司召开第二届监事会第二十六次会议，审议通过了《关\n于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关\n于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》\n《关于核实公司<2021年股票期权与限制性股票激励计划首次授予部分激励\n对象名单的议案》等与2021年激励计划相关的议案。\n(三)\n股票期权与限制性股票激励计划首次授予部分激励对象名单》。2021年11月8\n日，公司公告了《监事会关于公司2021年股票期权与限制性股票激励计划首\n次授予部分激励对象名单的审核意见及公示情况说明》，监事会对2021年激\n励计划首次授予部分激励对象名单进行了核查并对公示情况进行了说明。\n(四)\n2021年11月12日，公司召开2021年第二次临时股东大会，审议通过了《关\n于公司<2021年股票期权与限制性股票激励计划(草案)>及其摘要的议案》《关\n于公司<2021年股票期权与限制性股票激励计划实施考核管理办法>的议案》\n《关于提请股东大会授权董事会办理股权激励相关事宜的议案》等与2021年\n21SH3110037/LS/jwj/cm/D8\n\nLIINKS\nALawOffices\n通力律师事务所\n激励计划相关的议案，并披露了《关于公司2021年股票期权与限制性股票激\n励计划内幕信息知情人及激励对象买卖公司股票情况的自查报告》。公司独立\n董事就2021年第二次临时股东大会的相关议案向公司全体股东征集了投票\n(五)\n2021年11月19日，公司分别召开第二届董事会第四十次会议和第二届监事\n会第三十次会议，审议通过了《关于调整2021年股票期权与限制性股票激励\n计划首次授予部分激励对象名单和授予数量的议案》《关于公司向2021年股票\n期权与限制性股票激励计划激励对象首次授予股票期权与限制性股票的议案》\n《关于公司向2021年股票期权与限制性股票激励计划激励对象授予预留股票\n期权与限制性股票的议案》。公司独立董事对相关议案发表同意的独立意见。\n(六)\n会第十次会议，审议通过《关于调整股票期权行权价格和限制性股票授予价格\n的议案》《关于作废部分已授予尚未归属的限制性股票的议案》《关于注销2021\n年股票期权与限制性股票激励计划首次及预留授予股票期权的议案》《关于\n2021年股票期权与限制性股票激励计划之限制性股票首次及预留授予第一个\n归属期归属条件成就的议案》《关于2021年股票期权与限制性股票激励计划之\n股票期权首次及预留授予第一个行权期行权条件成就的议案》。公司独立董事\n对相关议案发表了同意的独立意见。\n(七)\n第十四次会议，审议通过《关于调整股票期权行权价格及数量和限制性股票授\n予价格及数量的议案》《关于作废部分已授予但尚未归属的限制性股票的议案》\n《关于注销部分已授予但尚未行权的股票期权的议案》，公司独立董事对相关\n议案发表了同意的独立意见。\n(八)\n2023年10月19日，公司分别召开第三届董事会第二十四次会议和第三届监\n事会第十九次会议，审议通过《关于作废部分已授予尚未归属的限制性股票的\n议案》《关于注销部分已授予尚未行权的股票期权的议案》《关于2021年股票\n21SH3110037/LS/jwj/cm/D8\n\nLLNKS\nMLawOfices\n通力律师事务所\n期权与限制性股票激励计划之限制性股票首次及预留授予第二个归属期归属\n条件成就的议案》《关于2021年股票期权与限制性股票激励计划之股票期权首\n次及预留授予第二个行权期行权条件成就的议案》，公司独立董事对相关议案\n发表了同意的独立意见。\n(九)\n2023年12月11日，公司分别召开第三届董事会第二十六次会议和第三届监\n事会第二十一次会议，审议通过《关于注销2021年股票期权与限制性股票激\n励计划部分股票期权的议案》，公司独立董事对相关议案发表了同意的独立意\n见。\n(十)\n会第二十四次会议审议通过《关于调整股票期权行权价格和限制性股票授予价\n格的议案》。\n（十一）2024年10月18日，公司分别召开第三届董事会第三十一次会议和第三届监\n事会第二十六次会议，审议通过《关于2021年股票期权与限制性股票激励计\n划之限制性股票首次及预留授予第三个归属期归属条件成就的议案》《关于\n2021年股票期权与限制性股票激励计划之股票期权首次及预留授予第三个行\n权期行权条件成就的议案》《关于作废部分已授予尚未归属的限制性股票的议\n案》《关于注销部分已授予尚未行权的股票期权的议案》。\n事会第二十七次会议，审议通过《关于注销部分已授予尚未行权的股票期权的\n议案》。\n基于上述核查，本所律师认为，截至本法律意见书出具日，本次注销已获得现阶段必\n要的批准和授权，符合《管理办法》及《2021年激励计划》的相关规定。\n21SH3110037/LS/jwj/cm/D8\n\nLLNKS\nALawOffices\n通力律师事务所\n二关于本次注销的原因及数量\n根据《2021年激励计划》的相关规定，2021年激励计划的激励对象因辞职、公司裁\n员而离职的，在情况发生之日起，其已获授但尚未行权的股票期权不得行权，由公司\n注销；2021年激励计划首次授予及预留授予的股票期权第二个行权期为“自相应部分\n股票期权授权之日起24个月后的首个交易日起至相应部分股票期权授权之日起36个\n月内的最后一个交易日当日止”，在该行权期内未行权的股票期权或因未达到行权条\n件而不能申请行权的该期股票期权，不得行权或递延至下期行权，由公司注销。\n经本所律师核查，公司于2024年12月10日召开第三届董事会第三十二次会议和第\n三届监事会第二十七次会议，审议通过了《关于注销部分已授予尚未行权的股票期权\n的议案》，由于2021年激励计划中4名获授股票期权的激励对象因离职，已不满足行\n权条件，该部分激励对象已获授但尚未行权的股票期权共计34,330份应予以注销；除\n前述离职的4名激励对象外，2021年激励计划中有309名获授股票期权的激励对象截\n止股票期权的第二个行权期届满(2024年11月18日)未行权，公司拟对该部分激励对\n象已获授但尚未行权的股票期权共计1,009,290份予以注销。\n综上所述，本次注销公司拟注销上述人员所持已获授但尚未行权的股票期权合计\n1,043,620份。\n基于以上核查，本所律师认为，本次注销的原因和数量符合《管理办法》以及《2021\n年激励计划》的相关规定。\n三．结论意见\n综上所述，本所律师认为，截至本法律意见书出具之日，公司本次注销事项已经取得\n励计划》的相关规定。\n21SH3110037/LS/jwj/cm/D8\n\nLLNKS\nMLawOffices\n通力律师事务所\n（以下无正文，为《关于宁德时代新能源科技股份有限公司2021年股票期权与限制性股票激\n励计划注销部分已获授但尚未行权的股票期权的法律意见书》之签署页）\n本法律意见书正本一式四份。\nLAW\nOF\n上海市通九律狮名所\n上海市通力律师事务所\n事务所负责人\n韩炯律师\n经办律师\n王利民\n律师\n李琼律师\n二O二四年十二月十日\n21SH3110037/LS/jwj/cm/D8",
+  "manifest_patch": {
+    "doc_id": "1221981993",
+    "company_code": "300750",
+    "doc_type": "announcement",
+    "source_file": "原始公告/1221981993.pdf",
+    "parse_status": "ocr_parsed",
+    "prior_parse_status": "parsed",
+    "ocr_required": true,
+    "ocr_engine": "RapidOCR",
+    "announcement_id": "1221981993",
+    "announce_date": "2024-12-11",
+    "title": "关于宁德时代新能源科技股份有限公司2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权的股票期权的法律意见书",
+    "gist": "宁德时代关于宁德时代新能源科技股份有限公司2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权的股票期权的法律意见书。",
+    "url": "https://static.cninfo.com.cn/finalpage/2024-12-11/1221981993.PDF",
+    "sha256": "37b6b07cb3b3716f11df1a99a5d6aca4b01b241f28af5a01805e82e72654240b",
+    "page_count": 7,
+    "ocr_confidence_mean": 0.8642,
+    "ocr_text_char_count": 4778,
+    "ocr_json_path": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\processed\\ocr\\300750_宁德时代\\ocr\\1221981993.json",
+    "ocr_txt_path": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\processed\\ocr\\300750_宁德时代\\docs\\1221981993.ocr.txt",
+    "ocr_group_count": 1,
+    "ocr_group_completed": 1
+  }
+}

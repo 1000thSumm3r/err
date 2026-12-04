@@ -1,0 +1,32 @@
+Looking in indexes: https://mirrors.huaweicloud.com/repository/pypi/simple/
+Collecting rapidocr-onnxruntime
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/b7/ef/0df9a58310895ab357f85df67935af6a8fb98f0965c7476cee6fcb966a7e/rapidocr_onnxruntime-1.2.3-py3-none-any.whl (12.3 MB)
+     ---------------------------------------- 12.3/12.3 MB 3.6 MB/s  0:00:03
+Collecting pyclipper>=1.2.1 (from rapidocr-onnxruntime)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/ba/42/0a1920d276a0e1ca21dc0d13ee9e3ba10a9a8aa3abac76cd5e5a9f503306/pyclipper-1.4.0-cp313-cp313-win_amd64.whl (104 kB)
+Requirement already satisfied: onnxruntime>=1.7.0 in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from rapidocr-onnxruntime) (1.20.1)
+Collecting opencv-python>=4.5.1.48 (from rapidocr-onnxruntime)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/b2/40/e8c3938d34f22e629a7c599482360b1cadebc22b3c5b25bbbdccded52624/opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl (48.0 MB)
+     ---------------------------------------- 48.0/48.0 MB 3.7 MB/s  0:00:12
+Requirement already satisfied: numpy>=1.19.3 in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from rapidocr-onnxruntime) (2.3.5)
+Requirement already satisfied: six>=1.15.0 in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from rapidocr-onnxruntime) (1.17.0)
+Collecting Shapely>=1.7.1 (from rapidocr-onnxruntime)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/25/ed/7fcd625c9796e61d815ca9545d4e44a16f075f83869c1532206de88f23f1/shapely-2.2.0-cp313-cp313-win_amd64.whl (1.8 MB)
+     ---------------------------------------- 1.8/1.8 MB 3.6 MB/s  0:00:00
+Collecting PyYAML (from rapidocr-onnxruntime)
+  Downloading https://mirrors.huaweicloud.com/repository/pypi/packages/bd/09/e785d2a9d64de2449cc3aecaa03f1c34670d7a688dc00da7246a858b7e8f/pyyaml-6.0.4-cp313-cp313-win_amd64.whl (154 kB)
+Requirement already satisfied: Pillow in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from rapidocr-onnxruntime) (12.2.0)
+Requirement already satisfied: coloredlogs in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from onnxruntime>=1.7.0->rapidocr-onnxruntime) (15.0.1)
+Requirement already satisfied: flatbuffers in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from onnxruntime>=1.7.0->rapidocr-onnxruntime) (25.12.19)
+Requirement already satisfied: packaging in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from onnxruntime>=1.7.0->rapidocr-onnxruntime) (26.2)
+Requirement already satisfied: protobuf in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from onnxruntime>=1.7.0->rapidocr-onnxruntime) (7.35.1)
+Requirement already satisfied: sympy in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from onnxruntime>=1.7.0->rapidocr-onnxruntime) (1.14.0)
+Requirement already satisfied: humanfriendly>=9.1 in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from coloredlogs->onnxruntime>=1.7.0->rapidocr-onnxruntime) (10.0)
+Requirement already satisfied: pyreadline3 in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from humanfriendly>=9.1->coloredlogs->onnxruntime>=1.7.0->rapidocr-onnxruntime) (3.5.6)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in c:\users\nagis\appdata\local\programs\python\python313\lib\site-packages (from sympy->onnxruntime>=1.7.0->rapidocr-onnxruntime) (1.3.0)
+Installing collected packages: Shapely, PyYAML, pyclipper, opencv-python, rapidocr-onnxruntime
+
+Successfully installed PyYAML-6.0.4 Shapely-2.2.0 opencv-python-5.1.0.95 pyclipper-1.4.0 rapidocr-onnxruntime-1.2.3
+
+[notice] A new release of pip is available: 25.3 -> 26.3
+[notice] To update, run: C:\Users\Nagis\AppData\Local\Programs\Python\Python313\python.exe -m pip install --upgrade pip

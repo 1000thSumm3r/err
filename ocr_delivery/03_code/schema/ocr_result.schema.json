@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://argmin-research/ocr_image_pdf/ocr_result.schema.json",
+  "title": "扫描图像型 PDF 的 OCR 结构化结果",
+  "type": "object",
+  "required": ["schema_version", "document", "ocr", "pages", "full_text", "manifest_patch"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0"},
+    "generated_at": {"type": "string", "description": "ISO 8601 带时区时间戳"},
+    "document": {
+      "type": "object",
+      "required": ["doc_id", "doc_type", "source_file", "page_count", "detected_as"],
+      "additionalProperties": false,
+      "properties": {
+        "doc_id": {"type": "string", "description": "PDF 文件 stem，与公告清单/既有 manifest 关联键一致"},
+        "company_code": {"type": ["string", "null"]},
+        "company_name": {"type": ["string", "null"]},
+        "doc_type": {"type": "string", "enum": ["announcement", "financial_report", "broker_report", "unknown"]},
+        "source_file": {"type": "string", "description": "相对原始根的路径，如 原始公告/1225644965.pdf"},
+        "source_path": {"type": "string", "description": "本机绝对路径（只读引用，不复制原始文件）"},
+        "sha256": {"type": ["string", "null"], "description": "公告清单 CSV 中的 sha256，完整性关联键"},
+        "announcement_id": {"type": ["string", "null"], "description": "公告ID，与清单 CSV 关联"},
+        "announce_date": {"type": ["string", "null"], "description": "ISO YYYY-MM-DD，防前视可见性字段"},
+        "title": {"type": ["string", "null"]},
+        "gist": {"type": ["string", "null"]},
+        "url": {"type": ["string", "null"]},
+        "page_count": {"type": "integer", "minimum": 1},
+        "detected_as": {"type": "string", "enum": ["image_only", "mixed", "text"]},
+        "image_evidence": {"type": ["string", "null"], "description": "image_only 时的证据类型：embedded_image / drawing_or_unknown；mixed_layout；text_layer"}
+      }
+    },
+    "ocr": {
+      "type": "object",
+      "required": ["engine", "status", "elapsed_seconds", "confidence_mean", "block_count", "text_char_count"],
+      "additionalProperties": false,
+      "properties": {
+        "engine": {"type": "string", "description": "OCR 引擎名，如 RapidOCR"},
+        "flavor": {"type": ["string", "null"]},
+        "package": {"type": ["string", "null"]},
+        "package_version": {"type": ["string", "null"]},
+        "runtime": {"type": ["string", "null"]},
+        "runtime_version": {"type": ["string", "null"]},
+        "language": {"type": ["string", "null"]},
+        "offline": {"type": "boolean"},
+        "providers": {"type": ["array", "null"], "items": {"type": "string"}},
+        "status": {"type": "string", "enum": ["ocr_parsed", "ocr_failed"]},
+        "elapsed_seconds": {"type": "number", "minimum": 0},
+        "render_dpi": {"type": "integer", "minimum": 72},
+        "max_pages_applied": {"type": "integer", "minimum": 1},
+        "confidence_mean": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "confidence_min": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "confidence_max": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "block_count": {"type": "integer", "minimum": 0},
+        "text_char_count": {"type": "integer", "minimum": 0},
+        "table_count": {"type": "integer", "minimum": 0},
+        "amount_count": {"type": "integer", "minimum": 0},
+        "numeric_count": {"type": "integer", "minimum": 0},
+        "warnings": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["page_no", "blocks", "tables", "amounts", "page_text"],
+        "additionalProperties": false,
+        "properties": {
+          "page_no": {"type": "integer", "minimum": 1},
+          "width_px": {"type": "integer", "minimum": 1},
+          "height_px": {"type": "integer", "minimum": 1},
+          "render_dpi": {"type": "integer", "minimum": 72},
+          "elapsed_seconds": {"type": "number", "minimum": 0},
+          "ocr_elapsed_seconds": {"type": ["number", "null"]},
+          "mean_confidence": {"type": ["number", "null"]},
+          "block_count": {"type": "integer", "minimum": 0},
+          "text_char_count": {"type": "integer", "minimum": 0},
+          "blocks": {"type": "array", "items": {"$ref": "#/$defs/block"}},
+          "tables": {"type": "array", "items": {"$ref": "#/$defs/table"}},
+          "amounts": {"type": "array", "items": {"$ref": "#/$defs/amount"}},
+          "numeric_tokens": {"type": "array", "items": {"$ref": "#/$defs/numeric_token"}},
+          "page_text": {"type": "string"}
+        }
+      }
+    },
+    "tables": {"type": "array", "items": {"$ref": "#/$defs/table"}},
+    "amounts": {"type": "array", "items": {"$ref": "#/$defs/amount"}},
+    "numeric_tokens": {"type": "array", "items": {"$ref": "#/$defs/numeric_token"}},
+    "full_text": {"type": "string"},
+    "manifest_patch": {
+      "type": "object",
+      "required": ["doc_id", "parse_status", "prior_parse_status", "ocr_required"],
+      "additionalProperties": false,
+      "properties": {
+        "doc_id": {"type": "string"},
+        "company_code": {"type": ["string", "null"]},
+        "doc_type": {"type": "string"},
+        "source_file": {"type": "string"},
+        "parse_status": {"type": "string", "enum": ["ocr_parsed", "ocr_failed", "needs_ocr", "image_only"]},
+        "prior_parse_status": {"type": ["string", "null"]},
+        "ocr_required": {"type": "boolean"},
+        "ocr_engine": {"type": ["string", "null"]},
+        "announcement_id": {"type": ["string", "null"]},
+        "announce_date": {"type": ["string", "null"]},
+        "title": {"type": ["string", "null"]},
+        "gist": {"type": ["string", "null"]},
+        "url": {"type": ["string", "null"]},
+        "sha256": {"type": ["string", "null"]},
+        "page_count": {"type": ["integer", "null"]},
+        "ocr_confidence_mean": {"type": ["number", "null"]},
+        "ocr_text_char_count": {"type": ["integer", "null"]},
+        "ocr_json_path": {"type": ["string", "null"]},
+        "ocr_txt_path": {"type": ["string", "null"]}
+      }
+    }
+  },
+  "$defs": {
+    "block": {
+      "type": "object",
+      "required": ["block_id", "page_no", "bbox", "confidence", "text", "reading_order", "block_type"],
+      "additionalProperties": false,
+      "properties": {
+        "block_id": {"type": "string"},
+        "page_no": {"type": "integer", "minimum": 1},
+        "bbox": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "text": {"type": "string"},
+        "reading_order": {"type": "integer", "minimum": 0},
+        "block_type": {"type": "string", "enum": ["text", "table_cell", "number"]}
+      }
+    },
+    "table": {
+      "type": "object",
+      "required": ["table_id", "page_no", "bbox", "n_rows", "n_cols", "reconstruction", "rows"],
+      "additionalProperties": false,
+      "properties": {
+        "table_id": {"type": "string"},
+        "page_no": {"type": "integer", "minimum": 1},
+        "bbox": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}},
+        "n_rows": {"type": "integer", "minimum": 1},
+        "n_cols": {"type": "integer", "minimum": 1},
+        "reconstruction": {"type": "string", "description": "表格重建方式；ocr_box_heuristic 表示坐标启发式，非版面模型"},
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": ["object", "null"],
+              "required": ["block_id", "col_index", "text", "confidence", "bbox"],
+              "additionalProperties": false,
+              "properties": {
+                "block_id": {"type": "string"},
+                "col_index": {"type": "integer", "minimum": 0},
+                "text": {"type": "string"},
+                "confidence": {"type": "number"},
+                "bbox": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}}
+              }
+            }
+          }
+        }
+      }
+    },
+    "amount": {
+      "type": "object",
+      "required": ["amount_id", "page_no", "block_id", "raw", "number", "context"],
+      "additionalProperties": false,
+      "properties": {
+        "amount_id": {"type": "string"},
+        "page_no": {"type": "integer", "minimum": 1},
+        "block_id": {"type": "string"},
+        "raw": {"type": "string"},
+        "number": {"type": "number"},
+        "currency": {"type": ["string", "null"]},
+        "unit": {"type": ["string", "null"]},
+        "normalized_amount": {"type": ["number", "null"], "description": "按万元/亿元等单位归一到元；百分比不填"},
+        "context": {"type": "string"},
+        "bbox": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}},
+        "confidence": {"type": "number"}
+      }
+    },
+    "numeric_token": {
+      "type": "object",
+      "required": ["number_id", "page_no", "block_id", "raw", "number", "kind", "context"],
+      "additionalProperties": false,
+      "properties": {
+        "number_id": {"type": "string"},
+        "page_no": {"type": "integer", "minimum": 1},
+        "block_id": {"type": "string"},
+        "raw": {"type": "string"},
+        "number": {"type": "number"},
+        "kind": {"type": "string", "enum": ["number", "percent"]},
+        "context": {"type": "string"},
+        "bbox": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}},
+        "confidence": {"type": "number"}
+      }
+    }
+  }
+}

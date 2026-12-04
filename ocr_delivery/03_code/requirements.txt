@@ -1,0 +1,23 @@
+# OCR 运行依赖
+# 实测环境：Windows 本机，Python 3.13.18，2026-12-03 安装并跑通样本。
+# 实际安装版本以 outputs/verification_summary.json 的 package_versions 为准。
+
+# PDF 渲染与文本层检测（既有 pipeline 已使用 PyMuPDF）
+pymupdf==2.1
+numpy==2.5.5
+pillow==13.0.0
+
+# 离线 OCR 推理运行时与模型运行依赖
+onnxruntime==1.32.0
+rapidocr-onnxruntime==1.2.3
+opencv-python==5.1.0.95
+shapely==2.2.0
+pyclipper==1.4.0
+PyYAML==6.0.3
+six==1.17.0
+psutil==7.2.2
+
+# 备选方案（未在本机安装，不参与默认流程）
+# PaddleOCR PP-Structure 表格/版面识别：pip install paddleocr paddlepaddle
+# Tesseract 兜底：需先在系统安装 Tesseract OCR 与 chi_sim 语言包，再 pip install pytesseract
+# 云 OCR：百度智能云 / 腾讯云 / 阿里云 OCR SDK（需联网、API Key 与商业授权）

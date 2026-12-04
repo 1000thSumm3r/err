@@ -1,0 +1,26 @@
+Looking in indexes: https://mirrors.huaweicloud.com/repository/pypi/simple/
+Collecting rapidocr-onnxruntime
+  Downloading rapidocr_onnxruntime-1.2.3-py3-none-any.whl (12.3 MB)
+     ---------------------------------------- 12.3/12.3 MB 4.9 MB/s  0:00:02
+Collecting pyclipper>=1.2.1 (from rapidocr-onnxruntime)
+  Downloading pyclipper-1.4.0-cp313-cp313-win_amd64.whl (104 kB)
+Requirement already satisfied: onnxruntime>=1.7.0 in C:\Users\Nagis\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages (from rapidocr-onnxruntime) (1.32.0)
+Collecting opencv-python>=4.5.1.48 (from rapidocr-onnxruntime)
+  Downloading opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl (48.0 MB)
+     ---------------------------------------- 48.0/48.0 MB 5.2 MB/s  0:00:09
+Requirement already satisfied: numpy>=1.19.3 in C:\Users\Nagis\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages (from rapidocr-onnxruntime) (2.5.5)
+Collecting six>=1.15.0 (from rapidocr-onnxruntime)
+  Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting Shapely>=1.7.1 (from rapidocr-onnxruntime)
+  Downloading shapely-2.2.0-cp313-cp313-win_amd64.whl (1.8 MB)
+     ---------------------------------------- 1.8/1.8 MB 4.3 MB/s  0:00:00
+Requirement already satisfied: PyYAML in C:\Users\Nagis\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages (from rapidocr-onnxruntime) (6.0.3)
+Collecting Pillow (from rapidocr-onnxruntime)
+  Downloading pillow-13.0.0-cp313-cp313-win_amd64.whl (7.3 MB)
+     ---------------------------------------- 7.3/7.3 MB 5.5 MB/s  0:00:01
+Requirement already satisfied: flatbuffers in C:\Users\Nagis\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages (from onnxruntime>=1.7.0->rapidocr-onnxruntime) (25.12.19)
+Requirement already satisfied: packaging in C:\Users\Nagis\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages (from onnxruntime>=1.7.0->rapidocr-onnxruntime) (26.3)
+Requirement already satisfied: protobuf>=4.25.8 in C:\Users\Nagis\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\site-packages (from onnxruntime>=1.7.0->rapidocr-onnxruntime) (7.36.2)
+Installing collected packages: six, Shapely, pyclipper, Pillow, opencv-python, rapidocr-onnxruntime
+
+Successfully installed Pillow-13.0.0 Shapely-2.2.0 opencv-python-5.1.0.95 pyclipper-1.4.0 rapidocr-onnxruntime-1.2.3 six-1.17.0

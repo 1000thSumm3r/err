@@ -1,0 +1,94 @@
+{
+  "python_version": "3.13.18",
+  "package_versions": {
+    "pymupdf": "2.1",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "onnxruntime": "1.32.0",
+    "rapidocr-onnxruntime": "1.2.3",
+    "opencv-python": "5.1.0.95",
+    "shapely": "2.2.0",
+    "pyclipper": "1.4.0",
+    "PyYAML": "6.0.3",
+    "six": "1.17.0"
+  },
+  "sample_count": 3,
+  "schema_errors": [],
+  "docs": [
+    {
+      "doc_id": "1222806987",
+      "company_code": "300750",
+      "title": "宁德时代新能源科技股份有限公司二〇二四年度内部控制审计报告",
+      "source_exists": true,
+      "pages_ocr": 2,
+      "page_count_declared": 8,
+      "status": "ocr_parsed",
+      "elapsed_seconds": 7.738,
+      "confidence_mean": 0.8685,
+      "confidence_min": 0.6017,
+      "block_count": 35,
+      "text_char_count": 687,
+      "table_count": 0,
+      "amount_count": 0,
+      "numeric_count": 11,
+      "warnings": [
+        "仅 OCR 第 1-2 页（--start-page/--max-pages），共 8 页"
+      ],
+      "json": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\ocr_image_pdf\\outputs\\sample_ocr\\1222806987.ocr.json",
+      "txt": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\ocr_image_pdf\\outputs\\sample_ocr\\1222806987.ocr.txt"
+    },
+    {
+      "doc_id": "1223934492",
+      "company_code": "600519",
+      "title": "北京市金杜律师事务所关于贵州茅台酒股份有限公司差异化权益分派事项的法律意见书",
+      "source_exists": true,
+      "pages_ocr": 1,
+      "page_count_declared": 5,
+      "status": "ocr_parsed",
+      "elapsed_seconds": 7.451,
+      "confidence_mean": 0.8817,
+      "confidence_min": 0.7718,
+      "block_count": 38,
+      "text_char_count": 937,
+      "table_count": 0,
+      "amount_count": 0,
+      "numeric_count": 19,
+      "warnings": [
+        "仅 OCR 第 1-1 页（--start-page/--max-pages），共 5 页"
+      ],
+      "json": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\ocr_image_pdf\\outputs\\sample_ocr\\1223934492.ocr.json",
+      "txt": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\ocr_image_pdf\\outputs\\sample_ocr\\1223934492.ocr.txt"
+    },
+    {
+      "doc_id": "1225373020",
+      "company_code": "300750",
+      "title": "宁德时代新能源科技股份有限公司主体长期信用评级报告",
+      "source_exists": true,
+      "pages_ocr": 2,
+      "page_count_declared": 25,
+      "status": "ocr_parsed",
+      "elapsed_seconds": 17.263,
+      "confidence_mean": 0.8763,
+      "confidence_min": 0.5811,
+      "block_count": 78,
+      "text_char_count": 2167,
+      "table_count": 6,
+      "amount_count": 8,
+      "numeric_count": 15,
+      "warnings": [
+        "仅 OCR 第 3-4 页（--start-page/--max-pages），共 25 页"
+      ],
+      "json": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\ocr_image_pdf\\outputs\\sample_ocr\\1225373020.ocr.json",
+      "txt": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\ocr_image_pdf\\outputs\\sample_ocr\\1225373020.ocr.txt"
+    }
+  ],
+  "aggregate": {
+    "parsed": 3,
+    "failed": 0,
+    "total_blocks": 151,
+    "total_chars": 3791,
+    "total_tables": 6,
+    "total_amounts": 8,
+    "total_numbers": 45
+  }
+}

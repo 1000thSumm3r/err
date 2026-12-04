@@ -1,0 +1,3718 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-04T19:53:49+08:00",
+  "document": {
+    "doc_id": "1223934492",
+    "company_code": "600519",
+    "company_name": "贵州茅台",
+    "doc_type": "announcement",
+    "source_file": "原始公告/1223934492.pdf",
+    "source_path": "D:\\微信\\xwechat_files\\wxid_qaahc80cehbz22_dbc5\\msg\\file\\2026-11\\data\\data\\600519_贵州茅台\\原始公告\\1223934492.pdf",
+    "sha256": "1386362eb54e7926894c6db71ea913bd66a5cb469b7e92401bd85a7bf60ebeee",
+    "announcement_id": "1223934492",
+    "announce_date": "2025-06-20",
+    "title": "北京市金杜律师事务所关于贵州茅台酒股份有限公司差异化权益分派事项的法律意见书",
+    "gist": "，方案",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-06-20/1223934492.PDF",
+    "page_count": 5,
+    "detected_as": "image_only"
+  },
+  "ocr": {
+    "engine": "RapidOCR",
+    "flavor": "rapidocr_1x",
+    "package": "rapidocr-onnxruntime",
+    "package_version": "1.2.3",
+    "runtime": "onnxruntime",
+    "runtime_version": "1.32.0",
+    "language": "chinese+english（PP-OCR 默认中英混合模型）",
+    "offline": true,
+    "providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "status": "ocr_parsed",
+    "elapsed_seconds": 279.31,
+    "group_elapsed_seconds": [
+      279.31
+    ],
+    "render_dpi": 200,
+    "max_pages_applied": 5,
+    "confidence_mean": 0.8765,
+    "confidence_min": 0.6313,
+    "confidence_max": 0.9514,
+    "block_count": 107,
+    "text_char_count": 2744,
+    "table_count": 0,
+    "amount_count": 8,
+    "numeric_count": 55,
+    "warnings": []
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "width_px": 1654,
+      "height_px": 2338,
+      "render_dpi": 200,
+      "elapsed_seconds": 77.882,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8817,
+      "block_count": 38,
+      "text_char_count": 937,
+      "blocks": [
+        {
+          "block_id": "p1-b000",
+          "page_no": 1,
+          "bbox": [
+            953.0,
+            90.0,
+            1240.0,
+            110.0
+          ],
+          "confidence": 0.8161,
+          "text": "北京市朝阳区东三环中路1号",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b001",
+          "page_no": 1,
+          "bbox": [
+            249.0,
+            88.0,
+            652.0,
+            140.0
+          ],
+          "confidence": 0.7729,
+          "text": "金杜律师事务所",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b002",
+          "page_no": 1,
+          "bbox": [
+            949.0,
+            113.0,
+            1420.0,
+            140.0
+          ],
+          "confidence": 0.8981,
+          "text": "环球金融中心办公楼东楼18层邮编：100020",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b003",
+          "page_no": 1,
+          "bbox": [
+            248.0,
+            155.0,
+            656.0,
+            202.0
+          ],
+          "confidence": 0.8092,
+          "text": "KING&WDD",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b004",
+          "page_no": 1,
+          "bbox": [
+            952.0,
+            158.0,
+            1413.0,
+            181.0
+          ],
+          "confidence": 0.9455,
+          "text": "18th Floor, East Tower, World Financial Center",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b005",
+          "page_no": 1,
+          "bbox": [
+            951.0,
+            185.0,
+            1199.0,
+            211.0
+          ],
+          "confidence": 0.9073,
+          "text": "1 Dongsanhuan Zhonglu",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b006",
+          "page_no": 1,
+          "bbox": [
+            950.0,
+            212.0,
+            1131.0,
+            241.0
+          ],
+          "confidence": 0.8332,
+          "text": "Chaoyang District",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b007",
+          "page_no": 1,
+          "bbox": [
+            247.0,
+            217.0,
+            653.0,
+            263.0
+          ],
+          "confidence": 0.84,
+          "text": "MALLESONS",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b008",
+          "page_no": 1,
+          "bbox": [
+            948.0,
+            239.0,
+            1108.0,
+            268.0
+          ],
+          "confidence": 0.864,
+          "text": "Beijing, 100020",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b009",
+          "page_no": 1,
+          "bbox": [
+            947.0,
+            265.0,
+            1060.0,
+            294.0
+          ],
+          "confidence": 0.837,
+          "text": "P.R. China",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b010",
+          "page_no": 1,
+          "bbox": [
+            949.0,
+            315.0,
+            1161.0,
+            338.0
+          ],
+          "confidence": 0.8076,
+          "text": "T +86 10 5878 5588",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b011",
+          "page_no": 1,
+          "bbox": [
+            947.0,
+            341.0,
+            1159.0,
+            367.0
+          ],
+          "confidence": 0.8667,
+          "text": "F +86 10 5878 5577",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b012",
+          "page_no": 1,
+          "bbox": [
+            952.0,
+            385.0,
+            1122.0,
+            408.0
+          ],
+          "confidence": 0.8384,
+          "text": "www.kwm.com",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b013",
+          "page_no": 1,
+          "bbox": [
+            669.0,
+            489.0,
+            998.0,
+            518.0
+          ],
+          "confidence": 0.8717,
+          "text": "北京市金杜律师事务所",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b014",
+          "page_no": 1,
+          "bbox": [
+            618.0,
+            532.0,
+            1044.0,
+            561.0
+          ],
+          "confidence": 0.8784,
+          "text": "关于贵州茅台酒股份有限公司",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b015",
+          "page_no": 1,
+          "bbox": [
+            586.0,
+            578.0,
+            1079.0,
+            608.0
+          ],
+          "confidence": 0.8955,
+          "text": "差异化权益分派事项的法律意见书",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b016",
+          "page_no": 1,
+          "bbox": [
+            246.0,
+            721.0,
+            672.0,
+            751.0
+          ],
+          "confidence": 0.8587,
+          "text": "致：贵州茅台酒股份有限公司",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b017",
+          "page_no": 1,
+          "bbox": [
+            310.0,
+            820.0,
+            1416.0,
+            852.0
+          ],
+          "confidence": 0.8942,
+          "text": "根据《中华人民共和国公司法》（以下简称《公司法》）、《中华人民共和国证",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b018",
+          "page_no": 1,
+          "bbox": [
+            248.0,
+            873.0,
+            1417.0,
+            899.0
+          ],
+          "confidence": 0.8811,
+          "text": "券法》（以下简称《证券法》）、《上市公司股份回购规则（2025修正）》（以下简称",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b019",
+          "page_no": 1,
+          "bbox": [
+            258.0,
+            920.0,
+            1419.0,
+            952.0
+          ],
+          "confidence": 0.9414,
+          "text": "《回购规则》）、《上海证券交易所上市公司自律监管指引第7号一一回购股份",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b020",
+          "page_no": 1,
+          "bbox": [
+            257.0,
+            972.0,
+            1416.0,
+            1001.0
+          ],
+          "confidence": 0.9218,
+          "text": "（2025年3月修订）》（以下简称《回购指引》）等中华人民共和国境内（以下简",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b021",
+          "page_no": 1,
+          "bbox": [
+            245.0,
+            1022.0,
+            1416.0,
+            1051.0
+          ],
+          "confidence": 0.9127,
+          "text": "称中国境内，为本法律意见表述之目的，不包括中国香港特别行政区、中国澳门",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b022",
+          "page_no": 1,
+          "bbox": [
+            245.0,
+            1073.0,
+            1416.0,
+            1102.0
+          ],
+          "confidence": 0.9158,
+          "text": "特别行政区和中国台湾省）现行有效的法律、行政法规、部门规章及其他规范性",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b023",
+          "page_no": 1,
+          "bbox": [
+            244.0,
+            1121.0,
+            1416.0,
+            1153.0
+          ],
+          "confidence": 0.913,
+          "text": "文件和《贵州茅台酒股份有限公司章程》（以下简称《公司章程》）的规定，北京",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b024",
+          "page_no": 1,
+          "bbox": [
+            247.0,
+            1173.0,
+            1414.0,
+            1202.0
+          ],
+          "confidence": 0.8851,
+          "text": "市金杜律师事务所（以下简称金杜）受贵州茅台酒股份有限公司（以下简称公司",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b025",
+          "page_no": 1,
+          "bbox": [
+            244.0,
+            1223.0,
+            1416.0,
+            1252.0
+          ],
+          "confidence": 0.9339,
+          "text": "或贵州茅台）委托，就公司2024年度利润分配所涉及的差异化权益分派（以下简",
+          "reading_order": 25,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b026",
+          "page_no": 1,
+          "bbox": [
+            245.0,
+            1272.0,
+            1019.0,
+            1301.0
+          ],
+          "confidence": 0.8555,
+          "text": "称本次差异化权益分派）相关事宜出具本法律意见书。",
+          "reading_order": 26,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b027",
+          "page_no": 1,
+          "bbox": [
+            309.0,
+            1373.0,
+            1417.0,
+            1404.0
+          ],
+          "confidence": 0.9142,
+          "text": "金杜依据《证券法》《律师事务所从事证券法律业务管理办法》和《律师事务",
+          "reading_order": 27,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b028",
+          "page_no": 1,
+          "bbox": [
+            245.0,
+            1424.0,
+            1417.0,
+            1453.0
+          ],
+          "confidence": 0.9186,
+          "text": "所证券法律业务执业规则（试行）》等规定及本法律意见书出具日以前已经发生或",
+          "reading_order": 28,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b029",
+          "page_no": 1,
+          "bbox": [
+            243.0,
+            1474.0,
+            1412.0,
+            1503.0
+          ],
+          "confidence": 0.9356,
+          "text": "者存在的事实，严格履行了法定职责，遵循了勤勉尽责和诚实信用原则，进行了",
+          "reading_order": 29,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b030",
+          "page_no": 1,
+          "bbox": [
+            244.0,
+            1525.0,
+            1416.0,
+            1554.0
+          ],
+          "confidence": 0.9076,
+          "text": "充分的核查验证，保证本法律意见书所认定的事实真实、准确、完整，所发表的",
+          "reading_order": 30,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b031",
+          "page_no": 1,
+          "bbox": [
+            243.0,
+            1574.0,
+            1415.0,
+            1605.0
+          ],
+          "confidence": 0.9228,
+          "text": "结论性意见合法、准确，不存在虚假记载、误导性陈述或者重大遗漏，并承担相",
+          "reading_order": 31,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b032",
+          "page_no": 1,
+          "bbox": [
+            245.0,
+            1625.0,
+            421.0,
+            1655.0
+          ],
+          "confidence": 0.7718,
+          "text": "应法律责任。",
+          "reading_order": 32,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b033",
+          "page_no": 1,
+          "bbox": [
+            311.0,
+            1726.0,
+            917.0,
+            1757.0
+          ],
+          "confidence": 0.8938,
+          "text": "本法律意见书的出具已得到公司如下保证：",
+          "reading_order": 33,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b034",
+          "page_no": 1,
+          "bbox": [
+            308.0,
+            1828.0,
+            1416.0,
+            1858.0
+          ],
+          "confidence": 0.9204,
+          "text": "1、公司已经提供了金杜为出具本法律意见书所要求公司提供的原始书面材",
+          "reading_order": 34,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b035",
+          "page_no": 1,
+          "bbox": [
+            241.0,
+            1877.0,
+            851.0,
+            1909.0
+          ],
+          "confidence": 0.8887,
+          "text": "料、副本材料、复印材料、确认函或证明。",
+          "reading_order": 35,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b036",
+          "page_no": 1,
+          "bbox": [
+            310.0,
+            1979.0,
+            1405.0,
+            2008.0
+          ],
+          "confidence": 0.9061,
+          "text": "2、公司提供给金杜的文件和材料是真实、准确、完整和有效的，并无隐瞒、",
+          "reading_order": 36,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p1-b037",
+          "page_no": 1,
+          "bbox": [
+            244.0,
+            2028.0,
+            1349.0,
+            2059.0
+          ],
+          "confidence": 0.9319,
+          "text": "虚假和重大遗漏之处，且文件材料为副本或复印件的，其与原件一致和相符。",
+          "reading_order": 37,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p1-n000",
+          "page_no": 1,
+          "block_id": "p1-b000",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "京市朝阳区东三环中路1号",
+          "bbox": [
+            953.0,
+            90.0,
+            1240.0,
+            110.0
+          ],
+          "confidence": 0.8161
+        },
+        {
+          "number_id": "p1-n001",
+          "page_no": 1,
+          "block_id": "p1-b002",
+          "raw": "18",
+          "number": 18.0,
+          "kind": "number",
+          "context": "球金融中心办公楼东楼18层邮编：100020",
+          "bbox": [
+            949.0,
+            113.0,
+            1420.0,
+            140.0
+          ],
+          "confidence": 0.8981
+        },
+        {
+          "number_id": "p1-n002",
+          "page_no": 1,
+          "block_id": "p1-b002",
+          "raw": "100020",
+          "number": 100020.0,
+          "kind": "number",
+          "context": "公楼东楼18层邮编：100020",
+          "bbox": [
+            949.0,
+            113.0,
+            1420.0,
+            140.0
+          ],
+          "confidence": 0.8981
+        },
+        {
+          "number_id": "p1-n003",
+          "page_no": 1,
+          "block_id": "p1-b004",
+          "raw": "18",
+          "number": 18.0,
+          "kind": "number",
+          "context": "18th Floor, ",
+          "bbox": [
+            952.0,
+            158.0,
+            1413.0,
+            181.0
+          ],
+          "confidence": 0.9455
+        },
+        {
+          "number_id": "p1-n004",
+          "page_no": 1,
+          "block_id": "p1-b005",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "1 Dongsanhu",
+          "bbox": [
+            951.0,
+            185.0,
+            1199.0,
+            211.0
+          ],
+          "confidence": 0.9073
+        },
+        {
+          "number_id": "p1-n005",
+          "page_no": 1,
+          "block_id": "p1-b008",
+          "raw": "100020",
+          "number": 100020.0,
+          "kind": "number",
+          "context": "Beijing, 100020",
+          "bbox": [
+            948.0,
+            239.0,
+            1108.0,
+            268.0
+          ],
+          "confidence": 0.864
+        },
+        {
+          "number_id": "p1-n006",
+          "page_no": 1,
+          "block_id": "p1-b010",
+          "raw": "86",
+          "number": 86.0,
+          "kind": "number",
+          "context": "T +86 10 5878 5",
+          "bbox": [
+            949.0,
+            315.0,
+            1161.0,
+            338.0
+          ],
+          "confidence": 0.8076
+        },
+        {
+          "number_id": "p1-n007",
+          "page_no": 1,
+          "block_id": "p1-b010",
+          "raw": "10",
+          "number": 10.0,
+          "kind": "number",
+          "context": "T +86 10 5878 5588",
+          "bbox": [
+            949.0,
+            315.0,
+            1161.0,
+            338.0
+          ],
+          "confidence": 0.8076
+        },
+        {
+          "number_id": "p1-n008",
+          "page_no": 1,
+          "block_id": "p1-b010",
+          "raw": "5878",
+          "number": 5878.0,
+          "kind": "number",
+          "context": "T +86 10 5878 5588",
+          "bbox": [
+            949.0,
+            315.0,
+            1161.0,
+            338.0
+          ],
+          "confidence": 0.8076
+        },
+        {
+          "number_id": "p1-n009",
+          "page_no": 1,
+          "block_id": "p1-b010",
+          "raw": "5588",
+          "number": 5588.0,
+          "kind": "number",
+          "context": "6 10 5878 5588",
+          "bbox": [
+            949.0,
+            315.0,
+            1161.0,
+            338.0
+          ],
+          "confidence": 0.8076
+        },
+        {
+          "number_id": "p1-n010",
+          "page_no": 1,
+          "block_id": "p1-b011",
+          "raw": "86",
+          "number": 86.0,
+          "kind": "number",
+          "context": "F +86 10 5878 5",
+          "bbox": [
+            947.0,
+            341.0,
+            1159.0,
+            367.0
+          ],
+          "confidence": 0.8667
+        },
+        {
+          "number_id": "p1-n011",
+          "page_no": 1,
+          "block_id": "p1-b011",
+          "raw": "10",
+          "number": 10.0,
+          "kind": "number",
+          "context": "F +86 10 5878 5577",
+          "bbox": [
+            947.0,
+            341.0,
+            1159.0,
+            367.0
+          ],
+          "confidence": 0.8667
+        },
+        {
+          "number_id": "p1-n012",
+          "page_no": 1,
+          "block_id": "p1-b011",
+          "raw": "5878",
+          "number": 5878.0,
+          "kind": "number",
+          "context": "F +86 10 5878 5577",
+          "bbox": [
+            947.0,
+            341.0,
+            1159.0,
+            367.0
+          ],
+          "confidence": 0.8667
+        },
+        {
+          "number_id": "p1-n013",
+          "page_no": 1,
+          "block_id": "p1-b011",
+          "raw": "5577",
+          "number": 5577.0,
+          "kind": "number",
+          "context": "6 10 5878 5577",
+          "bbox": [
+            947.0,
+            341.0,
+            1159.0,
+            367.0
+          ],
+          "confidence": 0.8667
+        },
+        {
+          "number_id": "p1-n014",
+          "page_no": 1,
+          "block_id": "p1-b018",
+          "raw": "2025",
+          "number": 2025.0,
+          "kind": "number",
+          "context": "市公司股份回购规则（2025修正）》（以下简称",
+          "bbox": [
+            248.0,
+            873.0,
+            1417.0,
+            899.0
+          ],
+          "confidence": 0.8811
+        },
+        {
+          "number_id": "p1-n015",
+          "page_no": 1,
+          "block_id": "p1-b019",
+          "raw": "7",
+          "number": 7.0,
+          "kind": "number",
+          "context": "市公司自律监管指引第7号一一回购股份",
+          "bbox": [
+            258.0,
+            920.0,
+            1419.0,
+            952.0
+          ],
+          "confidence": 0.9414
+        },
+        {
+          "number_id": "p1-n016",
+          "page_no": 1,
+          "block_id": "p1-b020",
+          "raw": "3",
+          "number": 3.0,
+          "kind": "number",
+          "context": "（2025年3月修订）》（以下简称",
+          "bbox": [
+            257.0,
+            972.0,
+            1416.0,
+            1001.0
+          ],
+          "confidence": 0.9218
+        },
+        {
+          "number_id": "p1-n017",
+          "page_no": 1,
+          "block_id": "p1-b034",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "1、公司已经提供了金杜",
+          "bbox": [
+            308.0,
+            1828.0,
+            1416.0,
+            1858.0
+          ],
+          "confidence": 0.9204
+        },
+        {
+          "number_id": "p1-n018",
+          "page_no": 1,
+          "block_id": "p1-b036",
+          "raw": "2",
+          "number": 2.0,
+          "kind": "number",
+          "context": "2、公司提供给金杜的文",
+          "bbox": [
+            310.0,
+            1979.0,
+            1405.0,
+            2008.0
+          ],
+          "confidence": 0.9061
+        }
+      ],
+      "page_text": "北京市朝阳区东三环中路1号\n金杜律师事务所\n环球金融中心办公楼东楼18层邮编：100020\nKING&WDD\n18th Floor, East Tower, World Financial Center\n1 Dongsanhuan Zhonglu\nChaoyang District\nMALLESONS\nBeijing, 100020\nP.R. China\nT +86 10 5878 5588\nF +86 10 5878 5577\nwww.kwm.com\n北京市金杜律师事务所\n关于贵州茅台酒股份有限公司\n差异化权益分派事项的法律意见书\n致：贵州茅台酒股份有限公司\n根据《中华人民共和国公司法》（以下简称《公司法》）、《中华人民共和国证\n券法》（以下简称《证券法》）、《上市公司股份回购规则（2025修正）》（以下简称\n《回购规则》）、《上海证券交易所上市公司自律监管指引第7号一一回购股份\n（2025年3月修订）》（以下简称《回购指引》）等中华人民共和国境内（以下简\n称中国境内，为本法律意见表述之目的，不包括中国香港特别行政区、中国澳门\n特别行政区和中国台湾省）现行有效的法律、行政法规、部门规章及其他规范性\n文件和《贵州茅台酒股份有限公司章程》（以下简称《公司章程》）的规定，北京\n市金杜律师事务所（以下简称金杜）受贵州茅台酒股份有限公司（以下简称公司\n或贵州茅台）委托，就公司2024年度利润分配所涉及的差异化权益分派（以下简\n称本次差异化权益分派）相关事宜出具本法律意见书。\n金杜依据《证券法》《律师事务所从事证券法律业务管理办法》和《律师事务\n所证券法律业务执业规则（试行）》等规定及本法律意见书出具日以前已经发生或\n者存在的事实，严格履行了法定职责，遵循了勤勉尽责和诚实信用原则，进行了\n充分的核查验证，保证本法律意见书所认定的事实真实、准确、完整，所发表的\n结论性意见合法、准确，不存在虚假记载、误导性陈述或者重大遗漏，并承担相\n应法律责任。\n本法律意见书的出具已得到公司如下保证：\n1、公司已经提供了金杜为出具本法律意见书所要求公司提供的原始书面材\n料、副本材料、复印材料、确认函或证明。\n2、公司提供给金杜的文件和材料是真实、准确、完整和有效的，并无隐瞒、\n虚假和重大遗漏之处，且文件材料为副本或复印件的，其与原件一致和相符。"
+    },
+    {
+      "page_no": 2,
+      "width_px": 1654,
+      "height_px": 2338,
+      "render_dpi": 200,
+      "elapsed_seconds": 73.134,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.9025,
+      "block_count": 27,
+      "text_char_count": 772,
+      "blocks": [
+        {
+          "block_id": "p2-b000",
+          "page_no": 2,
+          "bbox": [
+            313.0,
+            233.0,
+            1420.0,
+            266.0
+          ],
+          "confidence": 0.895,
+          "text": "金杜仅就与公司本次差异化权益分派相关的法律问题发表意见，且仅根据现",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b001",
+          "page_no": 2,
+          "bbox": [
+            245.0,
+            283.0,
+            1421.0,
+            315.0
+          ],
+          "confidence": 0.9157,
+          "text": "行有效的中国境内法律法规发表法律意见，并不依据任何中国境外法律发表法律",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b002",
+          "page_no": 2,
+          "bbox": [
+            245.0,
+            332.0,
+            1419.0,
+            366.0
+          ],
+          "confidence": 0.9302,
+          "text": "意见。金杜不对公司本次差异化权益分派所涉及会计、财务等非法律专业事项发",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b003",
+          "page_no": 2,
+          "bbox": [
+            243.0,
+            381.0,
+            1421.0,
+            416.0
+          ],
+          "confidence": 0.9514,
+          "text": "表意见。在本法律意见书中对有关财务数据或结论进行引述时，金杜已履行了必",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b004",
+          "page_no": 2,
+          "bbox": [
+            243.0,
+            433.0,
+            1418.0,
+            466.0
+          ],
+          "confidence": 0.9076,
+          "text": "要的注意义务，但该等引述不应视为金杜对这些数据、结论的真实性和准确性作",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b005",
+          "page_no": 2,
+          "bbox": [
+            246.0,
+            483.0,
+            1419.0,
+            515.0
+          ],
+          "confidence": 0.9483,
+          "text": "出任何明示或默示的保证。对于出具本法律意见书至关重要而又无法得到独立证",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b006",
+          "page_no": 2,
+          "bbox": [
+            244.0,
+            533.0,
+            1417.0,
+            566.0
+          ],
+          "confidence": 0.9384,
+          "text": "据支持的事实，金杜依赖有关政府部门、贵州茅台或其他有关单位出具的说明或",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b007",
+          "page_no": 2,
+          "bbox": [
+            246.0,
+            586.0,
+            624.0,
+            615.0
+          ],
+          "confidence": 0.8857,
+          "text": "证明文件出具法律意见书。",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b008",
+          "page_no": 2,
+          "bbox": [
+            309.0,
+            685.0,
+            1417.0,
+            716.0
+          ],
+          "confidence": 0.9245,
+          "text": "金杜同意公司将本法律意见书作为其实行本次差异化权益分派的必备文件之",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b009",
+          "page_no": 2,
+          "bbox": [
+            249.0,
+            736.0,
+            720.0,
+            766.0
+          ],
+          "confidence": 0.8389,
+          "text": "一，随其他材料一起上报或公告。",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b010",
+          "page_no": 2,
+          "bbox": [
+            311.0,
+            837.0,
+            1415.0,
+            866.0
+          ],
+          "confidence": 0.9166,
+          "text": "本法律意见书仅供公司为实行本次差异化权益分派之目的使用，不得用作任",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b011",
+          "page_no": 2,
+          "bbox": [
+            242.0,
+            886.0,
+            420.0,
+            916.0
+          ],
+          "confidence": 0.8482,
+          "text": "何其他目的。",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b012",
+          "page_no": 2,
+          "bbox": [
+            307.0,
+            985.0,
+            1417.0,
+            1018.0
+          ],
+          "confidence": 0.9324,
+          "text": "金杜根据《公司法》《证券法》等有关法律、法规和中国证监会有关规定的要",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b013",
+          "page_no": 2,
+          "bbox": [
+            243.0,
+            1036.0,
+            1417.0,
+            1068.0
+          ],
+          "confidence": 0.9468,
+          "text": "求，按照律师行业公认的业务标准、道德规范和勤勉尽责精神，现出具法律意见",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b014",
+          "page_no": 2,
+          "bbox": [
+            239.0,
+            1085.0,
+            325.0,
+            1120.0
+          ],
+          "confidence": 0.7099,
+          "text": "如下：",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b015",
+          "page_no": 2,
+          "bbox": [
+            312.0,
+            1187.0,
+            838.0,
+            1218.0
+          ],
+          "confidence": 0.8481,
+          "text": "一、申请本次差异化权益分派的原因",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b016",
+          "page_no": 2,
+          "bbox": [
+            243.0,
+            1335.0,
+            1415.0,
+            1371.0
+          ],
+          "confidence": 0.919,
+          "text": "于以集中竞价交易方式回购公司股份的方案》等相关议案，同意公司以自有资金",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b017",
+          "page_no": 2,
+          "bbox": [
+            243.0,
+            1387.0,
+            1084.0,
+            1419.0
+          ],
+          "confidence": 0.9218,
+          "text": "以集中竞价交易方式回购股份，用于注销并减少注册资本。",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b018",
+          "page_no": 2,
+          "bbox": [
+            306.0,
+            1488.0,
+            1412.0,
+            1521.0
+          ],
+          "confidence": 0.9197,
+          "text": "根据公司就本次差异化权益分派事项拟向上海证券交易所提交的《贵州茅台",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b019",
+          "page_no": 2,
+          "bbox": [
+            241.0,
+            1539.0,
+            1413.0,
+            1570.0
+          ],
+          "confidence": 0.9164,
+          "text": "酒股份有限公司关于差异化权益分派特殊除权除息的业务申请》（以下简称申请文",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b020",
+          "page_no": 2,
+          "bbox": [
+            239.0,
+            1588.0,
+            1356.0,
+            1622.0
+          ],
+          "confidence": 0.9095,
+          "text": "件），截至2025年6月4日，公司回购专用证券账户内股份数3,310,085股。",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b021",
+          "page_no": 2,
+          "bbox": [
+            303.0,
+            1688.0,
+            1398.0,
+            1722.0
+          ],
+          "confidence": 0.931,
+          "text": "根据《公司法》《证券法》《回购规则》《回购指引》等相关法律、行政法规、",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b022",
+          "page_no": 2,
+          "bbox": [
+            240.0,
+            1740.0,
+            1413.0,
+            1773.0
+          ],
+          "confidence": 0.9344,
+          "text": "部门规章及其他规范性文件的规定，前述公司回购的股份不参与利润分配，从而",
+          "reading_order": 22,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b023",
+          "page_no": 2,
+          "bbox": [
+            237.0,
+            1792.0,
+            1412.0,
+            1824.0
+          ],
+          "confidence": 0.9176,
+          "text": "造成本次权益分派实际实施股权登记日的总股本数与应分配股数存在差异，应当",
+          "reading_order": 23,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b024",
+          "page_no": 2,
+          "bbox": [
+            239.0,
+            1841.0,
+            815.0,
+            1873.0
+          ],
+          "confidence": 0.8704,
+          "text": "进行差异化权益分派特殊除权除息处理。",
+          "reading_order": 24,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b025",
+          "page_no": 2,
+          "bbox": [
+            307.0,
+            1944.0,
+            736.0,
+            1974.0
+          ],
+          "confidence": 0.8862,
+          "text": "二、 本次差异化权益分派方案",
+          "reading_order": 25,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p2-b026",
+          "page_no": 2,
+          "bbox": [
+            304.0,
+            2044.0,
+            1411.0,
+            2075.0
+          ],
+          "confidence": 0.9051,
+          "text": "根据公司提供的申请文件、公司于2025年4月3日公告的《贵州茅台酒股份",
+          "reading_order": 26,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [],
+      "numeric_tokens": [
+        {
+          "number_id": "p2-n000",
+          "page_no": 2,
+          "block_id": "p2-b020",
+          "raw": "6",
+          "number": 6.0,
+          "kind": "number",
+          "context": "件），截至2025年6月4日，公司回购专用",
+          "bbox": [
+            239.0,
+            1588.0,
+            1356.0,
+            1622.0
+          ],
+          "confidence": 0.9095
+        },
+        {
+          "number_id": "p2-n001",
+          "page_no": 2,
+          "block_id": "p2-b020",
+          "raw": "4",
+          "number": 4.0,
+          "kind": "number",
+          "context": "，截至2025年6月4日，公司回购专用证券",
+          "bbox": [
+            239.0,
+            1588.0,
+            1356.0,
+            1622.0
+          ],
+          "confidence": 0.9095
+        },
+        {
+          "number_id": "p2-n002",
+          "page_no": 2,
+          "block_id": "p2-b020",
+          "raw": "3,310,085",
+          "number": 3310085.0,
+          "kind": "number",
+          "context": "专用证券账户内股份数3,310,085股。",
+          "bbox": [
+            239.0,
+            1588.0,
+            1356.0,
+            1622.0
+          ],
+          "confidence": 0.9095
+        },
+        {
+          "number_id": "p2-n003",
+          "page_no": 2,
+          "block_id": "p2-b026",
+          "raw": "4",
+          "number": 4.0,
+          "kind": "number",
+          "context": "件、公司于2025年4月3日公告的《贵州茅",
+          "bbox": [
+            304.0,
+            2044.0,
+            1411.0,
+            2075.0
+          ],
+          "confidence": 0.9051
+        },
+        {
+          "number_id": "p2-n004",
+          "page_no": 2,
+          "block_id": "p2-b026",
+          "raw": "3",
+          "number": 3.0,
+          "kind": "number",
+          "context": "公司于2025年4月3日公告的《贵州茅台酒",
+          "bbox": [
+            304.0,
+            2044.0,
+            1411.0,
+            2075.0
+          ],
+          "confidence": 0.9051
+        }
+      ],
+      "page_text": "金杜仅就与公司本次差异化权益分派相关的法律问题发表意见，且仅根据现\n行有效的中国境内法律法规发表法律意见，并不依据任何中国境外法律发表法律\n意见。金杜不对公司本次差异化权益分派所涉及会计、财务等非法律专业事项发\n表意见。在本法律意见书中对有关财务数据或结论进行引述时，金杜已履行了必\n要的注意义务，但该等引述不应视为金杜对这些数据、结论的真实性和准确性作\n出任何明示或默示的保证。对于出具本法律意见书至关重要而又无法得到独立证\n据支持的事实，金杜依赖有关政府部门、贵州茅台或其他有关单位出具的说明或\n证明文件出具法律意见书。\n金杜同意公司将本法律意见书作为其实行本次差异化权益分派的必备文件之\n一，随其他材料一起上报或公告。\n本法律意见书仅供公司为实行本次差异化权益分派之目的使用，不得用作任\n何其他目的。\n金杜根据《公司法》《证券法》等有关法律、法规和中国证监会有关规定的要\n求，按照律师行业公认的业务标准、道德规范和勤勉尽责精神，现出具法律意见\n如下：\n一、申请本次差异化权益分派的原因\n于以集中竞价交易方式回购公司股份的方案》等相关议案，同意公司以自有资金\n以集中竞价交易方式回购股份，用于注销并减少注册资本。\n根据公司就本次差异化权益分派事项拟向上海证券交易所提交的《贵州茅台\n酒股份有限公司关于差异化权益分派特殊除权除息的业务申请》（以下简称申请文\n件），截至2025年6月4日，公司回购专用证券账户内股份数3,310,085股。\n根据《公司法》《证券法》《回购规则》《回购指引》等相关法律、行政法规、\n部门规章及其他规范性文件的规定，前述公司回购的股份不参与利润分配，从而\n造成本次权益分派实际实施股权登记日的总股本数与应分配股数存在差异，应当\n进行差异化权益分派特殊除权除息处理。\n二、 本次差异化权益分派方案\n根据公司提供的申请文件、公司于2025年4月3日公告的《贵州茅台酒股份"
+    },
+    {
+      "page_no": 3,
+      "width_px": 1654,
+      "height_px": 2338,
+      "render_dpi": 200,
+      "elapsed_seconds": 70.218,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.885,
+      "block_count": 23,
+      "text_char_count": 691,
+      "blocks": [
+        {
+          "block_id": "p3-b000",
+          "page_no": 3,
+          "bbox": [
+            244.0,
+            236.0,
+            1417.0,
+            265.0
+          ],
+          "confidence": 0.9115,
+          "text": "有限公司2024年年度利润分配方案公告》和公司于2025年5月19日召开的2024",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b001",
+          "page_no": 3,
+          "bbox": [
+            243.0,
+            284.0,
+            1417.0,
+            315.0
+          ],
+          "confidence": 0.887,
+          "text": "年度股东大会审议通过的《2024年年度利润分配方案》，公司将以总股本",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b002",
+          "page_no": 3,
+          "bbox": [
+            242.0,
+            333.0,
+            1419.0,
+            368.0
+          ],
+          "confidence": 0.8812,
+          "text": "1,256,197,800股扣除公司回购专户上已回购的3,310,085股后的1,252,887,715",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b003",
+          "page_no": 3,
+          "bbox": [
+            243.0,
+            384.0,
+            1417.0,
+            415.0
+          ],
+          "confidence": 0.8952,
+          "text": "股为基数，每股派发现金红利（含税）27.673元，共计派发现金红利",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b004",
+          "page_no": 3,
+          "bbox": [
+            244.0,
+            435.0,
+            986.0,
+            466.0
+          ],
+          "confidence": 0.8527,
+          "text": "34,671,161,737.20元（含税），不送股和转增股本。",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b005",
+          "page_no": 3,
+          "bbox": [
+            310.0,
+            535.0,
+            940.0,
+            566.0
+          ],
+          "confidence": 0.9443,
+          "text": "三、本次差异化权益分派相关指标计算方式",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b006",
+          "page_no": 3,
+          "bbox": [
+            322.0,
+            637.0,
+            1103.0,
+            666.0
+          ],
+          "confidence": 0.9465,
+          "text": "（一）本次差异化权益分派的除权除息方案及计算公式",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b007",
+          "page_no": 3,
+          "bbox": [
+            308.0,
+            737.0,
+            1411.0,
+            766.0
+          ],
+          "confidence": 0.8809,
+          "text": "根据公司提供的申请文件，“截至2025年6月4日，公司回购专用证券账户",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b008",
+          "page_no": 3,
+          "bbox": [
+            243.0,
+            786.0,
+            1416.0,
+            817.0
+          ],
+          "confidence": 0.9,
+          "text": "内股份数3,310,085股，扣除后的公司总股本为1,252,887,715股，以此计算每股",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b009",
+          "page_no": 3,
+          "bbox": [
+            239.0,
+            878.0,
+            932.0,
+            925.0
+          ],
+          "confidence": 0.8773,
+          "text": "与股东大会决议金额不一致是四舍五入所致..….",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b010",
+          "page_no": 3,
+          "bbox": [
+            309.0,
+            987.0,
+            1413.0,
+            1017.0
+          ],
+          "confidence": 0.9471,
+          "text": "根据差异化权益分派相关规定，公司按照以下公式计算除权（息）开盘参考",
+          "reading_order": 10,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b011",
+          "page_no": 3,
+          "bbox": [
+            239.0,
+            1036.0,
+            287.0,
+            1073.0
+          ],
+          "confidence": 0.6542,
+          "text": "价：",
+          "reading_order": 11,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b012",
+          "page_no": 3,
+          "bbox": [
+            307.0,
+            1136.0,
+            1416.0,
+            1167.0
+          ],
+          "confidence": 0.9266,
+          "text": "虚拟分派的每股现金红利=（参与分配的股本总数×实际分派的每股现金红",
+          "reading_order": 12,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b013",
+          "page_no": 3,
+          "bbox": [
+            308.0,
+            1289.0,
+            1412.0,
+            1318.0
+          ],
+          "confidence": 0.9196,
+          "text": "公司本次利润分配方案仅进行现金红利分配，不送股和转增股本，因此公司",
+          "reading_order": 13,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b014",
+          "page_no": 3,
+          "bbox": [
+            243.0,
+            1338.0,
+            909.0,
+            1369.0
+          ],
+          "confidence": 0.8506,
+          "text": "流通股不会发生变化，流通股份变动比例为0。",
+          "reading_order": 14,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b015",
+          "page_no": 3,
+          "bbox": [
+            304.0,
+            1434.0,
+            1416.0,
+            1475.0
+          ],
+          "confidence": 0.9295,
+          "text": "综上，本次权益分派除权（息）参考价格=（前收盘价格-27.600）－（1+0)=",
+          "reading_order": 15,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b016",
+          "page_no": 3,
+          "bbox": [
+            253.0,
+            1490.0,
+            674.0,
+            1520.0
+          ],
+          "confidence": 0.8645,
+          "text": "（前收盘价格-27.600）元/股",
+          "reading_order": 16,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b017",
+          "page_no": 3,
+          "bbox": [
+            320.0,
+            1591.0,
+            1102.0,
+            1620.0
+          ],
+          "confidence": 0.8878,
+          "text": "（二）本次差异化权益分派对除权除息参考价格的影响",
+          "reading_order": 17,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b018",
+          "page_no": 3,
+          "bbox": [
+            306.0,
+            1690.0,
+            1415.0,
+            1721.0
+          ],
+          "confidence": 0.9024,
+          "text": "根据公司的申请文件，“以申请日前一一交易日的收盘价（2025年6月3日收",
+          "reading_order": 18,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b019",
+          "page_no": 3,
+          "bbox": [
+            242.0,
+            1742.0,
+            1414.0,
+            1772.0
+          ],
+          "confidence": 0.9121,
+          "text": "盘价1509.00元/股）计算，差异化权益分派对除权除息参考价格影响的绝对值在",
+          "reading_order": 19,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b020",
+          "page_no": 3,
+          "bbox": [
+            242.0,
+            1792.0,
+            448.0,
+            1825.0
+          ],
+          "confidence": 0.742,
+          "text": "1%以下（含)。",
+          "reading_order": 20,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b021",
+          "page_no": 3,
+          "bbox": [
+            307.0,
+            1893.0,
+            1416.0,
+            1924.0
+          ],
+          "confidence": 0.9488,
+          "text": "除权除息参考价格影响=根据实际分派计算的除权除息参考价格一根据虚拟",
+          "reading_order": 21,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p3-b022",
+          "page_no": 3,
+          "bbox": [
+            242.0,
+            1945.0,
+            1308.0,
+            1974.0
+          ],
+          "confidence": 0.894,
+          "text": "分派计算的除权除息参考价格|一根据实际分派计算的的除权除息参考价格",
+          "reading_order": 22,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [
+        {
+          "amount_id": "p3-a000",
+          "page_no": 3,
+          "block_id": "p3-b003",
+          "raw": "27.673元",
+          "number": 27.673,
+          "currency": null,
+          "unit": "元",
+          "normalized_amount": 27.673,
+          "context": "派发现金红利（含税）27.673元，共计派发现金红利",
+          "bbox": [
+            243.0,
+            384.0,
+            1417.0,
+            415.0
+          ],
+          "confidence": 0.8952
+        },
+        {
+          "amount_id": "p3-a001",
+          "page_no": 3,
+          "block_id": "p3-b004",
+          "raw": "34,671,161,737.20元",
+          "number": 34671161737.2,
+          "currency": null,
+          "unit": "元",
+          "normalized_amount": 34671161737.2,
+          "context": "34,671,161,737.20元（含税），不送股和转",
+          "bbox": [
+            244.0,
+            435.0,
+            986.0,
+            466.0
+          ],
+          "confidence": 0.8527
+        },
+        {
+          "amount_id": "p3-a002",
+          "page_no": 3,
+          "block_id": "p3-b019",
+          "raw": "1509.00元",
+          "number": 1509.0,
+          "currency": null,
+          "unit": "元",
+          "normalized_amount": 1509.0,
+          "context": "盘价1509.00元/股）计算，差异化权",
+          "bbox": [
+            242.0,
+            1742.0,
+            1414.0,
+            1772.0
+          ],
+          "confidence": 0.9121
+        },
+        {
+          "amount_id": "p3-a003",
+          "page_no": 3,
+          "block_id": "p3-b020",
+          "raw": "1%",
+          "number": 1.0,
+          "currency": null,
+          "unit": "%",
+          "normalized_amount": null,
+          "context": "1%以下（含)。",
+          "bbox": [
+            242.0,
+            1792.0,
+            448.0,
+            1825.0
+          ],
+          "confidence": 0.742
+        }
+      ],
+      "numeric_tokens": [
+        {
+          "number_id": "p3-n000",
+          "page_no": 3,
+          "block_id": "p3-b000",
+          "raw": "5",
+          "number": 5.0,
+          "kind": "number",
+          "context": "》和公司于2025年5月19日召开的202",
+          "bbox": [
+            244.0,
+            236.0,
+            1417.0,
+            265.0
+          ],
+          "confidence": 0.9115
+        },
+        {
+          "number_id": "p3-n001",
+          "page_no": 3,
+          "block_id": "p3-b000",
+          "raw": "19",
+          "number": 19.0,
+          "kind": "number",
+          "context": "公司于2025年5月19日召开的2024",
+          "bbox": [
+            244.0,
+            236.0,
+            1417.0,
+            265.0
+          ],
+          "confidence": 0.9115
+        },
+        {
+          "number_id": "p3-n002",
+          "page_no": 3,
+          "block_id": "p3-b002",
+          "raw": "1,256,197,800",
+          "number": 1256197800.0,
+          "kind": "number",
+          "context": "1,256,197,800股扣除公司回购专户上",
+          "bbox": [
+            242.0,
+            333.0,
+            1419.0,
+            368.0
+          ],
+          "confidence": 0.8812
+        },
+        {
+          "number_id": "p3-n003",
+          "page_no": 3,
+          "block_id": "p3-b002",
+          "raw": "3,310,085",
+          "number": 3310085.0,
+          "kind": "number",
+          "context": "司回购专户上已回购的3,310,085股后的1,252,8",
+          "bbox": [
+            242.0,
+            333.0,
+            1419.0,
+            368.0
+          ],
+          "confidence": 0.8812
+        },
+        {
+          "number_id": "p3-n004",
+          "page_no": 3,
+          "block_id": "p3-b002",
+          "raw": "1,252,887,715",
+          "number": 1252887715.0,
+          "kind": "number",
+          "context": "310,085股后的1,252,887,715",
+          "bbox": [
+            242.0,
+            333.0,
+            1419.0,
+            368.0
+          ],
+          "confidence": 0.8812
+        },
+        {
+          "number_id": "p3-n005",
+          "page_no": 3,
+          "block_id": "p3-b003",
+          "raw": "27.673",
+          "number": 27.673,
+          "kind": "number",
+          "context": "派发现金红利（含税）27.673元，共计派发现金红利",
+          "bbox": [
+            243.0,
+            384.0,
+            1417.0,
+            415.0
+          ],
+          "confidence": 0.8952
+        },
+        {
+          "number_id": "p3-n006",
+          "page_no": 3,
+          "block_id": "p3-b004",
+          "raw": "34,671,161,737.20",
+          "number": 34671161737.2,
+          "kind": "number",
+          "context": "34,671,161,737.20元（含税），不送股和",
+          "bbox": [
+            244.0,
+            435.0,
+            986.0,
+            466.0
+          ],
+          "confidence": 0.8527
+        },
+        {
+          "number_id": "p3-n007",
+          "page_no": 3,
+          "block_id": "p3-b007",
+          "raw": "6",
+          "number": 6.0,
+          "kind": "number",
+          "context": "件，“截至2025年6月4日，公司回购专用",
+          "bbox": [
+            308.0,
+            737.0,
+            1411.0,
+            766.0
+          ],
+          "confidence": 0.8809
+        },
+        {
+          "number_id": "p3-n008",
+          "page_no": 3,
+          "block_id": "p3-b007",
+          "raw": "4",
+          "number": 4.0,
+          "kind": "number",
+          "context": "“截至2025年6月4日，公司回购专用证券",
+          "bbox": [
+            308.0,
+            737.0,
+            1411.0,
+            766.0
+          ],
+          "confidence": 0.8809
+        },
+        {
+          "number_id": "p3-n009",
+          "page_no": 3,
+          "block_id": "p3-b008",
+          "raw": "3,310,085",
+          "number": 3310085.0,
+          "kind": "number",
+          "context": "内股份数3,310,085股，扣除后的公司总股",
+          "bbox": [
+            243.0,
+            786.0,
+            1416.0,
+            817.0
+          ],
+          "confidence": 0.9
+        },
+        {
+          "number_id": "p3-n010",
+          "page_no": 3,
+          "block_id": "p3-b008",
+          "raw": "1,252,887,715",
+          "number": 1252887715.0,
+          "kind": "number",
+          "context": "扣除后的公司总股本为1,252,887,715股，以此计算每股",
+          "bbox": [
+            243.0,
+            786.0,
+            1416.0,
+            817.0
+          ],
+          "confidence": 0.9
+        },
+        {
+          "number_id": "p3-n011",
+          "page_no": 3,
+          "block_id": "p3-b014",
+          "raw": "0",
+          "number": 0.0,
+          "kind": "number",
+          "context": "，流通股份变动比例为0。",
+          "bbox": [
+            243.0,
+            1338.0,
+            909.0,
+            1369.0
+          ],
+          "confidence": 0.8506
+        },
+        {
+          "number_id": "p3-n012",
+          "page_no": 3,
+          "block_id": "p3-b015",
+          "raw": "-27.600",
+          "number": -27.6,
+          "kind": "number",
+          "context": "考价格=（前收盘价格-27.600）－（1+0)=",
+          "bbox": [
+            304.0,
+            1434.0,
+            1416.0,
+            1475.0
+          ],
+          "confidence": 0.9295
+        },
+        {
+          "number_id": "p3-n013",
+          "page_no": 3,
+          "block_id": "p3-b015",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "-27.600）－（1+0)=",
+          "bbox": [
+            304.0,
+            1434.0,
+            1416.0,
+            1475.0
+          ],
+          "confidence": 0.9295
+        },
+        {
+          "number_id": "p3-n014",
+          "page_no": 3,
+          "block_id": "p3-b015",
+          "raw": "0",
+          "number": 0.0,
+          "kind": "number",
+          "context": "7.600）－（1+0)=",
+          "bbox": [
+            304.0,
+            1434.0,
+            1416.0,
+            1475.0
+          ],
+          "confidence": 0.9295
+        },
+        {
+          "number_id": "p3-n015",
+          "page_no": 3,
+          "block_id": "p3-b016",
+          "raw": "-27.600",
+          "number": -27.6,
+          "kind": "number",
+          "context": "（前收盘价格-27.600）元/股",
+          "bbox": [
+            253.0,
+            1490.0,
+            674.0,
+            1520.0
+          ],
+          "confidence": 0.8645
+        },
+        {
+          "number_id": "p3-n016",
+          "page_no": 3,
+          "block_id": "p3-b018",
+          "raw": "6",
+          "number": 6.0,
+          "kind": "number",
+          "context": "的收盘价（2025年6月3日收",
+          "bbox": [
+            306.0,
+            1690.0,
+            1415.0,
+            1721.0
+          ],
+          "confidence": 0.9024
+        },
+        {
+          "number_id": "p3-n017",
+          "page_no": 3,
+          "block_id": "p3-b018",
+          "raw": "3",
+          "number": 3.0,
+          "kind": "number",
+          "context": "盘价（2025年6月3日收",
+          "bbox": [
+            306.0,
+            1690.0,
+            1415.0,
+            1721.0
+          ],
+          "confidence": 0.9024
+        },
+        {
+          "number_id": "p3-n018",
+          "page_no": 3,
+          "block_id": "p3-b019",
+          "raw": "1509.00",
+          "number": 1509.0,
+          "kind": "number",
+          "context": "盘价1509.00元/股）计算，差异化",
+          "bbox": [
+            242.0,
+            1742.0,
+            1414.0,
+            1772.0
+          ],
+          "confidence": 0.9121
+        },
+        {
+          "number_id": "p3-n019",
+          "page_no": 3,
+          "block_id": "p3-b020",
+          "raw": "1%",
+          "number": 1.0,
+          "kind": "percent",
+          "context": "1%以下（含)。",
+          "bbox": [
+            242.0,
+            1792.0,
+            448.0,
+            1825.0
+          ],
+          "confidence": 0.742
+        }
+      ],
+      "page_text": "有限公司2024年年度利润分配方案公告》和公司于2025年5月19日召开的2024\n年度股东大会审议通过的《2024年年度利润分配方案》，公司将以总股本\n1,256,197,800股扣除公司回购专户上已回购的3,310,085股后的1,252,887,715\n股为基数，每股派发现金红利（含税）27.673元，共计派发现金红利\n34,671,161,737.20元（含税），不送股和转增股本。\n三、本次差异化权益分派相关指标计算方式\n（一）本次差异化权益分派的除权除息方案及计算公式\n根据公司提供的申请文件，“截至2025年6月4日，公司回购专用证券账户\n内股份数3,310,085股，扣除后的公司总股本为1,252,887,715股，以此计算每股\n与股东大会决议金额不一致是四舍五入所致..….\n根据差异化权益分派相关规定，公司按照以下公式计算除权（息）开盘参考\n价：\n虚拟分派的每股现金红利=（参与分配的股本总数×实际分派的每股现金红\n公司本次利润分配方案仅进行现金红利分配，不送股和转增股本，因此公司\n流通股不会发生变化，流通股份变动比例为0。\n综上，本次权益分派除权（息）参考价格=（前收盘价格-27.600）－（1+0)=\n（前收盘价格-27.600）元/股\n（二）本次差异化权益分派对除权除息参考价格的影响\n根据公司的申请文件，“以申请日前一一交易日的收盘价（2025年6月3日收\n盘价1509.00元/股）计算，差异化权益分派对除权除息参考价格影响的绝对值在\n1%以下（含)。\n除权除息参考价格影响=根据实际分派计算的除权除息参考价格一根据虚拟\n分派计算的除权除息参考价格|一根据实际分派计算的的除权除息参考价格"
+    },
+    {
+      "page_no": 4,
+      "width_px": 1654,
+      "height_px": 2338,
+      "render_dpi": 200,
+      "elapsed_seconds": 30.515,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.8653,
+      "block_count": 11,
+      "text_char_count": 265,
+      "blocks": [
+        {
+          "block_id": "p4-b000",
+          "page_no": 4,
+          "bbox": [
+            246.0,
+            235.0,
+            483.0,
+            262.0
+          ],
+          "confidence": 0.7956,
+          "text": "=1481.327元/股",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b001",
+          "page_no": 4,
+          "bbox": [
+            309.0,
+            333.0,
+            1405.0,
+            364.0
+          ],
+          "confidence": 0.8876,
+          "text": "根据虚拟分派计算的除权除息参考价格=（1509.00-27.600）÷（1+0）",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b002",
+          "page_no": 4,
+          "bbox": [
+            244.0,
+            383.0,
+            483.0,
+            413.0
+          ],
+          "confidence": 0.7921,
+          "text": "=1481.400元/股",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b003",
+          "page_no": 4,
+          "bbox": [
+            310.0,
+            483.0,
+            1354.0,
+            514.0
+          ],
+          "confidence": 0.8607,
+          "text": "除权除息参考价格影响=11481.327一1481.400l-1481.327~0.00492%。",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b004",
+          "page_no": 4,
+          "bbox": [
+            312.0,
+            584.0,
+            1241.0,
+            615.0
+          ],
+          "confidence": 0.9045,
+          "text": "差异化权益分派对除权除息参考价格影响的绝对值在1%以下。”",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b005",
+          "page_no": 4,
+          "bbox": [
+            310.0,
+            684.0,
+            506.0,
+            714.0
+          ],
+          "confidence": 0.7141,
+          "text": "四、结论意见",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b006",
+          "page_no": 4,
+          "bbox": [
+            309.0,
+            784.0,
+            1414.0,
+            816.0
+          ],
+          "confidence": 0.8717,
+          "text": "综上所述，金杜律师认为，本次差异化权益分派符合《公司法》《证券法》《回",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b007",
+          "page_no": 4,
+          "bbox": [
+            243.0,
+            835.0,
+            1399.0,
+            867.0
+          ],
+          "confidence": 0.9434,
+          "text": "购规则》《回购指引》等相关法律、法规、规范性文件以及《公司章程》的规定，",
+          "reading_order": 7,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b008",
+          "page_no": 4,
+          "bbox": [
+            245.0,
+            886.0,
+            818.0,
+            915.0
+          ],
+          "confidence": 0.9402,
+          "text": "不存在损害公司及全体股东利益的情形。",
+          "reading_order": 8,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b009",
+          "page_no": 4,
+          "bbox": [
+            309.0,
+            985.0,
+            718.0,
+            1017.0
+          ],
+          "confidence": 0.9146,
+          "text": "本法律意见书正本一式三份。",
+          "reading_order": 9,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p4-b010",
+          "page_no": 4,
+          "bbox": [
+            320.0,
+            1081.0,
+            791.0,
+            1112.0
+          ],
+          "confidence": 0.8934,
+          "text": "（以下无正文，下接签字盖章页）",
+          "reading_order": 10,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [
+        {
+          "amount_id": "p4-a000",
+          "page_no": 4,
+          "block_id": "p4-b000",
+          "raw": "1481.327元",
+          "number": 1481.327,
+          "currency": null,
+          "unit": "元",
+          "normalized_amount": 1481.327,
+          "context": "=1481.327元/股",
+          "bbox": [
+            246.0,
+            235.0,
+            483.0,
+            262.0
+          ],
+          "confidence": 0.7956
+        },
+        {
+          "amount_id": "p4-a001",
+          "page_no": 4,
+          "block_id": "p4-b002",
+          "raw": "1481.400元",
+          "number": 1481.4,
+          "currency": null,
+          "unit": "元",
+          "normalized_amount": 1481.4,
+          "context": "=1481.400元/股",
+          "bbox": [
+            244.0,
+            383.0,
+            483.0,
+            413.0
+          ],
+          "confidence": 0.7921
+        },
+        {
+          "amount_id": "p4-a002",
+          "page_no": 4,
+          "block_id": "p4-b003",
+          "raw": "0.00492%",
+          "number": 0.00492,
+          "currency": null,
+          "unit": "%",
+          "normalized_amount": null,
+          "context": "-1481.327~0.00492%。",
+          "bbox": [
+            310.0,
+            483.0,
+            1354.0,
+            514.0
+          ],
+          "confidence": 0.8607
+        },
+        {
+          "amount_id": "p4-a003",
+          "page_no": 4,
+          "block_id": "p4-b004",
+          "raw": "1%",
+          "number": 1.0,
+          "currency": null,
+          "unit": "%",
+          "normalized_amount": null,
+          "context": "考价格影响的绝对值在1%以下。”",
+          "bbox": [
+            312.0,
+            584.0,
+            1241.0,
+            615.0
+          ],
+          "confidence": 0.9045
+        }
+      ],
+      "numeric_tokens": [
+        {
+          "number_id": "p4-n000",
+          "page_no": 4,
+          "block_id": "p4-b000",
+          "raw": "1481.327",
+          "number": 1481.327,
+          "kind": "number",
+          "context": "=1481.327元/股",
+          "bbox": [
+            246.0,
+            235.0,
+            483.0,
+            262.0
+          ],
+          "confidence": 0.7956
+        },
+        {
+          "number_id": "p4-n001",
+          "page_no": 4,
+          "block_id": "p4-b001",
+          "raw": "1509.00",
+          "number": 1509.0,
+          "kind": "number",
+          "context": "除权除息参考价格=（1509.00-27.600）÷（",
+          "bbox": [
+            309.0,
+            333.0,
+            1405.0,
+            364.0
+          ],
+          "confidence": 0.8876
+        },
+        {
+          "number_id": "p4-n002",
+          "page_no": 4,
+          "block_id": "p4-b001",
+          "raw": "-27.600",
+          "number": -27.6,
+          "kind": "number",
+          "context": "格=（1509.00-27.600）÷（1+0）",
+          "bbox": [
+            309.0,
+            333.0,
+            1405.0,
+            364.0
+          ],
+          "confidence": 0.8876
+        },
+        {
+          "number_id": "p4-n003",
+          "page_no": 4,
+          "block_id": "p4-b001",
+          "raw": "1",
+          "number": 1.0,
+          "kind": "number",
+          "context": "-27.600）÷（1+0）",
+          "bbox": [
+            309.0,
+            333.0,
+            1405.0,
+            364.0
+          ],
+          "confidence": 0.8876
+        },
+        {
+          "number_id": "p4-n004",
+          "page_no": 4,
+          "block_id": "p4-b001",
+          "raw": "0",
+          "number": 0.0,
+          "kind": "number",
+          "context": "7.600）÷（1+0）",
+          "bbox": [
+            309.0,
+            333.0,
+            1405.0,
+            364.0
+          ],
+          "confidence": 0.8876
+        },
+        {
+          "number_id": "p4-n005",
+          "page_no": 4,
+          "block_id": "p4-b002",
+          "raw": "1481.400",
+          "number": 1481.4,
+          "kind": "number",
+          "context": "=1481.400元/股",
+          "bbox": [
+            244.0,
+            383.0,
+            483.0,
+            413.0
+          ],
+          "confidence": 0.7921
+        },
+        {
+          "number_id": "p4-n006",
+          "page_no": 4,
+          "block_id": "p4-b003",
+          "raw": "11481.327",
+          "number": 11481.327,
+          "kind": "number",
+          "context": "权除息参考价格影响=11481.327一1481.400l",
+          "bbox": [
+            310.0,
+            483.0,
+            1354.0,
+            514.0
+          ],
+          "confidence": 0.8607
+        },
+        {
+          "number_id": "p4-n007",
+          "page_no": 4,
+          "block_id": "p4-b003",
+          "raw": "1481.400",
+          "number": 1481.4,
+          "kind": "number",
+          "context": "11481.327一1481.400l-1481.327",
+          "bbox": [
+            310.0,
+            483.0,
+            1354.0,
+            514.0
+          ],
+          "confidence": 0.8607
+        },
+        {
+          "number_id": "p4-n008",
+          "page_no": 4,
+          "block_id": "p4-b003",
+          "raw": "-1481.327",
+          "number": -1481.327,
+          "kind": "number",
+          "context": "一1481.400l-1481.327~0.00492%。",
+          "bbox": [
+            310.0,
+            483.0,
+            1354.0,
+            514.0
+          ],
+          "confidence": 0.8607
+        },
+        {
+          "number_id": "p4-n009",
+          "page_no": 4,
+          "block_id": "p4-b003",
+          "raw": "0.00492%",
+          "number": 0.00492,
+          "kind": "percent",
+          "context": "-1481.327~0.00492%。",
+          "bbox": [
+            310.0,
+            483.0,
+            1354.0,
+            514.0
+          ],
+          "confidence": 0.8607
+        },
+        {
+          "number_id": "p4-n010",
+          "page_no": 4,
+          "block_id": "p4-b004",
+          "raw": "1%",
+          "number": 1.0,
+          "kind": "percent",
+          "context": "考价格影响的绝对值在1%以下。”",
+          "bbox": [
+            312.0,
+            584.0,
+            1241.0,
+            615.0
+          ],
+          "confidence": 0.9045
+        }
+      ],
+      "page_text": "=1481.327元/股\n根据虚拟分派计算的除权除息参考价格=（1509.00-27.600）÷（1+0）\n=1481.400元/股\n除权除息参考价格影响=11481.327一1481.400l-1481.327~0.00492%。\n差异化权益分派对除权除息参考价格影响的绝对值在1%以下。”\n四、结论意见\n综上所述，金杜律师认为，本次差异化权益分派符合《公司法》《证券法》《回\n购规则》《回购指引》等相关法律、法规、规范性文件以及《公司章程》的规定，\n不存在损害公司及全体股东利益的情形。\n本法律意见书正本一式三份。\n（以下无正文，下接签字盖章页）"
+    },
+    {
+      "page_no": 5,
+      "width_px": 1654,
+      "height_px": 2338,
+      "render_dpi": 200,
+      "elapsed_seconds": 27.546,
+      "ocr_elapsed_seconds": null,
+      "mean_confidence": 0.7548,
+      "block_count": 8,
+      "text_char_count": 79,
+      "blocks": [
+        {
+          "block_id": "p5-b000",
+          "page_no": 5,
+          "bbox": [
+            264.0,
+            212.0,
+            1422.0,
+            246.0
+          ],
+          "confidence": 0.913,
+          "text": "（此页无正文，为北京市金杜律师事务所《关于贵州茅台酒股份有限公司差异化",
+          "reading_order": 0,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b001",
+          "page_no": 5,
+          "bbox": [
+            249.0,
+            258.0,
+            902.0,
+            290.0
+          ],
+          "confidence": 0.9269,
+          "text": "权益分派事项的法律意见书》之签字盖章页）",
+          "reading_order": 1,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b002",
+          "page_no": 5,
+          "bbox": [
+            358.0,
+            427.0,
+            555.0,
+            536.0
+          ],
+          "confidence": 0.6406,
+          "text": "金杜街",
+          "reading_order": 2,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b003",
+          "page_no": 5,
+          "bbox": [
+            1006.0,
+            529.0,
+            1152.0,
+            566.0
+          ],
+          "confidence": 0.7966,
+          "text": "经办律师：",
+          "reading_order": 3,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b004",
+          "page_no": 5,
+          "bbox": [
+            1254.0,
+            577.0,
+            1360.0,
+            617.0
+          ],
+          "confidence": 0.6543,
+          "text": "张莹",
+          "reading_order": 4,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b005",
+          "page_no": 5,
+          "bbox": [
+            487.0,
+            590.0,
+            605.0,
+            720.0
+          ],
+          "confidence": 0.6313,
+          "text": "务所",
+          "reading_order": 5,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b006",
+          "page_no": 5,
+          "bbox": [
+            1271.0,
+            831.0,
+            1376.0,
+            869.0
+          ],
+          "confidence": 0.6543,
+          "text": "章懿娜",
+          "reading_order": 6,
+          "block_type": "text"
+        },
+        {
+          "block_id": "p5-b007",
+          "page_no": 5,
+          "bbox": [
+            1148.0,
+            1033.0,
+            1418.0,
+            1070.0
+          ],
+          "confidence": 0.8213,
+          "text": "二〇二五年六月六日",
+          "reading_order": 7,
+          "block_type": "text"
+        }
+      ],
+      "tables": [],
+      "amounts": [],
+      "numeric_tokens": [],
+      "page_text": "（此页无正文，为北京市金杜律师事务所《关于贵州茅台酒股份有限公司差异化\n权益分派事项的法律意见书》之签字盖章页）\n金杜街\n经办律师：\n张莹\n务所\n章懿娜\n二〇二五年六月六日"
+    }
+  ],
+  "tables": [],
+  "amounts": [
+    {
+      "amount_id": "p3-a000",
+      "page_no": 3,
+      "block_id": "p3-b003",
+      "raw": "27.673元",
+      "number": 27.673,
+      "currency": null,
+      "unit": "元",
+      "normalized_amount": 27.673,
+      "context": "派发现金红利（含税）27.673元，共计派发现金红利",
+      "bbox": [
+        243.0,
+        384.0,
+        1417.0,
+        415.0
+      ],
+      "confidence": 0.8952
+    },
+    {
+      "amount_id": "p3-a001",
+      "page_no": 3,
+      "block_id": "p3-b004",
+      "raw": "34,671,161,737.20元",
+      "number": 34671161737.2,
+      "currency": null,
+      "unit": "元",
+      "normalized_amount": 34671161737.2,
+      "context": "34,671,161,737.20元（含税），不送股和转",
+      "bbox": [
+        244.0,
+        435.0,
+        986.0,
+        466.0
+      ],
+      "confidence": 0.8527
+    },
+    {
+      "amount_id": "p3-a002",
+      "page_no": 3,
+      "block_id": "p3-b019",
+      "raw": "1509.00元",
+      "number": 1509.0,
+      "currency": null,
+      "unit": "元",
+      "normalized_amount": 1509.0,
+      "context": "盘价1509.00元/股）计算，差异化权",
+      "bbox": [
+        242.0,
+        1742.0,
+        1414.0,
+        1772.0
+      ],
+      "confidence": 0.9121
+    },
+    {
+      "amount_id": "p3-a003",
+      "page_no": 3,
+      "block_id": "p3-b020",
+      "raw": "1%",
+      "number": 1.0,
+      "currency": null,
+      "unit": "%",
+      "normalized_amount": null,
+      "context": "1%以下（含)。",
+      "bbox": [
+        242.0,
+        1792.0,
+        448.0,
+        1825.0
+      ],
+      "confidence": 0.742
+    },
+    {
+      "amount_id": "p4-a000",
+      "page_no": 4,
+      "block_id": "p4-b000",
+      "raw": "1481.327元",
+      "number": 1481.327,
+      "currency": null,
+      "unit": "元",
+      "normalized_amount": 1481.327,
+      "context": "=1481.327元/股",
+      "bbox": [
+        246.0,
+        235.0,
+        483.0,
+        262.0
+      ],
+      "confidence": 0.7956
+    },
+    {
+      "amount_id": "p4-a001",
+      "page_no": 4,
+      "block_id": "p4-b002",
+      "raw": "1481.400元",
+      "number": 1481.4,
+      "currency": null,
+      "unit": "元",
+      "normalized_amount": 1481.4,
+      "context": "=1481.400元/股",
+      "bbox": [
+        244.0,
+        383.0,
+        483.0,
+        413.0
+      ],
+      "confidence": 0.7921
+    },
+    {
+      "amount_id": "p4-a002",
+      "page_no": 4,
+      "block_id": "p4-b003",
+      "raw": "0.00492%",
+      "number": 0.00492,
+      "currency": null,
+      "unit": "%",
+      "normalized_amount": null,
+      "context": "-1481.327~0.00492%。",
+      "bbox": [
+        310.0,
+        483.0,
+        1354.0,
+        514.0
+      ],
+      "confidence": 0.8607
+    },
+    {
+      "amount_id": "p4-a003",
+      "page_no": 4,
+      "block_id": "p4-b004",
+      "raw": "1%",
+      "number": 1.0,
+      "currency": null,
+      "unit": "%",
+      "normalized_amount": null,
+      "context": "考价格影响的绝对值在1%以下。”",
+      "bbox": [
+        312.0,
+        584.0,
+        1241.0,
+        615.0
+      ],
+      "confidence": 0.9045
+    }
+  ],
+  "numeric_tokens": [
+    {
+      "number_id": "p1-n000",
+      "page_no": 1,
+      "block_id": "p1-b000",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "京市朝阳区东三环中路1号",
+      "bbox": [
+        953.0,
+        90.0,
+        1240.0,
+        110.0
+      ],
+      "confidence": 0.8161
+    },
+    {
+      "number_id": "p1-n001",
+      "page_no": 1,
+      "block_id": "p1-b002",
+      "raw": "18",
+      "number": 18.0,
+      "kind": "number",
+      "context": "球金融中心办公楼东楼18层邮编：100020",
+      "bbox": [
+        949.0,
+        113.0,
+        1420.0,
+        140.0
+      ],
+      "confidence": 0.8981
+    },
+    {
+      "number_id": "p1-n002",
+      "page_no": 1,
+      "block_id": "p1-b002",
+      "raw": "100020",
+      "number": 100020.0,
+      "kind": "number",
+      "context": "公楼东楼18层邮编：100020",
+      "bbox": [
+        949.0,
+        113.0,
+        1420.0,
+        140.0
+      ],
+      "confidence": 0.8981
+    },
+    {
+      "number_id": "p1-n003",
+      "page_no": 1,
+      "block_id": "p1-b004",
+      "raw": "18",
+      "number": 18.0,
+      "kind": "number",
+      "context": "18th Floor, ",
+      "bbox": [
+        952.0,
+        158.0,
+        1413.0,
+        181.0
+      ],
+      "confidence": 0.9455
+    },
+    {
+      "number_id": "p1-n004",
+      "page_no": 1,
+      "block_id": "p1-b005",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "1 Dongsanhu",
+      "bbox": [
+        951.0,
+        185.0,
+        1199.0,
+        211.0
+      ],
+      "confidence": 0.9073
+    },
+    {
+      "number_id": "p1-n005",
+      "page_no": 1,
+      "block_id": "p1-b008",
+      "raw": "100020",
+      "number": 100020.0,
+      "kind": "number",
+      "context": "Beijing, 100020",
+      "bbox": [
+        948.0,
+        239.0,
+        1108.0,
+        268.0
+      ],
+      "confidence": 0.864
+    },
+    {
+      "number_id": "p1-n006",
+      "page_no": 1,
+      "block_id": "p1-b010",
+      "raw": "86",
+      "number": 86.0,
+      "kind": "number",
+      "context": "T +86 10 5878 5",
+      "bbox": [
+        949.0,
+        315.0,
+        1161.0,
+        338.0
+      ],
+      "confidence": 0.8076
+    },
+    {
+      "number_id": "p1-n007",
+      "page_no": 1,
+      "block_id": "p1-b010",
+      "raw": "10",
+      "number": 10.0,
+      "kind": "number",
+      "context": "T +86 10 5878 5588",
+      "bbox": [
+        949.0,
+        315.0,
+        1161.0,
+        338.0
+      ],
+      "confidence": 0.8076
+    },
+    {
+      "number_id": "p1-n008",
+      "page_no": 1,
+      "block_id": "p1-b010",
+      "raw": "5878",
+      "number": 5878.0,
+      "kind": "number",
+      "context": "T +86 10 5878 5588",
+      "bbox": [
+        949.0,
+        315.0,
+        1161.0,
+        338.0
+      ],
+      "confidence": 0.8076
+    },
+    {
+      "number_id": "p1-n009",
+      "page_no": 1,
+      "block_id": "p1-b010",
+      "raw": "5588",
+      "number": 5588.0,
+      "kind": "number",
+      "context": "6 10 5878 5588",
+      "bbox": [
+        949.0,
+        315.0,
+        1161.0,
+        338.0
+      ],
+      "confidence": 0.8076
+    },
+    {
+      "number_id": "p1-n010",
+      "page_no": 1,
+      "block_id": "p1-b011",
+      "raw": "86",
+      "number": 86.0,
+      "kind": "number",
+      "context": "F +86 10 5878 5",
+      "bbox": [
+        947.0,
+        341.0,
+        1159.0,
+        367.0
+      ],
+      "confidence": 0.8667
+    },
+    {
+      "number_id": "p1-n011",
+      "page_no": 1,
+      "block_id": "p1-b011",
+      "raw": "10",
+      "number": 10.0,
+      "kind": "number",
+      "context": "F +86 10 5878 5577",
+      "bbox": [
+        947.0,
+        341.0,
+        1159.0,
+        367.0
+      ],
+      "confidence": 0.8667
+    },
+    {
+      "number_id": "p1-n012",
+      "page_no": 1,
+      "block_id": "p1-b011",
+      "raw": "5878",
+      "number": 5878.0,
+      "kind": "number",
+      "context": "F +86 10 5878 5577",
+      "bbox": [
+        947.0,
+        341.0,
+        1159.0,
+        367.0
+      ],
+      "confidence": 0.8667
+    },
+    {
+      "number_id": "p1-n013",
+      "page_no": 1,
+      "block_id": "p1-b011",
+      "raw": "5577",
+      "number": 5577.0,
+      "kind": "number",
+      "context": "6 10 5878 5577",
+      "bbox": [
+        947.0,
+        341.0,
+        1159.0,
+        367.0
+      ],
+      "confidence": 0.8667
+    },
+    {
+      "number_id": "p1-n014",
+      "page_no": 1,
+      "block_id": "p1-b018",
+      "raw": "2025",
+      "number": 2025.0,
+      "kind": "number",
+      "context": "市公司股份回购规则（2025修正）》（以下简称",
+      "bbox": [
+        248.0,
+        873.0,
+        1417.0,
+        899.0
+      ],
+      "confidence": 0.8811
+    },
+    {
+      "number_id": "p1-n015",
+      "page_no": 1,
+      "block_id": "p1-b019",
+      "raw": "7",
+      "number": 7.0,
+      "kind": "number",
+      "context": "市公司自律监管指引第7号一一回购股份",
+      "bbox": [
+        258.0,
+        920.0,
+        1419.0,
+        952.0
+      ],
+      "confidence": 0.9414
+    },
+    {
+      "number_id": "p1-n016",
+      "page_no": 1,
+      "block_id": "p1-b020",
+      "raw": "3",
+      "number": 3.0,
+      "kind": "number",
+      "context": "（2025年3月修订）》（以下简称",
+      "bbox": [
+        257.0,
+        972.0,
+        1416.0,
+        1001.0
+      ],
+      "confidence": 0.9218
+    },
+    {
+      "number_id": "p1-n017",
+      "page_no": 1,
+      "block_id": "p1-b034",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "1、公司已经提供了金杜",
+      "bbox": [
+        308.0,
+        1828.0,
+        1416.0,
+        1858.0
+      ],
+      "confidence": 0.9204
+    },
+    {
+      "number_id": "p1-n018",
+      "page_no": 1,
+      "block_id": "p1-b036",
+      "raw": "2",
+      "number": 2.0,
+      "kind": "number",
+      "context": "2、公司提供给金杜的文",
+      "bbox": [
+        310.0,
+        1979.0,
+        1405.0,
+        2008.0
+      ],
+      "confidence": 0.9061
+    },
+    {
+      "number_id": "p2-n000",
+      "page_no": 2,
+      "block_id": "p2-b020",
+      "raw": "6",
+      "number": 6.0,
+      "kind": "number",
+      "context": "件），截至2025年6月4日，公司回购专用",
+      "bbox": [
+        239.0,
+        1588.0,
+        1356.0,
+        1622.0
+      ],
+      "confidence": 0.9095
+    },
+    {
+      "number_id": "p2-n001",
+      "page_no": 2,
+      "block_id": "p2-b020",
+      "raw": "4",
+      "number": 4.0,
+      "kind": "number",
+      "context": "，截至2025年6月4日，公司回购专用证券",
+      "bbox": [
+        239.0,
+        1588.0,
+        1356.0,
+        1622.0
+      ],
+      "confidence": 0.9095
+    },
+    {
+      "number_id": "p2-n002",
+      "page_no": 2,
+      "block_id": "p2-b020",
+      "raw": "3,310,085",
+      "number": 3310085.0,
+      "kind": "number",
+      "context": "专用证券账户内股份数3,310,085股。",
+      "bbox": [
+        239.0,
+        1588.0,
+        1356.0,
+        1622.0
+      ],
+      "confidence": 0.9095
+    },
+    {
+      "number_id": "p2-n003",
+      "page_no": 2,
+      "block_id": "p2-b026",
+      "raw": "4",
+      "number": 4.0,
+      "kind": "number",
+      "context": "件、公司于2025年4月3日公告的《贵州茅",
+      "bbox": [
+        304.0,
+        2044.0,
+        1411.0,
+        2075.0
+      ],
+      "confidence": 0.9051
+    },
+    {
+      "number_id": "p2-n004",
+      "page_no": 2,
+      "block_id": "p2-b026",
+      "raw": "3",
+      "number": 3.0,
+      "kind": "number",
+      "context": "公司于2025年4月3日公告的《贵州茅台酒",
+      "bbox": [
+        304.0,
+        2044.0,
+        1411.0,
+        2075.0
+      ],
+      "confidence": 0.9051
+    },
+    {
+      "number_id": "p3-n000",
+      "page_no": 3,
+      "block_id": "p3-b000",
+      "raw": "5",
+      "number": 5.0,
+      "kind": "number",
+      "context": "》和公司于2025年5月19日召开的202",
+      "bbox": [
+        244.0,
+        236.0,
+        1417.0,
+        265.0
+      ],
+      "confidence": 0.9115
+    },
+    {
+      "number_id": "p3-n001",
+      "page_no": 3,
+      "block_id": "p3-b000",
+      "raw": "19",
+      "number": 19.0,
+      "kind": "number",
+      "context": "公司于2025年5月19日召开的2024",
+      "bbox": [
+        244.0,
+        236.0,
+        1417.0,
+        265.0
+      ],
+      "confidence": 0.9115
+    },
+    {
+      "number_id": "p3-n002",
+      "page_no": 3,
+      "block_id": "p3-b002",
+      "raw": "1,256,197,800",
+      "number": 1256197800.0,
+      "kind": "number",
+      "context": "1,256,197,800股扣除公司回购专户上",
+      "bbox": [
+        242.0,
+        333.0,
+        1419.0,
+        368.0
+      ],
+      "confidence": 0.8812
+    },
+    {
+      "number_id": "p3-n003",
+      "page_no": 3,
+      "block_id": "p3-b002",
+      "raw": "3,310,085",
+      "number": 3310085.0,
+      "kind": "number",
+      "context": "司回购专户上已回购的3,310,085股后的1,252,8",
+      "bbox": [
+        242.0,
+        333.0,
+        1419.0,
+        368.0
+      ],
+      "confidence": 0.8812
+    },
+    {
+      "number_id": "p3-n004",
+      "page_no": 3,
+      "block_id": "p3-b002",
+      "raw": "1,252,887,715",
+      "number": 1252887715.0,
+      "kind": "number",
+      "context": "310,085股后的1,252,887,715",
+      "bbox": [
+        242.0,
+        333.0,
+        1419.0,
+        368.0
+      ],
+      "confidence": 0.8812
+    },
+    {
+      "number_id": "p3-n005",
+      "page_no": 3,
+      "block_id": "p3-b003",
+      "raw": "27.673",
+      "number": 27.673,
+      "kind": "number",
+      "context": "派发现金红利（含税）27.673元，共计派发现金红利",
+      "bbox": [
+        243.0,
+        384.0,
+        1417.0,
+        415.0
+      ],
+      "confidence": 0.8952
+    },
+    {
+      "number_id": "p3-n006",
+      "page_no": 3,
+      "block_id": "p3-b004",
+      "raw": "34,671,161,737.20",
+      "number": 34671161737.2,
+      "kind": "number",
+      "context": "34,671,161,737.20元（含税），不送股和",
+      "bbox": [
+        244.0,
+        435.0,
+        986.0,
+        466.0
+      ],
+      "confidence": 0.8527
+    },
+    {
+      "number_id": "p3-n007",
+      "page_no": 3,
+      "block_id": "p3-b007",
+      "raw": "6",
+      "number": 6.0,
+      "kind": "number",
+      "context": "件，“截至2025年6月4日，公司回购专用",
+      "bbox": [
+        308.0,
+        737.0,
+        1411.0,
+        766.0
+      ],
+      "confidence": 0.8809
+    },
+    {
+      "number_id": "p3-n008",
+      "page_no": 3,
+      "block_id": "p3-b007",
+      "raw": "4",
+      "number": 4.0,
+      "kind": "number",
+      "context": "“截至2025年6月4日，公司回购专用证券",
+      "bbox": [
+        308.0,
+        737.0,
+        1411.0,
+        766.0
+      ],
+      "confidence": 0.8809
+    },
+    {
+      "number_id": "p3-n009",
+      "page_no": 3,
+      "block_id": "p3-b008",
+      "raw": "3,310,085",
+      "number": 3310085.0,
+      "kind": "number",
+      "context": "内股份数3,310,085股，扣除后的公司总股",
+      "bbox": [
+        243.0,
+        786.0,
+        1416.0,
+        817.0
+      ],
+      "confidence": 0.9
+    },
+    {
+      "number_id": "p3-n010",
+      "page_no": 3,
+      "block_id": "p3-b008",
+      "raw": "1,252,887,715",
+      "number": 1252887715.0,
+      "kind": "number",
+      "context": "扣除后的公司总股本为1,252,887,715股，以此计算每股",
+      "bbox": [
+        243.0,
+        786.0,
+        1416.0,
+        817.0
+      ],
+      "confidence": 0.9
+    },
+    {
+      "number_id": "p3-n011",
+      "page_no": 3,
+      "block_id": "p3-b014",
+      "raw": "0",
+      "number": 0.0,
+      "kind": "number",
+      "context": "，流通股份变动比例为0。",
+      "bbox": [
+        243.0,
+        1338.0,
+        909.0,
+        1369.0
+      ],
+      "confidence": 0.8506
+    },
+    {
+      "number_id": "p3-n012",
+      "page_no": 3,
+      "block_id": "p3-b015",
+      "raw": "-27.600",
+      "number": -27.6,
+      "kind": "number",
+      "context": "考价格=（前收盘价格-27.600）－（1+0)=",
+      "bbox": [
+        304.0,
+        1434.0,
+        1416.0,
+        1475.0
+      ],
+      "confidence": 0.9295
+    },
+    {
+      "number_id": "p3-n013",
+      "page_no": 3,
+      "block_id": "p3-b015",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "-27.600）－（1+0)=",
+      "bbox": [
+        304.0,
+        1434.0,
+        1416.0,
+        1475.0
+      ],
+      "confidence": 0.9295
+    },
+    {
+      "number_id": "p3-n014",
+      "page_no": 3,
+      "block_id": "p3-b015",
+      "raw": "0",
+      "number": 0.0,
+      "kind": "number",
+      "context": "7.600）－（1+0)=",
+      "bbox": [
+        304.0,
+        1434.0,
+        1416.0,
+        1475.0
+      ],
+      "confidence": 0.9295
+    },
+    {
+      "number_id": "p3-n015",
+      "page_no": 3,
+      "block_id": "p3-b016",
+      "raw": "-27.600",
+      "number": -27.6,
+      "kind": "number",
+      "context": "（前收盘价格-27.600）元/股",
+      "bbox": [
+        253.0,
+        1490.0,
+        674.0,
+        1520.0
+      ],
+      "confidence": 0.8645
+    },
+    {
+      "number_id": "p3-n016",
+      "page_no": 3,
+      "block_id": "p3-b018",
+      "raw": "6",
+      "number": 6.0,
+      "kind": "number",
+      "context": "的收盘价（2025年6月3日收",
+      "bbox": [
+        306.0,
+        1690.0,
+        1415.0,
+        1721.0
+      ],
+      "confidence": 0.9024
+    },
+    {
+      "number_id": "p3-n017",
+      "page_no": 3,
+      "block_id": "p3-b018",
+      "raw": "3",
+      "number": 3.0,
+      "kind": "number",
+      "context": "盘价（2025年6月3日收",
+      "bbox": [
+        306.0,
+        1690.0,
+        1415.0,
+        1721.0
+      ],
+      "confidence": 0.9024
+    },
+    {
+      "number_id": "p3-n018",
+      "page_no": 3,
+      "block_id": "p3-b019",
+      "raw": "1509.00",
+      "number": 1509.0,
+      "kind": "number",
+      "context": "盘价1509.00元/股）计算，差异化",
+      "bbox": [
+        242.0,
+        1742.0,
+        1414.0,
+        1772.0
+      ],
+      "confidence": 0.9121
+    },
+    {
+      "number_id": "p3-n019",
+      "page_no": 3,
+      "block_id": "p3-b020",
+      "raw": "1%",
+      "number": 1.0,
+      "kind": "percent",
+      "context": "1%以下（含)。",
+      "bbox": [
+        242.0,
+        1792.0,
+        448.0,
+        1825.0
+      ],
+      "confidence": 0.742
+    },
+    {
+      "number_id": "p4-n000",
+      "page_no": 4,
+      "block_id": "p4-b000",
+      "raw": "1481.327",
+      "number": 1481.327,
+      "kind": "number",
+      "context": "=1481.327元/股",
+      "bbox": [
+        246.0,
+        235.0,
+        483.0,
+        262.0
+      ],
+      "confidence": 0.7956
+    },
+    {
+      "number_id": "p4-n001",
+      "page_no": 4,
+      "block_id": "p4-b001",
+      "raw": "1509.00",
+      "number": 1509.0,
+      "kind": "number",
+      "context": "除权除息参考价格=（1509.00-27.600）÷（",
+      "bbox": [
+        309.0,
+        333.0,
+        1405.0,
+        364.0
+      ],
+      "confidence": 0.8876
+    },
+    {
+      "number_id": "p4-n002",
+      "page_no": 4,
+      "block_id": "p4-b001",
+      "raw": "-27.600",
+      "number": -27.6,
+      "kind": "number",
+      "context": "格=（1509.00-27.600）÷（1+0）",
+      "bbox": [
+        309.0,
+        333.0,
+        1405.0,
+        364.0
+      ],
+      "confidence": 0.8876
+    },
+    {
+      "number_id": "p4-n003",
+      "page_no": 4,
+      "block_id": "p4-b001",
+      "raw": "1",
+      "number": 1.0,
+      "kind": "number",
+      "context": "-27.600）÷（1+0）",
+      "bbox": [
+        309.0,
+        333.0,
+        1405.0,
+        364.0
+      ],
+      "confidence": 0.8876
+    },
+    {
+      "number_id": "p4-n004",
+      "page_no": 4,
+      "block_id": "p4-b001",
+      "raw": "0",
+      "number": 0.0,
+      "kind": "number",
+      "context": "7.600）÷（1+0）",
+      "bbox": [
+        309.0,
+        333.0,
+        1405.0,
+        364.0
+      ],
+      "confidence": 0.8876
+    },
+    {
+      "number_id": "p4-n005",
+      "page_no": 4,
+      "block_id": "p4-b002",
+      "raw": "1481.400",
+      "number": 1481.4,
+      "kind": "number",
+      "context": "=1481.400元/股",
+      "bbox": [
+        244.0,
+        383.0,
+        483.0,
+        413.0
+      ],
+      "confidence": 0.7921
+    },
+    {
+      "number_id": "p4-n006",
+      "page_no": 4,
+      "block_id": "p4-b003",
+      "raw": "11481.327",
+      "number": 11481.327,
+      "kind": "number",
+      "context": "权除息参考价格影响=11481.327一1481.400l",
+      "bbox": [
+        310.0,
+        483.0,
+        1354.0,
+        514.0
+      ],
+      "confidence": 0.8607
+    },
+    {
+      "number_id": "p4-n007",
+      "page_no": 4,
+      "block_id": "p4-b003",
+      "raw": "1481.400",
+      "number": 1481.4,
+      "kind": "number",
+      "context": "11481.327一1481.400l-1481.327",
+      "bbox": [
+        310.0,
+        483.0,
+        1354.0,
+        514.0
+      ],
+      "confidence": 0.8607
+    },
+    {
+      "number_id": "p4-n008",
+      "page_no": 4,
+      "block_id": "p4-b003",
+      "raw": "-1481.327",
+      "number": -1481.327,
+      "kind": "number",
+      "context": "一1481.400l-1481.327~0.00492%。",
+      "bbox": [
+        310.0,
+        483.0,
+        1354.0,
+        514.0
+      ],
+      "confidence": 0.8607
+    },
+    {
+      "number_id": "p4-n009",
+      "page_no": 4,
+      "block_id": "p4-b003",
+      "raw": "0.00492%",
+      "number": 0.00492,
+      "kind": "percent",
+      "context": "-1481.327~0.00492%。",
+      "bbox": [
+        310.0,
+        483.0,
+        1354.0,
+        514.0
+      ],
+      "confidence": 0.8607
+    },
+    {
+      "number_id": "p4-n010",
+      "page_no": 4,
+      "block_id": "p4-b004",
+      "raw": "1%",
+      "number": 1.0,
+      "kind": "percent",
+      "context": "考价格影响的绝对值在1%以下。”",
+      "bbox": [
+        312.0,
+        584.0,
+        1241.0,
+        615.0
+      ],
+      "confidence": 0.9045
+    }
+  ],
+  "full_text": "北京市朝阳区东三环中路1号\n金杜律师事务所\n环球金融中心办公楼东楼18层邮编：100020\nKING&WDD\n18th Floor, East Tower, World Financial Center\n1 Dongsanhuan Zhonglu\nChaoyang District\nMALLESONS\nBeijing, 100020\nP.R. China\nT +86 10 5878 5588\nF +86 10 5878 5577\nwww.kwm.com\n北京市金杜律师事务所\n关于贵州茅台酒股份有限公司\n差异化权益分派事项的法律意见书\n致：贵州茅台酒股份有限公司\n根据《中华人民共和国公司法》（以下简称《公司法》）、《中华人民共和国证\n券法》（以下简称《证券法》）、《上市公司股份回购规则（2025修正）》（以下简称\n《回购规则》）、《上海证券交易所上市公司自律监管指引第7号一一回购股份\n（2025年3月修订）》（以下简称《回购指引》）等中华人民共和国境内（以下简\n称中国境内，为本法律意见表述之目的，不包括中国香港特别行政区、中国澳门\n特别行政区和中国台湾省）现行有效的法律、行政法规、部门规章及其他规范性\n文件和《贵州茅台酒股份有限公司章程》（以下简称《公司章程》）的规定，北京\n市金杜律师事务所（以下简称金杜）受贵州茅台酒股份有限公司（以下简称公司\n或贵州茅台）委托，就公司2024年度利润分配所涉及的差异化权益分派（以下简\n称本次差异化权益分派）相关事宜出具本法律意见书。\n金杜依据《证券法》《律师事务所从事证券法律业务管理办法》和《律师事务\n所证券法律业务执业规则（试行）》等规定及本法律意见书出具日以前已经发生或\n者存在的事实，严格履行了法定职责，遵循了勤勉尽责和诚实信用原则，进行了\n充分的核查验证，保证本法律意见书所认定的事实真实、准确、完整，所发表的\n结论性意见合法、准确，不存在虚假记载、误导性陈述或者重大遗漏，并承担相\n应法律责任。\n本法律意见书的出具已得到公司如下保证：\n1、公司已经提供了金杜为出具本法律意见书所要求公司提供的原始书面材\n料、副本材料、复印材料、确认函或证明。\n2、公司提供给金杜的文件和材料是真实、准确、完整和有效的，并无隐瞒、\n虚假和重大遗漏之处，且文件材料为副本或复印件的，其与原件一致和相符。\n\n金杜仅就与公司本次差异化权益分派相关的法律问题发表意见，且仅根据现\n行有效的中国境内法律法规发表法律意见，并不依据任何中国境外法律发表法律\n意见。金杜不对公司本次差异化权益分派所涉及会计、财务等非法律专业事项发\n表意见。在本法律意见书中对有关财务数据或结论进行引述时，金杜已履行了必\n要的注意义务，但该等引述不应视为金杜对这些数据、结论的真实性和准确性作\n出任何明示或默示的保证。对于出具本法律意见书至关重要而又无法得到独立证\n据支持的事实，金杜依赖有关政府部门、贵州茅台或其他有关单位出具的说明或\n证明文件出具法律意见书。\n金杜同意公司将本法律意见书作为其实行本次差异化权益分派的必备文件之\n一，随其他材料一起上报或公告。\n本法律意见书仅供公司为实行本次差异化权益分派之目的使用，不得用作任\n何其他目的。\n金杜根据《公司法》《证券法》等有关法律、法规和中国证监会有关规定的要\n求，按照律师行业公认的业务标准、道德规范和勤勉尽责精神，现出具法律意见\n如下：\n一、申请本次差异化权益分派的原因\n于以集中竞价交易方式回购公司股份的方案》等相关议案，同意公司以自有资金\n以集中竞价交易方式回购股份，用于注销并减少注册资本。\n根据公司就本次差异化权益分派事项拟向上海证券交易所提交的《贵州茅台\n酒股份有限公司关于差异化权益分派特殊除权除息的业务申请》（以下简称申请文\n件），截至2025年6月4日，公司回购专用证券账户内股份数3,310,085股。\n根据《公司法》《证券法》《回购规则》《回购指引》等相关法律、行政法规、\n部门规章及其他规范性文件的规定，前述公司回购的股份不参与利润分配，从而\n造成本次权益分派实际实施股权登记日的总股本数与应分配股数存在差异，应当\n进行差异化权益分派特殊除权除息处理。\n二、 本次差异化权益分派方案\n根据公司提供的申请文件、公司于2025年4月3日公告的《贵州茅台酒股份\n\n有限公司2024年年度利润分配方案公告》和公司于2025年5月19日召开的2024\n年度股东大会审议通过的《2024年年度利润分配方案》，公司将以总股本\n1,256,197,800股扣除公司回购专户上已回购的3,310,085股后的1,252,887,715\n股为基数，每股派发现金红利（含税）27.673元，共计派发现金红利\n34,671,161,737.20元（含税），不送股和转增股本。\n三、本次差异化权益分派相关指标计算方式\n（一）本次差异化权益分派的除权除息方案及计算公式\n根据公司提供的申请文件，“截至2025年6月4日，公司回购专用证券账户\n内股份数3,310,085股，扣除后的公司总股本为1,252,887,715股，以此计算每股\n与股东大会决议金额不一致是四舍五入所致..….\n根据差异化权益分派相关规定，公司按照以下公式计算除权（息）开盘参考\n价：\n虚拟分派的每股现金红利=（参与分配的股本总数×实际分派的每股现金红\n公司本次利润分配方案仅进行现金红利分配，不送股和转增股本，因此公司\n流通股不会发生变化，流通股份变动比例为0。\n综上，本次权益分派除权（息）参考价格=（前收盘价格-27.600）－（1+0)=\n（前收盘价格-27.600）元/股\n（二）本次差异化权益分派对除权除息参考价格的影响\n根据公司的申请文件，“以申请日前一一交易日的收盘价（2025年6月3日收\n盘价1509.00元/股）计算，差异化权益分派对除权除息参考价格影响的绝对值在\n1%以下（含)。\n除权除息参考价格影响=根据实际分派计算的除权除息参考价格一根据虚拟\n分派计算的除权除息参考价格|一根据实际分派计算的的除权除息参考价格\n\n=1481.327元/股\n根据虚拟分派计算的除权除息参考价格=（1509.00-27.600）÷（1+0）\n=1481.400元/股\n除权除息参考价格影响=11481.327一1481.400l-1481.327~0.00492%。\n差异化权益分派对除权除息参考价格影响的绝对值在1%以下。”\n四、结论意见\n综上所述，金杜律师认为，本次差异化权益分派符合《公司法》《证券法》《回\n购规则》《回购指引》等相关法律、法规、规范性文件以及《公司章程》的规定，\n不存在损害公司及全体股东利益的情形。\n本法律意见书正本一式三份。\n（以下无正文，下接签字盖章页）\n\n（此页无正文，为北京市金杜律师事务所《关于贵州茅台酒股份有限公司差异化\n权益分派事项的法律意见书》之签字盖章页）\n金杜街\n经办律师：\n张莹\n务所\n章懿娜\n二〇二五年六月六日",
+  "manifest_patch": {
+    "doc_id": "1223934492",
+    "company_code": "600519",
+    "doc_type": "announcement",
+    "source_file": "原始公告/1223934492.pdf",
+    "parse_status": "ocr_parsed",
+    "prior_parse_status": "metadata_only",
+    "ocr_required": true,
+    "ocr_engine": "RapidOCR",
+    "announcement_id": "1223934492",
+    "announce_date": "2025-06-20",
+    "title": "北京市金杜律师事务所关于贵州茅台酒股份有限公司差异化权益分派事项的法律意见书",
+    "gist": "，方案",
+    "url": "https://static.cninfo.com.cn/finalpage/2025-06-20/1223934492.PDF",
+    "sha256": "1386362eb54e7926894c6db71ea913bd66a5cb469b7e92401bd85a7bf60ebeee",
+    "page_count": 5,
+    "ocr_confidence_mean": 0.8765,
+    "ocr_text_char_count": 2744,
+    "ocr_json_path": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\processed\\ocr\\600519_贵州茅台\\ocr\\1223934492.json",
+    "ocr_txt_path": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\processed\\ocr\\600519_贵州茅台\\docs\\1223934492.ocr.txt",
+    "ocr_group_count": 1,
+    "ocr_group_completed": 1
+  }
+}

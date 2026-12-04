@@ -1,0 +1,295 @@
+{
+  "doc_id": "1225373020",
+  "company_code": "300750",
+  "company_name": "宁德时代",
+  "title": "宁德时代新能源科技股份有限公司主体长期信用评级报告",
+  "page_count": 25,
+  "pages_ocr": 25,
+  "elapsed_seconds": 2009.818,
+  "confidence_mean": 0.816,
+  "confidence_min": 0.5058,
+  "block_count": 1909,
+  "text_char_count": 26159,
+  "table_count": 68,
+  "amount_count": 198,
+  "numeric_count": 1124,
+  "missing_pages": [],
+  "empty_pages": [],
+  "empty_page_ink": [],
+  "low_confidence_pages": [],
+  "replacement_pages": [],
+  "char_stats": {
+    "min": 109,
+    "max": 2087,
+    "mean": 1121.72,
+    "median": 1399
+  },
+  "page_confidence_stats": {
+    "min": 0.756,
+    "max": 0.904,
+    "mean": 0.827,
+    "median": 0.817
+  },
+  "findings": [
+    "未发现缺页、空页、低置信页或替换字符；文本摘录见证据 JSON。"
+  ],
+  "excerpts": {
+    "first": "宁德时代新能源科技股份有限公司 联合资信评估股份有限公司 China Lianhe Credit Rating Co.,Ltd. 主体长期信用评级报告 专业 尽责 真诚 服务 UNA www.lhratings.com",
+    "middle": "联合资信评估股份有限公司 China Lianhe Credit Rating Co.,Ltd 从经营效率指标看，公司销售债权周转次数和存货周转次数波动下降，总资产周转次数有所下降，2025年分别为3.55次、4.05 次和0.48次。 图表4·2025年同业经营效率对比情况 项目 公司 亿纬锂能 中创新航 销售债权周转次数（次） 3.55 3.41 3.80 存货周转次数（次） 4.05 7.27 5.95 总资产周转次数（次） 0.48 0.54 0.33 注：惠州亿纬锂",
+    "last": "联合资信评估股份有限公司 China Lianhe Credit Rating Co.,Ltd. 跟踪评级安排 根据相关监管法规和联合资信评估股份有限公司（以下简称“联合资信”）有关业务规范，联合资 贵公司应按联合资信跟踪评级资料清单的要求及时提供相关资料。联合资信将按照有关监管政策 要求和委托评级合同约定在贵公司信用评级有效期内完成跟踪评级工作。 贵公司如发生重大变化，或发生可能对信用评级产生较大影响的重大事项，应及时通知联合资信 并提供有关资料。 联合资信将密切关注贵公司"
+  },
+  "json": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\processed\\ocr\\300750_宁德时代\\ocr\\1225373020.json",
+  "txt": "C:\\Users\\Nagis\\Doubao\\chats\\2026-10-19\\new-chat\\argmin_research_project\\processed\\ocr\\300750_宁德时代\\docs\\1225373020.ocr.txt",
+  "page_stats": [
+    {
+      "page_no": 1,
+      "chars": 109,
+      "cjk_chars": 45,
+      "replacement_chars": 0,
+      "mean_confidence": 0.7564,
+      "block_count": 10,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 2,
+      "chars": 319,
+      "cjk_chars": 134,
+      "replacement_chars": 0,
+      "mean_confidence": 0.7864,
+      "block_count": 16,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 3,
+      "chars": 794,
+      "cjk_chars": 695,
+      "replacement_chars": 0,
+      "mean_confidence": 0.9038,
+      "block_count": 28,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 4,
+      "chars": 1449,
+      "cjk_chars": 1104,
+      "replacement_chars": 0,
+      "mean_confidence": 0.861,
+      "block_count": 50,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 5,
+      "chars": 186,
+      "cjk_chars": 130,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8563,
+      "block_count": 7,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 6,
+      "chars": 2003,
+      "cjk_chars": 716,
+      "replacement_chars": 0,
+      "mean_confidence": 0.7982,
+      "block_count": 247,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 7,
+      "chars": 448,
+      "cjk_chars": 201,
+      "replacement_chars": 0,
+      "mean_confidence": 0.847,
+      "block_count": 33,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 8,
+      "chars": 1687,
+      "cjk_chars": 1335,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8897,
+      "block_count": 40,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 9,
+      "chars": 2087,
+      "cjk_chars": 1438,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8396,
+      "block_count": 77,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 10,
+      "chars": 1622,
+      "cjk_chars": 1178,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8912,
+      "block_count": 39,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 11,
+      "chars": 1646,
+      "cjk_chars": 1085,
+      "replacement_chars": 0,
+      "mean_confidence": 0.808,
+      "block_count": 104,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 12,
+      "chars": 1780,
+      "cjk_chars": 1165,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8173,
+      "block_count": 91,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 13,
+      "chars": 1657,
+      "cjk_chars": 1209,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8511,
+      "block_count": 55,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 14,
+      "chars": 1544,
+      "cjk_chars": 565,
+      "replacement_chars": 0,
+      "mean_confidence": 0.7981,
+      "block_count": 161,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 15,
+      "chars": 1719,
+      "cjk_chars": 653,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8001,
+      "block_count": 176,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 16,
+      "chars": 1280,
+      "cjk_chars": 533,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8059,
+      "block_count": 135,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 17,
+      "chars": 1797,
+      "cjk_chars": 1105,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8419,
+      "block_count": 75,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 18,
+      "chars": 125,
+      "cjk_chars": 74,
+      "replacement_chars": 0,
+      "mean_confidence": 0.7885,
+      "block_count": 7,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 19,
+      "chars": 359,
+      "cjk_chars": 225,
+      "replacement_chars": 0,
+      "mean_confidence": 0.7869,
+      "block_count": 48,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 20,
+      "chars": 454,
+      "cjk_chars": 214,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8052,
+      "block_count": 44,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 21,
+      "chars": 1481,
+      "cjk_chars": 429,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8055,
+      "block_count": 176,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 22,
+      "chars": 1399,
+      "cjk_chars": 415,
+      "replacement_chars": 0,
+      "mean_confidence": 0.7987,
+      "block_count": 168,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 23,
+      "chars": 911,
+      "cjk_chars": 610,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8395,
+      "block_count": 62,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 24,
+      "chars": 742,
+      "cjk_chars": 557,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8192,
+      "block_count": 43,
+      "empty": false,
+      "low_confidence": false
+    },
+    {
+      "page_no": 25,
+      "chars": 445,
+      "cjk_chars": 362,
+      "replacement_chars": 0,
+      "mean_confidence": 0.8689,
+      "block_count": 17,
+      "empty": false,
+      "low_confidence": false
+    }
+  ]
+}
